@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1795898919.0238957,
+      "fetched_at": 1795899275.45655,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1442.0,
-          "merchant_name": "SmartSols",
-          "completion_rate": 1.0,
-          "order_count": 36,
-          "min_limit": 50000.0,
-          "max_limit": 50000.0,
-          "available": 34.6934,
+          "price": 1442.23,
+          "merchant_name": "GREENDIGPAY",
+          "completion_rate": 0.99,
+          "order_count": 785,
+          "min_limit": 25000.0,
+          "max_limit": 300000.0,
+          "available": 300.0,
           "payment_methods": [],
-          "adv_no": "2010045758827655168",
+          "adv_no": "2062081939874082816",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1438.1,
           "merchant_name": "GREENGATE.NG",
           "completion_rate": 0.99,
-          "order_count": 584,
+          "order_count": 587,
           "min_limit": 30000.0,
           "max_limit": 200000.0,
           "available": 19681.1348,
@@ -239,7 +239,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1795898919.974655,
+      "fetched_at": 1795899276.604439,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -250,8 +250,8 @@
           "completion_rate": 1.0,
           "order_count": 167,
           "min_limit": 50.0,
-          "max_limit": 607.888,
-          "available": 759.8606,
+          "max_limit": 557.888,
+          "available": 697.3606,
           "payment_methods": [],
           "adv_no": "1768869022963105792",
           "link": "https://www.bybit.com/fiat/trade/otc"
