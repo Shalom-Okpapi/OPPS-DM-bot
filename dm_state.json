@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1795932573.9135346,
+      "fetched_at": 1795932823.6029856,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1442.0,
-          "merchant_name": "HARLY-BABA",
+          "price": 1441.8,
+          "merchant_name": "francolistic",
           "completion_rate": 1.0,
-          "order_count": 48,
+          "order_count": 638,
           "min_limit": 10000.0,
-          "max_limit": 50000.0,
-          "available": 580.2826,
+          "max_limit": 100000.0,
+          "available": 200.0,
           "payment_methods": [],
-          "adv_no": "2126898331235004416",
+          "adv_no": "2126921945971650560",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1439.87,
           "merchant_name": "MARK EXCHANGE",
           "completion_rate": 0.99,
-          "order_count": 1796,
+          "order_count": 1797,
           "min_limit": 50000.0,
-          "max_limit": 938618.56,
-          "available": 651.8773,
+          "max_limit": 738618.6,
+          "available": 512.9759,
           "payment_methods": [],
           "adv_no": "1838299217289146368",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -219,7 +219,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1795932572.8630927,
+      "fetched_at": 1795932822.6440878,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
