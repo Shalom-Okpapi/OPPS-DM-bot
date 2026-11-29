@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1795957773.4126134,
+      "fetched_at": 1795958081.340309,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1444.5,
-          "merchant_name": "FASTPAYMENT@",
-          "completion_rate": 0.99,
-          "order_count": 1182,
-          "min_limit": 50000.0,
-          "max_limit": 198985.5,
-          "available": 137.7539,
+          "price": 1444.45,
+          "merchant_name": "SNAP-PAY",
+          "completion_rate": 1.0,
+          "order_count": 155,
+          "min_limit": 9999.0,
+          "max_limit": 651043.22,
+          "available": 450.7205,
           "payment_methods": [],
-          "adv_no": "2080240461636485120",
+          "adv_no": "2125164781540397056",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -69,14 +69,14 @@
           "trade_type": "SELL",
           "fiat": "NGN",
           "price": 1442.0,
-          "merchant_name": "Florien",
-          "completion_rate": 0.99,
-          "order_count": 943,
-          "min_limit": 4500.0,
-          "max_limit": 500000.0,
-          "available": 5881.9554,
+          "merchant_name": "MAIQARAI",
+          "completion_rate": 0.98,
+          "order_count": 74,
+          "min_limit": 50000.0,
+          "max_limit": 3235509.99,
+          "available": 2243.7656,
           "payment_methods": [],
-          "adv_no": "2126609323505758208",
+          "adv_no": "1980392753218117632",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -234,7 +234,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1795957774.6503837,
+      "fetched_at": 1795958080.1446948,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
