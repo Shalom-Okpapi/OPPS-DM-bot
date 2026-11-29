@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1795996173.8048463,
+      "fetched_at": 1795996478.5776124,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -68,15 +68,15 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1438.7,
-          "merchant_name": "Brownzay",
+          "price": 1439.01,
+          "merchant_name": "Uguru_Michael",
           "completion_rate": 0.99,
-          "order_count": 4457,
+          "order_count": 20544,
           "min_limit": 50000.0,
-          "max_limit": 23000000.0,
-          "available": 94770.8895,
+          "max_limit": 68723.66,
+          "available": 47.7576,
           "payment_methods": [],
-          "adv_no": "1775805109458927616",
+          "adv_no": "1909593819274326016",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -243,22 +243,24 @@
       }
     },
     "USD": {
-      "fetched_at": 1795996174.890635,
+      "fetched_at": 1795996477.3597546,
       "snapshot": {
         "buy": {
-          "platform": "Bybit",
+          "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "USD",
-          "price": 0.998,
-          "merchant_name": "\ud835\udc06\ud835\udc25\ud835\udc28\ud835\udc1b\ud835\udc1a\ud835\udc25\ud835\udc04x",
-          "completion_rate": 0.99,
-          "order_count": 1367,
-          "min_limit": 3.0,
-          "max_limit": 51.0,
-          "available": 1644.0134,
-          "payment_methods": [],
-          "adv_no": "2125165112665767936",
-          "link": "https://www.bybit.com/fiat/trade/otc"
+          "price": 0.95,
+          "merchant_name": "vishal",
+          "completion_rate": 0.973,
+          "order_count": 36,
+          "min_limit": 15.0,
+          "max_limit": 1500.0,
+          "available": 100.0,
+          "payment_methods": [
+            "Bank Transfer"
+          ],
+          "adv_no": "12960283774756909056",
+          "link": "https://c2c.binance.com/en/adv?code=12960283774756909056"
         },
         "sell": {
           "platform": "Bybit",
