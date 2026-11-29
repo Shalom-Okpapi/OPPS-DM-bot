@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1795926571.5103774,
+      "fetched_at": 1795926877.6949577,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1442.9,
-          "merchant_name": "Ugodino8fx",
-          "completion_rate": 0.97,
-          "order_count": 48,
+          "price": 1442.99,
+          "merchant_name": "Alpha_Xchange",
+          "completion_rate": 0.99,
+          "order_count": 1649,
           "min_limit": 4500.0,
-          "max_limit": 66092.75,
-          "available": 45.8055,
+          "max_limit": 100000.0,
+          "available": 1210.5573,
           "payment_methods": [],
-          "adv_no": "2126604379217297408",
+          "adv_no": "2121676543189860352",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 0.98,
           "order_count": 7755,
           "min_limit": 50000.0,
-          "max_limit": 107496987.81,
-          "available": 74728.5282,
+          "max_limit": 107417046.19,
+          "available": 74672.9553,
           "payment_methods": [],
           "adv_no": "1967005452141383680",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -220,7 +220,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1795926572.767362,
+      "fetched_at": 1795926876.6032627,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
