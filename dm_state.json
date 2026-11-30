@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796069688.555339,
+      "fetched_at": 1796069976.2921424,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -68,15 +68,15 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1447.0,
-          "merchant_name": "Abby97",
-          "completion_rate": 1.0,
-          "order_count": 102,
-          "min_limit": 4500.0,
-          "max_limit": 200000.0,
-          "available": 4876.0861,
+          "price": 1447.1,
+          "merchant_name": "GoodFunds_Only",
+          "completion_rate": 0.99,
+          "order_count": 912,
+          "min_limit": 30000.0,
+          "max_limit": 1447100.0,
+          "available": 1000.0,
           "payment_methods": [],
-          "adv_no": "2127489552458149888",
+          "adv_no": "2112474176871251968",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -239,7 +239,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796069689.7794225,
+      "fetched_at": 1796069977.6399531,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -265,8 +265,8 @@
           "completion_rate": 1.0,
           "order_count": 477,
           "min_limit": 30.0,
-          "max_limit": 81510.613,
-          "available": 67925.5111,
+          "max_limit": 81453.497,
+          "available": 67877.9145,
           "payment_methods": [],
           "adv_no": "2029883488154591232",
           "link": "https://www.bybit.com/fiat/trade/otc"
