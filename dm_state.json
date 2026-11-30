@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796043274.6125455,
+      "fetched_at": 1796043518.209786,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1448.48,
-          "merchant_name": "DIGITAL~XCHANGE",
-          "completion_rate": 0.99,
-          "order_count": 1381,
-          "min_limit": 5000.0,
-          "max_limit": 66082.69,
-          "available": 45.6221,
+          "price": 1448.9,
+          "merchant_name": "Tochiba",
+          "completion_rate": 0.98,
+          "order_count": 99,
+          "min_limit": 35000.0,
+          "max_limit": 284246.07,
+          "available": 196.1806,
           "payment_methods": [],
-          "adv_no": "2127337392435724288",
+          "adv_no": "2064073290790121472",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1445.21,
           "merchant_name": "SOMICFUNDS",
           "completion_rate": 0.99,
-          "order_count": 748,
+          "order_count": 749,
           "min_limit": 30000.0,
           "max_limit": 129475.78,
           "available": 89.5896,
@@ -236,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796043275.7269888,
+      "fetched_at": 1796043519.3896782,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -247,8 +247,8 @@
           "completion_rate": 1.0,
           "order_count": 168,
           "min_limit": 50.0,
-          "max_limit": 1357.888,
-          "available": 1697.3606,
+          "max_limit": 1307.888,
+          "available": 1634.8606,
           "payment_methods": [],
           "adv_no": "1768869022963105792",
           "link": "https://www.bybit.com/fiat/trade/otc"
