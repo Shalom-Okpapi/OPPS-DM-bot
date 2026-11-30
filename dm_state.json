@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796013527.4733984,
+      "fetched_at": 1796013874.5489352,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1442.05,
-          "merchant_name": "JuliusDerrick.A",
+          "price": 1442.13,
+          "merchant_name": "Cmthesurvival",
           "completion_rate": 1.0,
-          "order_count": 32,
-          "min_limit": 20000.0,
-          "max_limit": 64892.25,
-          "available": 45.0,
+          "order_count": 147,
+          "min_limit": 10000.0,
+          "max_limit": 50000.0,
+          "available": 129.3886,
           "payment_methods": [],
-          "adv_no": "2104852318945366016",
+          "adv_no": "2108875578229448704",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1438.8,
           "merchant_name": "ELITE_XCHANGE",
           "completion_rate": 0.99,
-          "order_count": 13959,
+          "order_count": 13964,
           "min_limit": 50000.0,
           "max_limit": 137000000.0,
-          "available": 97568.1269,
+          "available": 97451.25,
           "payment_methods": [],
           "adv_no": "2103380789826387968",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -240,7 +240,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796013526.341724,
+      "fetched_at": 1796013875.73414,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
