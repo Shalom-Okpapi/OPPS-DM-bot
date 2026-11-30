@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796079203.0443583,
+      "fetched_at": 1796079521.9888299,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -68,15 +68,15 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1445.2,
-          "merchant_name": "FATHUL_BARI01",
+          "price": 1445.7,
+          "merchant_name": "ELITE_XCHANGE",
           "completion_rate": 0.99,
-          "order_count": 374,
-          "min_limit": 4500.0,
-          "max_limit": 71462695.44,
-          "available": 49448.3085,
+          "order_count": 14589,
+          "min_limit": 50000.0,
+          "max_limit": 137000000.0,
+          "available": 95141.5961,
           "payment_methods": [],
-          "adv_no": "2118474226212175872",
+          "adv_no": "2103380789826387968",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -239,22 +239,24 @@
       }
     },
     "USD": {
-      "fetched_at": 1796079201.8314884,
+      "fetched_at": 1796079523.1213417,
       "snapshot": {
         "buy": {
-          "platform": "Bybit",
+          "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "USD",
-          "price": 0.8,
-          "merchant_name": "DagestanDentist",
+          "price": 0.95,
+          "merchant_name": "vishal",
           "completion_rate": 1.0,
-          "order_count": 175,
-          "min_limit": 50.0,
-          "max_limit": 1307.888,
-          "available": 1634.8606,
-          "payment_methods": [],
-          "adv_no": "1768869022963105792",
-          "link": "https://www.bybit.com/fiat/trade/otc"
+          "order_count": 38,
+          "min_limit": 15.0,
+          "max_limit": 1500.0,
+          "available": 100.0,
+          "payment_methods": [
+            "Bank Transfer"
+          ],
+          "adv_no": "12960283774756909056",
+          "link": "https://c2c.binance.com/en/adv?code=12960283774756909056"
         },
         "sell": {
           "platform": "Bybit",
