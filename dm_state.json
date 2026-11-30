@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796075074.8039,
+      "fetched_at": 1796075374.8891516,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -82,21 +82,21 @@
       }
     },
     "EUR": {
-      "fetched_at": 1796071779.8685408,
+      "fetched_at": 1796075380.5640118,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "EUR",
           "price": 0.919,
-          "merchant_name": "BULL-RUN",
-          "completion_rate": 0.99,
-          "order_count": 501,
-          "min_limit": 5.0,
-          "max_limit": 50.0,
-          "available": 1869.4656,
+          "merchant_name": "alvik",
+          "completion_rate": 1.0,
+          "order_count": 6340,
+          "min_limit": 35.0,
+          "max_limit": 37253.723,
+          "available": 40537.2397,
           "payment_methods": [],
-          "adv_no": "2084548995777929216",
+          "adv_no": "2015119116726616064",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -117,7 +117,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1796071776.385583,
+      "fetched_at": 1796075377.5263345,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -140,23 +140,24 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 163.1,
-          "merchant_name": "LKRcrypto",
-          "completion_rate": 0.984,
-          "order_count": 177,
+          "price": 163.01,
+          "merchant_name": "Dbitcoin",
+          "completion_rate": 0.986,
+          "order_count": 209,
           "min_limit": 1000.0,
           "max_limit": 150000.0,
-          "available": 134.26,
+          "available": 210.07,
           "payment_methods": [
+            "Transfers with specific bank",
             "PayPay Money"
           ],
-          "adv_no": "12919509005719654400",
-          "link": "https://c2c.binance.com/en/adv?code=12919509005719654400"
+          "adv_no": "12959568611606069248",
+          "link": "https://c2c.binance.com/en/adv?code=12959568611606069248"
         }
       }
     },
     "CHF": {
-      "fetched_at": 1796071777.569135,
+      "fetched_at": 1796075378.5171413,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -202,7 +203,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1796071778.767157,
+      "fetched_at": 1796075379.519731,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -241,7 +242,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796075073.7287629,
+      "fetched_at": 1796075376.531083,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
