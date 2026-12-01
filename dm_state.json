@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796131119.6240292,
+      "fetched_at": 1796131407.6769059,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1441.0,
-          "merchant_name": "Andy_mfs",
+          "price": 1444.0,
+          "merchant_name": "Barbie exchange",
           "completion_rate": 1.0,
-          "order_count": 116,
+          "order_count": 119,
           "min_limit": 50000.0,
-          "max_limit": 144100.0,
-          "available": 100.0,
+          "max_limit": 500000.0,
+          "available": 1700.1488,
           "payment_methods": [],
-          "adv_no": "1973695517013372928",
+          "adv_no": "2093237938064760832",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1450.0,
           "merchant_name": "Abby97",
           "completion_rate": 0.98,
-          "order_count": 228,
+          "order_count": 230,
           "min_limit": 4500.0,
           "max_limit": 300000.0,
-          "available": 2384.4619,
+          "available": 2316.3533,
           "payment_methods": [],
           "adv_no": "2127489552458149888",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -236,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796131120.7742515,
+      "fetched_at": 1796131409.1526783,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -247,8 +247,8 @@
           "completion_rate": 1.0,
           "order_count": 179,
           "min_limit": 50.0,
-          "max_limit": 1307.888,
-          "available": 1634.8606,
+          "max_limit": 1257.888,
+          "available": 1572.3606,
           "payment_methods": [],
           "adv_no": "1768869022963105792",
           "link": "https://www.bybit.com/fiat/trade/otc"
