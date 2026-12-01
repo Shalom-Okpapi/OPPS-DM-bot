@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796089779.2253237,
+      "fetched_at": 1796090031.725656,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -82,7 +82,7 @@
       }
     },
     "EUR": {
-      "fetched_at": 1796086322.6532512,
+      "fetched_at": 1796089952.6996126,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -103,7 +103,7 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "EUR",
-          "price": 1.102,
+          "price": 1.101,
           "merchant_name": "letstradee",
           "completion_rate": 0.95,
           "order_count": 23,
@@ -117,7 +117,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1796086319.9973404,
+      "fetched_at": 1796089949.1531172,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -138,13 +138,13 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 166.5,
+          "price": 168.0,
           "merchant_name": "Dbitcoin",
           "completion_rate": 0.987,
-          "order_count": 222,
+          "order_count": 224,
           "min_limit": 2000.0,
           "max_limit": 150000.0,
-          "available": 100.0,
+          "available": 200.0,
           "payment_methods": [
             "Transfers with specific bank",
             "PayPay Money"
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1796086320.8398192,
+      "fetched_at": 1796089950.3838027,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -201,7 +201,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1796086321.745089,
+      "fetched_at": 1796089951.4639134,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -213,7 +213,7 @@
           "order_count": 27,
           "min_limit": 10.0,
           "max_limit": 5000.0,
-          "available": 2500.97,
+          "available": 2372.27,
           "payment_methods": [
             "Alipay"
           ],
@@ -240,7 +240,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796089780.3545558,
+      "fetched_at": 1796090030.453289,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -249,10 +249,10 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 0.99,
-          "order_count": 1263,
+          "order_count": 1265,
           "min_limit": 2.0,
           "max_limit": 10000.0,
-          "available": 20382.2216,
+          "available": 19979.378,
           "payment_methods": [],
           "adv_no": "2080967302742315008",
           "link": "https://www.bybit.com/fiat/trade/otc"
