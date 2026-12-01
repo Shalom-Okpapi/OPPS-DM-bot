@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796139576.8163192,
+      "fetched_at": 1796139876.7549632,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1445.0,
-          "merchant_name": "Dbrave",
+          "price": 1446.0,
+          "merchant_name": "Kral-Sam",
           "completion_rate": 1.0,
-          "order_count": 31,
-          "min_limit": 14400.0,
-          "max_limit": 144500.0,
-          "available": 100.0,
+          "order_count": 106,
+          "min_limit": 4500.0,
+          "max_limit": 50000.0,
+          "available": 172.2304,
           "payment_methods": [],
-          "adv_no": "1787495713606750208",
+          "adv_no": "2126179725492580352",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1445.0,
           "merchant_name": "GREENGATE.NG",
           "completion_rate": 0.98,
-          "order_count": 615,
+          "order_count": 619,
           "min_limit": 5000.0,
           "max_limit": 50000.0,
-          "available": 18701.6206,
+          "available": 18660.0982,
           "payment_methods": [],
           "adv_no": "2119143056459636736",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -238,7 +238,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796139577.9581091,
+      "fetched_at": 1796139877.6454215,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -249,8 +249,8 @@
           "completion_rate": 1.0,
           "order_count": 179,
           "min_limit": 50.0,
-          "max_limit": 1307.888,
-          "available": 1634.8606,
+          "max_limit": 1257.888,
+          "available": 1572.3606,
           "payment_methods": [],
           "adv_no": "1768869022963105792",
           "link": "https://www.bybit.com/fiat/trade/otc"
