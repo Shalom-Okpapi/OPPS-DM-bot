@@ -47,36 +47,36 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796138003.500822,
+      "fetched_at": 1796138325.1534135,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1445.99,
-          "merchant_name": "SNAP-PAY",
+          "price": 1446.0,
+          "merchant_name": "AAACCESSORIES",
           "completion_rate": 0.99,
-          "order_count": 217,
-          "min_limit": 9999.0,
-          "max_limit": 420432.14,
-          "available": 290.7573,
+          "order_count": 709,
+          "min_limit": 50000.0,
+          "max_limit": 908854.52,
+          "available": 628.5301,
           "payment_methods": [],
-          "adv_no": "2125164781540397056",
+          "adv_no": "2063974971959504896",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1446.1,
-          "merchant_name": "GoodFunds_Only",
+          "price": 1445.0,
+          "merchant_name": "GREENGATE.NG",
           "completion_rate": 0.99,
-          "order_count": 909,
+          "order_count": 608,
           "min_limit": 30000.0,
-          "max_limit": 50613.5,
-          "available": 35.0,
+          "max_limit": 200000.0,
+          "available": 18661.9215,
           "payment_methods": [],
-          "adv_no": "2112474176871251968",
+          "adv_no": "2119143056459636736",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -238,7 +238,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796138002.1280534,
+      "fetched_at": 1796138324.1040955,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -273,7 +273,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 1,
+  "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1795211585.6414843,
