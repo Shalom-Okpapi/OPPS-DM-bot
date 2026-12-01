@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796159376.6987336,
+      "fetched_at": 1796159599.1319625,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -59,7 +59,7 @@
           "order_count": 246,
           "min_limit": 4500.0,
           "max_limit": 100000.0,
-          "available": 3566.7948,
+          "available": 3497.6386,
           "payment_methods": [],
           "adv_no": "2127510236809494528",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -74,7 +74,7 @@
           "order_count": 474,
           "min_limit": 5000.0,
           "max_limit": 1000000.0,
-          "available": 49351.192,
+          "available": 49344.2647,
           "payment_methods": [],
           "adv_no": "2118086045590777856",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -82,21 +82,21 @@
       }
     },
     "EUR": {
-      "fetched_at": 1796155950.2827506,
+      "fetched_at": 1796159604.8966455,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "EUR",
-          "price": 0.919,
-          "merchant_name": "BULL-RUN",
+          "price": 0.92,
+          "merchant_name": "Zentra",
           "completion_rate": 0.99,
-          "order_count": 511,
-          "min_limit": 5.0,
+          "order_count": 2599,
+          "min_limit": 2.0,
           "max_limit": 50.0,
-          "available": 787.2464,
+          "available": 905.5429,
           "payment_methods": [],
-          "adv_no": "2084548995777929216",
+          "adv_no": "2126677401686650880",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -117,7 +117,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1796155946.773245,
+      "fetched_at": 1796159601.508183,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -154,7 +154,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1796155947.9109647,
+      "fetched_at": 1796159602.6362813,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -197,7 +197,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1796155949.0702567,
+      "fetched_at": 1796159603.7568789,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -205,11 +205,11 @@
           "fiat": "GBP",
           "price": 0.777,
           "merchant_name": "Fahari_Finance",
-          "completion_rate": 0.97,
-          "order_count": 32,
+          "completion_rate": 0.971,
+          "order_count": 33,
           "min_limit": 10.0,
           "max_limit": 5000.0,
-          "available": 970.21,
+          "available": 923.13,
           "payment_methods": [
             "Alipay"
           ],
@@ -234,7 +234,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796159375.8886583,
+      "fetched_at": 1796159600.362423,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
