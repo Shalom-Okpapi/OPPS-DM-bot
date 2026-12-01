@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796120021.358278,
+      "fetched_at": 1796120331.5752563,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1449.4,
-          "merchant_name": "UKASHA_MR",
-          "completion_rate": 1.0,
-          "order_count": 631,
-          "min_limit": 9000.0,
-          "max_limit": 5365616.47,
-          "available": 3701.957,
+          "price": 1449.9,
+          "merchant_name": "MARV_PAYS",
+          "completion_rate": 0.99,
+          "order_count": 47913,
+          "min_limit": 5000.0,
+          "max_limit": 100000.0,
+          "available": 1653.3229,
           "payment_methods": [],
-          "adv_no": "1908644613605363712",
+          "adv_no": "1767833474110619648",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1450.0,
           "merchant_name": "Abby97",
           "completion_rate": 1.0,
-          "order_count": 159,
+          "order_count": 162,
           "min_limit": 4500.0,
           "max_limit": 300000.0,
-          "available": 4812.2003,
+          "available": 4664.1797,
           "payment_methods": [],
           "adv_no": "2127489552458149888",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -232,7 +232,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796120022.586646,
+      "fetched_at": 1796120330.527888,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
