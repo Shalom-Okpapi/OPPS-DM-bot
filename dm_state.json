@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796231930.2070587,
+      "fetched_at": 1796232197.463647,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,10 +56,10 @@
           "price": 1446.0,
           "merchant_name": "MARV_PAYS",
           "completion_rate": 0.99,
-          "order_count": 46811,
+          "order_count": 46822,
           "min_limit": 5000.0,
           "max_limit": 100000.0,
-          "available": 738.9593,
+          "available": 517.2705,
           "payment_methods": [],
           "adv_no": "1767833474110619648",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -244,7 +244,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796231931.3867123,
+      "fetched_at": 1796232196.252649,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -279,7 +279,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 0,
+  "consecutive_poll_failures": 1,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1795211585.6414843,
