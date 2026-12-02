@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796241221.3067865,
+      "fetched_at": 1796241586.9683275,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
           "price": 1445.0,
-          "merchant_name": "OnlyWin",
-          "completion_rate": 1.0,
-          "order_count": 87,
-          "min_limit": 4500.0,
-          "max_limit": 197783.5,
-          "available": 136.8744,
+          "merchant_name": "Tochiba",
+          "completion_rate": 0.97,
+          "order_count": 171,
+          "min_limit": 50000.0,
+          "max_limit": 333961.75,
+          "available": 231.1154,
           "payment_methods": [],
-          "adv_no": "2067561735965552640",
+          "adv_no": "2064073290790121472",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1443.0,
           "merchant_name": "Sandi2",
           "completion_rate": 0.99,
-          "order_count": 395,
+          "order_count": 398,
           "min_limit": 4500.0,
           "max_limit": 200000.0,
-          "available": 3645.8511,
+          "available": 3549.5043,
           "payment_methods": [],
           "adv_no": "2128065944216547328",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -239,7 +239,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796241222.6483514,
+      "fetched_at": 1796241587.8469257,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
