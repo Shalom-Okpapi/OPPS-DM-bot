@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796169836.730357,
+      "fetched_at": 1796170172.5874777,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -239,24 +239,22 @@
       }
     },
     "USD": {
-      "fetched_at": 1796169835.0959826,
+      "fetched_at": 1796170173.6344223,
       "snapshot": {
         "buy": {
-          "platform": "Binance",
+          "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "USD",
-          "price": 0.95,
-          "merchant_name": "vishal",
-          "completion_rate": 1.0,
-          "order_count": 38,
-          "min_limit": 15.0,
-          "max_limit": 1500.0,
-          "available": 100.0,
-          "payment_methods": [
-            "Bank Transfer"
-          ],
-          "adv_no": "12960283774756909056",
-          "link": "https://c2c.binance.com/en/adv?code=12960283774756909056"
+          "price": 0.8,
+          "merchant_name": "JackyChee",
+          "completion_rate": 0.99,
+          "order_count": 1311,
+          "min_limit": 2.0,
+          "max_limit": 10000.0,
+          "available": 20835.2015,
+          "payment_methods": [],
+          "adv_no": "2080967302742315008",
+          "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
