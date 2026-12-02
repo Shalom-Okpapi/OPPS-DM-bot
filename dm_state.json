@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796194424.5351737,
+      "fetched_at": 1796194724.0500157,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1444.9,
-          "merchant_name": "AUL-BAWA-NGN",
+          "price": 1443.0,
+          "merchant_name": "GREENDIGPAY",
           "completion_rate": 0.99,
-          "order_count": 1123,
-          "min_limit": 4500.0,
-          "max_limit": 90279.37,
-          "available": 62.4814,
+          "order_count": 621,
+          "min_limit": 25000.0,
+          "max_limit": 300000.0,
+          "available": 2215.0998,
           "payment_methods": [],
-          "adv_no": "2120350275236282368",
+          "adv_no": "2062081939874082816",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1442.5,
           "merchant_name": "Danbarter",
           "completion_rate": 0.95,
-          "order_count": 208,
+          "order_count": 209,
           "min_limit": 50000.0,
-          "max_limit": 5696432.5,
-          "available": 3949.0,
+          "max_limit": 5554170.12,
+          "available": 3850.3779,
           "payment_methods": [],
           "adv_no": "2124139442512355328",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796194423.4013383,
+      "fetched_at": 1796194723.2418184,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
