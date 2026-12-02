@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796206481.7210476,
+      "fetched_at": 1796206726.5852623,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1441.98,
-          "merchant_name": "FUTURE_EXCHANGE",
-          "completion_rate": 0.96,
-          "order_count": 312,
-          "min_limit": 50000.0,
-          "max_limit": 1790504.11,
-          "available": 1241.6983,
+          "price": 1441.5,
+          "merchant_name": "KENOTECH",
+          "completion_rate": 1.0,
+          "order_count": 80,
+          "min_limit": 10000.0,
+          "max_limit": 62993.55,
+          "available": 43.7,
           "payment_methods": [],
-          "adv_no": "2034179451765051392",
+          "adv_no": "2051038672215470080",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1439.0,
           "merchant_name": "Sandi2",
           "completion_rate": 0.99,
-          "order_count": 302,
+          "order_count": 303,
           "min_limit": 4500.0,
           "max_limit": 50000.0,
-          "available": 3000.0,
+          "available": 2979.1522,
           "payment_methods": [],
           "adv_no": "2128065944216547328",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796206482.7670672,
+      "fetched_at": 1796206725.4528077,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -248,8 +248,8 @@
           "completion_rate": 1.0,
           "order_count": 175,
           "min_limit": 50.0,
-          "max_limit": 1157.888,
-          "available": 1447.3606,
+          "max_limit": 1207.888,
+          "available": 1509.8606,
           "payment_methods": [],
           "adv_no": "1768869022963105792",
           "link": "https://www.bybit.com/fiat/trade/otc"
