@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796196578.3686488,
+      "fetched_at": 1796196880.3041356,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1440.99,
-          "merchant_name": "GREENDIGPAY",
+          "price": 1440.0,
+          "merchant_name": "subbyboi",
           "completion_rate": 0.99,
-          "order_count": 627,
-          "min_limit": 25000.0,
-          "max_limit": 300000.0,
-          "available": 1852.4122,
+          "order_count": 396,
+          "min_limit": 50000.0,
+          "max_limit": 96504.76,
+          "available": 67.0172,
           "payment_methods": [],
-          "adv_no": "2062081939874082816",
+          "adv_no": "2126907626737991680",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -69,14 +69,14 @@
           "trade_type": "SELL",
           "fiat": "NGN",
           "price": 1440.1,
-          "merchant_name": "CashnCarry247",
-          "completion_rate": 1.0,
-          "order_count": 61,
-          "min_limit": 4500.0,
-          "max_limit": 27773993.54,
-          "available": 19286.1562,
+          "merchant_name": "Danbarter",
+          "completion_rate": 0.95,
+          "order_count": 213,
+          "min_limit": 50000.0,
+          "max_limit": 2615601.93,
+          "available": 1816.2641,
           "payment_methods": [],
-          "adv_no": "2127893749599006720",
+          "adv_no": "2124139442512355328",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -235,7 +235,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796196577.3013556,
+      "fetched_at": 1796196879.2171535,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
