@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796234903.7555816,
+      "fetched_at": 1796235208.5904715,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1444.5,
-          "merchant_name": "BYBlT_VERIFIED",
-          "completion_rate": 0.96,
-          "order_count": 141,
-          "min_limit": 4500.0,
-          "max_limit": 4374668.25,
-          "available": 3028.5,
+          "price": 1445.9,
+          "merchant_name": "MARV_PAYS",
+          "completion_rate": 0.99,
+          "order_count": 46963,
+          "min_limit": 5000.0,
+          "max_limit": 100000.0,
+          "available": 2000.0,
           "payment_methods": [],
-          "adv_no": "2118041317978013696",
+          "adv_no": "1767833474110619648",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1443.0,
           "merchant_name": "Sandi2",
           "completion_rate": 0.99,
-          "order_count": 358,
+          "order_count": 359,
           "min_limit": 4500.0,
           "max_limit": 200000.0,
-          "available": 4591.6008,
+          "available": 4588.131,
           "payment_methods": [],
           "adv_no": "2128065944216547328",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -239,7 +239,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796234902.556478,
+      "fetched_at": 1796235209.9069715,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
