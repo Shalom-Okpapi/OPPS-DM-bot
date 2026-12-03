@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796283524.093495,
+      "fetched_at": 1796283881.2892714,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -74,7 +74,7 @@
           "order_count": 760,
           "min_limit": 5000.0,
           "max_limit": 50000.0,
-          "available": 99.9298,
+          "available": 64.9398,
           "payment_methods": [],
           "adv_no": "2119143056459636736",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -82,7 +82,7 @@
       }
     },
     "EUR": {
-      "fetched_at": 1796279977.621442,
+      "fetched_at": 1796283647.9793103,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -91,10 +91,10 @@
           "price": 0.9,
           "merchant_name": "CryptoManukyan",
           "completion_rate": 0.98,
-          "order_count": 671,
+          "order_count": 673,
           "min_limit": 50.0,
-          "max_limit": 1208.218,
-          "available": 1342.4652,
+          "max_limit": 5122.096,
+          "available": 5691.2179,
           "payment_methods": [],
           "adv_no": "1713773332145823744",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -104,20 +104,20 @@
           "trade_type": "SELL",
           "fiat": "EUR",
           "price": 1.108,
-          "merchant_name": "Laseyjob",
-          "completion_rate": 1.0,
-          "order_count": 29,
-          "min_limit": 50.0,
-          "max_limit": 750.0,
-          "available": 19950.0,
+          "merchant_name": "Fastfund0",
+          "completion_rate": 0.97,
+          "order_count": 85,
+          "min_limit": 40.0,
+          "max_limit": 118.0,
+          "available": 20000.0,
           "payment_methods": [],
-          "adv_no": "2124768485338128384",
+          "adv_no": "2122036305241014272",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
     },
     "JPY": {
-      "fetched_at": 1796279975.0193894,
+      "fetched_at": 1796283644.5783942,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -138,7 +138,7 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 165.01,
+          "price": 163.33,
           "merchant_name": "Dbitcoin",
           "completion_rate": 0.974,
           "order_count": 327,
@@ -146,9 +146,9 @@
           "max_limit": 150000.0,
           "available": 93.52,
           "payment_methods": [
-            "Transfers with specific bank",
+            "Bank Transfer",
             "PayPay Money",
-            "Bank Transfer"
+            "Transfers with specific bank"
           ],
           "adv_no": "12959568611606069248",
           "link": "https://c2c.binance.com/en/adv?code=12959568611606069248"
@@ -156,7 +156,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1796279975.924969,
+      "fetched_at": 1796283645.9572337,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -180,25 +180,23 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.78,
-          "merchant_name": "MinameT",
-          "completion_rate": 1.0,
-          "order_count": 24,
+          "price": 0.828,
+          "merchant_name": "dejuredefacto",
+          "completion_rate": 0.967,
+          "order_count": 114,
           "min_limit": 50.0,
-          "max_limit": 100000.0,
-          "available": 58807.75,
+          "max_limit": 180.0,
+          "available": 217.4,
           "payment_methods": [
-            "Twint",
-            "Instant Transfer",
-            "Bank Transfer"
+            "Twint"
           ],
-          "adv_no": "12898485017285705728",
-          "link": "https://c2c.binance.com/en/adv?code=12898485017285705728"
+          "adv_no": "12956502321580949504",
+          "link": "https://c2c.binance.com/en/adv?code=12956502321580949504"
         }
       }
     },
     "GBP": {
-      "fetched_at": 1796279976.8220186,
+      "fetched_at": 1796283647.0373685,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -210,7 +208,7 @@
           "order_count": 290,
           "min_limit": 10.0,
           "max_limit": 280.0,
-          "available": 881.77,
+          "available": 906.92,
           "payment_methods": [
             "Faster Payments",
             "Bank Transfer"
@@ -238,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796283525.2470315,
+      "fetched_at": 1796283882.2727847,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -247,7 +245,7 @@
           "price": 0.8,
           "merchant_name": "ONLY-MLYSAN-MYR",
           "completion_rate": 0.99,
-          "order_count": 469,
+          "order_count": 470,
           "min_limit": 10.0,
           "max_limit": 447.241,
           "available": 559.0521,
