@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796337520.1859744,
+      "fetched_at": 1796337886.092055,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1444.0,
-          "merchant_name": "RodneyX",
-          "completion_rate": 1.0,
-          "order_count": 24,
+          "price": 1445.2,
+          "merchant_name": "GoldenXchange",
+          "completion_rate": 0.97,
+          "order_count": 189,
           "min_limit": 50000.0,
-          "max_limit": 57760.0,
-          "available": 40.0,
+          "max_limit": 500000.0,
+          "available": 1388.8711,
           "payment_methods": [],
-          "adv_no": "2128618197792813056",
+          "adv_no": "1964190593967955968",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1442.05,
           "merchant_name": "AdeSalam_Nexus",
           "completion_rate": 0.96,
-          "order_count": 581,
+          "order_count": 582,
           "min_limit": 20000.0,
           "max_limit": 3700000.0,
           "available": 49503.2683,
@@ -238,7 +238,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796337520.9875376,
+      "fetched_at": 1796337884.6782408,
       "snapshot": {
         "buy": {
           "platform": "Binance",
