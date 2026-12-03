@@ -47,36 +47,36 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796334272.5991354,
+      "fetched_at": 1796334520.7089288,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1447.0,
-          "merchant_name": "@Quickpayment",
+          "price": 1446.99,
+          "merchant_name": "Hopetrade",
           "completion_rate": 1.0,
-          "order_count": 25,
+          "order_count": 589,
           "min_limit": 5000.0,
-          "max_limit": 244473.1,
-          "available": 168.9517,
+          "max_limit": 100000.0,
+          "available": 603.6207,
           "payment_methods": [],
-          "adv_no": "2116973662431207424",
+          "adv_no": "2081075349460168704",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1442.01,
-          "merchant_name": "5STAR_GENERAL",
-          "completion_rate": 0.99,
-          "order_count": 1012,
-          "min_limit": 5000.0,
-          "max_limit": 1101823.97,
-          "available": 764.089,
+          "price": 1442.05,
+          "merchant_name": "AdeSalam_Nexus",
+          "completion_rate": 0.96,
+          "order_count": 570,
+          "min_limit": 20000.0,
+          "max_limit": 3700000.0,
+          "available": 50000.0,
           "payment_methods": [],
-          "adv_no": "1828924729667497984",
+          "adv_no": "2124192594658918400",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -235,7 +235,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796334271.3006556,
+      "fetched_at": 1796334522.279528,
       "snapshot": {
         "buy": {
           "platform": "Binance",
