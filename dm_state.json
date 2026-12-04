@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796396977.701999,
+      "fetched_at": 1796397201.0754287,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1450.0,
-          "merchant_name": "FAVOUR_",
-          "completion_rate": 0.97,
-          "order_count": 88,
-          "min_limit": 4500.0,
+          "price": 1449.0,
+          "merchant_name": "Binance0",
+          "completion_rate": 0.99,
+          "order_count": 102,
+          "min_limit": 50000.0,
           "max_limit": 50000.0,
-          "available": 400.0,
+          "available": 126.4457,
           "payment_methods": [],
-          "adv_no": "2127437465925464064",
+          "adv_no": "2128836908936032256",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -82,28 +82,28 @@
       }
     },
     "EUR": {
-      "fetched_at": 1796393385.576028,
+      "fetched_at": 1796397045.0877945,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "EUR",
-          "price": 0.922,
-          "merchant_name": "Ozzyk",
+          "price": 0.923,
+          "merchant_name": "alvik",
           "completion_rate": 1.0,
-          "order_count": 1196,
-          "min_limit": 50.0,
-          "max_limit": 2229.119,
-          "available": 2417.7006,
+          "order_count": 6114,
+          "min_limit": 35.0,
+          "max_limit": 31451.971,
+          "available": 34075.8091,
           "payment_methods": [],
-          "adv_no": "2102702183497998336",
+          "adv_no": "2015767511592116224",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "EUR",
-          "price": 1.105,
+          "price": 1.107,
           "merchant_name": "Semenyo",
           "completion_rate": 1.0,
           "order_count": 28,
@@ -117,46 +117,46 @@
       }
     },
     "JPY": {
-      "fetched_at": 1796393382.16391,
+      "fetched_at": 1796397041.9753299,
       "snapshot": {
         "buy": {
-          "platform": "Bybit",
+          "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "JPY",
-          "price": 168.0,
-          "merchant_name": "WUN-USDT-STORE",
-          "completion_rate": 1.0,
-          "order_count": 309,
-          "min_limit": 1000.0,
-          "max_limit": 168395.03,
-          "available": 1002.3514,
-          "payment_methods": [],
-          "adv_no": "1568966526221668352",
-          "link": "https://www.bybit.com/fiat/trade/otc"
+          "price": 183.0,
+          "merchant_name": "paypay-money-only",
+          "completion_rate": 0.999,
+          "order_count": 897,
+          "min_limit": 3000.0,
+          "max_limit": 40000.0,
+          "available": 698.85,
+          "payment_methods": [
+            "PayPay Money"
+          ],
+          "adv_no": "12961702031272456192",
+          "link": "https://c2c.binance.com/en/adv?code=12961702031272456192"
         },
         "sell": {
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 163.0,
-          "merchant_name": "Dbitcoin",
-          "completion_rate": 0.964,
-          "order_count": 391,
-          "min_limit": 150.0,
-          "max_limit": 98200.0,
-          "available": 165.75,
+          "price": 163.01,
+          "merchant_name": "DIZRO7899",
+          "completion_rate": 0.972,
+          "order_count": 238,
+          "min_limit": 1000.0,
+          "max_limit": 12700.0,
+          "available": 80.0,
           "payment_methods": [
-            "Bank Transfer",
-            "PayPay Money",
-            "Transfers with specific bank"
+            "PayPay Money"
           ],
-          "adv_no": "12959568611606069248",
-          "link": "https://c2c.binance.com/en/adv?code=12959568611606069248"
+          "adv_no": "12951512972230643712",
+          "link": "https://c2c.binance.com/en/adv?code=12951512972230643712"
         }
       }
     },
     "CHF": {
-      "fetched_at": 1796393383.4045808,
+      "fetched_at": 1796397043.0592227,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -165,10 +165,10 @@
           "price": 0.999,
           "merchant_name": "Best_Twint_Exchange",
           "completion_rate": 0.993,
-          "order_count": 249,
+          "order_count": 252,
           "min_limit": 5.0,
           "max_limit": 3000.0,
-          "available": 8552.45,
+          "available": 7431.33,
           "payment_methods": [
             "Instant Transfer",
             "Bank Transfer",
@@ -185,7 +185,7 @@
           "price": 0.824,
           "merchant_name": "Best_Twint_Exchange",
           "completion_rate": 0.993,
-          "order_count": 249,
+          "order_count": 252,
           "min_limit": 5.0,
           "max_limit": 100000.0,
           "available": 1923097.55,
@@ -202,7 +202,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1796393384.536829,
+      "fetched_at": 1796397044.1315231,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -225,7 +225,7 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "GBP",
-          "price": 0.926,
+          "price": 0.924,
           "merchant_name": "Semenyo",
           "completion_rate": 1.0,
           "order_count": 28,
@@ -239,7 +239,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796396976.2858875,
+      "fetched_at": 1796397202.653301,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -250,8 +250,8 @@
           "completion_rate": 1.0,
           "order_count": 187,
           "min_limit": 50.0,
-          "max_limit": 1007.888,
-          "available": 1259.8606,
+          "max_limit": 907.888,
+          "available": 1134.8606,
           "payment_methods": [],
           "adv_no": "1768869022963105792",
           "link": "https://www.bybit.com/fiat/trade/otc"
