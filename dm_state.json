@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796357374.5385935,
+      "fetched_at": 1796357622.308206,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1447.03,
-          "merchant_name": "PABLOcito",
+          "price": 1447.35,
+          "merchant_name": "Hopetrade",
           "completion_rate": 1.0,
-          "order_count": 172,
-          "min_limit": 4500.0,
-          "max_limit": 165286.56,
-          "available": 114.2247,
+          "order_count": 589,
+          "min_limit": 5000.0,
+          "max_limit": 100000.0,
+          "available": 603.6207,
           "payment_methods": [],
-          "adv_no": "2121300035556360192",
+          "adv_no": "2081075349460168704",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1439.83,
           "merchant_name": "UniqueTrader",
           "completion_rate": 1.0,
-          "order_count": 10176,
+          "order_count": 10182,
           "min_limit": 50000.0,
           "max_limit": 137000000.0,
-          "available": 95430.4775,
+          "available": 95186.2045,
           "payment_methods": [],
           "adv_no": "2080904430369914880",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -240,7 +240,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796357373.352989,
+      "fetched_at": 1796357621.1503108,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
