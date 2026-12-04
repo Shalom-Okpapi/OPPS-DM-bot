@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796398175.611684,
+      "fetched_at": 1796398408.0366936,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -71,10 +71,10 @@
           "price": 1446.5,
           "merchant_name": "GoodFunds_Only",
           "completion_rate": 0.99,
-          "order_count": 908,
+          "order_count": 910,
           "min_limit": 30000.0,
-          "max_limit": 292395.07,
-          "available": 202.1397,
+          "max_limit": 242395.21,
+          "available": 167.5736,
           "payment_methods": [],
           "adv_no": "2112474176871251968",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -239,7 +239,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796398174.4028645,
+      "fetched_at": 1796398408.96069,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -274,7 +274,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 0,
+  "consecutive_poll_failures": 1,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1795211585.6414843,
