@@ -47,36 +47,36 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796375621.533139,
+      "fetched_at": 1796375924.3062143,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1446.98,
-          "merchant_name": "AdmXCHANGE",
-          "completion_rate": 1.0,
-          "order_count": 52,
+          "price": 1444.0,
+          "merchant_name": "ALLYMAN",
+          "completion_rate": 0.98,
+          "order_count": 99,
           "min_limit": 4500.0,
-          "max_limit": 50000.0,
-          "available": 105.5471,
+          "max_limit": 183877.51,
+          "available": 127.339,
           "payment_methods": [],
-          "adv_no": "2128408620483313664",
+          "adv_no": "2031322264863911936",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1443.22,
-          "merchant_name": "QUICK_PAYMENT@1",
-          "completion_rate": 0.96,
-          "order_count": 51,
-          "min_limit": 30000.0,
-          "max_limit": 943466.68,
-          "available": 653.7234,
+          "price": 1445.0,
+          "merchant_name": "MEKSPAY",
+          "completion_rate": 0.97,
+          "order_count": 409,
+          "min_limit": 4500.0,
+          "max_limit": 100000.0,
+          "available": 3958.4776,
           "payment_methods": [],
-          "adv_no": "2127498418977255424",
+          "adv_no": "2128780672098070528",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -235,7 +235,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796375622.405541,
+      "fetched_at": 1796375923.220872,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
