@@ -47,33 +47,33 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796369073.4316804,
+      "fetched_at": 1796369322.6428516,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1446.5,
-          "merchant_name": "Marine001",
+          "price": 1447.0,
+          "merchant_name": "Hopetrade",
           "completion_rate": 1.0,
-          "order_count": 290,
-          "min_limit": 50000.0,
-          "max_limit": 500000.0,
-          "available": 923.8398,
+          "order_count": 608,
+          "min_limit": 5000.0,
+          "max_limit": 100000.0,
+          "available": 72.5824,
           "payment_methods": [],
-          "adv_no": "2119641998746132480",
+          "adv_no": "2081075349460168704",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1443.05,
+          "price": 1443.5,
           "merchant_name": "QUICK_PAYMENT@1",
           "completion_rate": 0.95,
           "order_count": 43,
           "min_limit": 30000.0,
-          "max_limit": 1829022.58,
+          "max_limit": 1829592.94,
           "available": 1267.47,
           "payment_methods": [],
           "adv_no": "2127498418977255424",
@@ -239,7 +239,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796369072.5246232,
+      "fetched_at": 1796369321.2501109,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
