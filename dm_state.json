@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796474973.499232,
+      "fetched_at": 1796475274.965108,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1454.5,
-          "merchant_name": "Zikconnect",
+          "price": 1454.0,
+          "merchant_name": "EricK",
           "completion_rate": 1.0,
-          "order_count": 233,
-          "min_limit": 30000.0,
-          "max_limit": 71898.69,
-          "available": 49.4319,
+          "order_count": 229,
+          "min_limit": 4500.0,
+          "max_limit": 200000.0,
+          "available": 2724.897,
           "payment_methods": [],
-          "adv_no": "2031760777403531264",
+          "adv_no": "2129196528786046976",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1451.75,
           "merchant_name": "MARK EXCHANGE",
           "completion_rate": 0.99,
-          "order_count": 2461,
+          "order_count": 2466,
           "min_limit": 50000.0,
-          "max_limit": 567805.26,
-          "available": 391.1178,
+          "max_limit": 771532.53,
+          "available": 531.45,
           "payment_methods": [],
           "adv_no": "1838299217289146368",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -235,7 +235,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796474974.5590947,
+      "fetched_at": 1796475273.5263863,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
