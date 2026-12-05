@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796441622.369994,
+      "fetched_at": 1796441921.3079965,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -68,15 +68,15 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1448.69,
-          "merchant_name": "MARK EXCHANGE",
-          "completion_rate": 0.99,
-          "order_count": 2386,
+          "price": 1448.0,
+          "merchant_name": "Transporter=EX",
+          "completion_rate": 1.0,
+          "order_count": 41,
           "min_limit": 50000.0,
-          "max_limit": 138617.32,
-          "available": 95.6846,
+          "max_limit": 500000.0,
+          "available": 1500.0,
           "payment_methods": [],
-          "adv_no": "1838299217289146368",
+          "adv_no": "2127799465989910528",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -241,7 +241,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796441621.2041721,
+      "fetched_at": 1796441920.1814282,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -250,7 +250,7 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 0.99,
-          "order_count": 1360,
+          "order_count": 1361,
           "min_limit": 2.0,
           "max_limit": 10000.0,
           "available": 14505.4811,
