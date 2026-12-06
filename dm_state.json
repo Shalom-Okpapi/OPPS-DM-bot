@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796519093.7456565,
+      "fetched_at": 1796519689.4169903,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -59,7 +59,7 @@
           "order_count": 110,
           "min_limit": 10000.0,
           "max_limit": 50000.0,
-          "available": 423.0595,
+          "available": 409.3042,
           "payment_methods": [],
           "adv_no": "2129164078374551552",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -71,10 +71,10 @@
           "price": 1452.05,
           "merchant_name": "ELITE_XCHANGE",
           "completion_rate": 0.99,
-          "order_count": 13375,
+          "order_count": 13381,
           "min_limit": 50000.0,
           "max_limit": 137000000.0,
-          "available": 94790.4825,
+          "available": 94424.2597,
           "payment_methods": [],
           "adv_no": "2103380789826387968",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796519094.9480934,
+      "fetched_at": 1796519690.4084232,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -272,7 +272,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 0,
+  "consecutive_poll_failures": 1,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1795211585.6414843,
