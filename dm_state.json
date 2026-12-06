@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796586578.4117377,
+      "fetched_at": 1796586873.0710723,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1454.0,
-          "merchant_name": "\ud835\udc02\ud835\udc2b\ud835\udc32\ud835\udc29\ud835\udc2d\ud835\udc28_\ud835\udc01\ud835\udc28\ud835\udc2cs",
-          "completion_rate": 0.99,
-          "order_count": 833,
+          "price": 1460.0,
+          "merchant_name": "bomai",
+          "completion_rate": 0.95,
+          "order_count": 41,
           "min_limit": 4500.0,
-          "max_limit": 50000.0,
-          "available": 61.8611,
+          "max_limit": 73000.0,
+          "available": 50.0,
           "payment_methods": [],
-          "adv_no": "2122789208577040384",
+          "adv_no": "2128593296801361920",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1457.0,
           "merchant_name": "ForbesEmpire-2",
           "completion_rate": 0.98,
-          "order_count": 1989,
+          "order_count": 1990,
           "min_limit": 50000.0,
           "max_limit": 2602323.22,
           "available": 1786.0832,
@@ -232,7 +232,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796586577.075053,
+      "fetched_at": 1796586872.328502,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
