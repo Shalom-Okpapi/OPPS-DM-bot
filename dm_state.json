@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796666083.0834322,
+      "fetched_at": 1796666294.4783874,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -69,14 +69,14 @@
           "trade_type": "SELL",
           "fiat": "NGN",
           "price": 1463.5,
-          "merchant_name": "keengdavid",
+          "merchant_name": "ForbesEmpire-2",
           "completion_rate": 0.98,
-          "order_count": 8733,
+          "order_count": 2113,
           "min_limit": 50000.0,
-          "max_limit": 20669616.09,
-          "available": 14123.4138,
+          "max_limit": 2684834.65,
+          "available": 1834.53,
           "payment_methods": [],
-          "adv_no": "1967005452141383680",
+          "adv_no": "2129651214180130816",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -238,7 +238,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796666082.233154,
+      "fetched_at": 1796666295.6305046,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -273,7 +273,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 0,
+  "consecutive_poll_failures": 1,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1795211585.6414843,
