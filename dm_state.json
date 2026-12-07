@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796666294.4783874,
+      "fetched_at": 1796666627.8606243,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -68,15 +68,15 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1463.5,
-          "merchant_name": "ForbesEmpire-2",
+          "price": 1463.6,
+          "merchant_name": "SOMICFUNDS",
           "completion_rate": 0.98,
-          "order_count": 2113,
-          "min_limit": 50000.0,
-          "max_limit": 2684834.65,
-          "available": 1834.53,
+          "order_count": 898,
+          "min_limit": 30000.0,
+          "max_limit": 286865.6,
+          "available": 196.0,
           "payment_methods": [],
-          "adv_no": "2129651214180130816",
+          "adv_no": "2119774497811931136",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -238,7 +238,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796666295.6305046,
+      "fetched_at": 1796666626.6688821,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -249,8 +249,8 @@
           "completion_rate": 1.0,
           "order_count": 206,
           "min_limit": 50.0,
-          "max_limit": 135.972,
-          "available": 169.9656,
+          "max_limit": 85.972,
+          "available": 107.4656,
           "payment_methods": [],
           "adv_no": "1768869022963105792",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -273,7 +273,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 1,
+  "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1795211585.6414843,
