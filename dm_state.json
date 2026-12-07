@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796669327.1788578,
+      "fetched_at": 1796669629.2795277,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1460.0,
-          "merchant_name": "bomai",
-          "completion_rate": 0.95,
-          "order_count": 41,
-          "min_limit": 4500.0,
-          "max_limit": 63001.04,
-          "available": 43.1514,
+          "price": 1465.9,
+          "merchant_name": "SNAP-PAY",
+          "completion_rate": 0.99,
+          "order_count": 417,
+          "min_limit": 9999.0,
+          "max_limit": 124654.56,
+          "available": 85.0362,
           "payment_methods": [],
-          "adv_no": "2128593296801361920",
+          "adv_no": "2125164781540397056",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -70,11 +70,11 @@
           "fiat": "NGN",
           "price": 1463.5,
           "merchant_name": "Gbreezyexchange",
-          "completion_rate": 0.95,
-          "order_count": 46,
+          "completion_rate": 0.96,
+          "order_count": 48,
           "min_limit": 5000.0,
-          "max_limit": 276999.13,
-          "available": 189.2717,
+          "max_limit": 130649.13,
+          "available": 89.2717,
           "payment_methods": [],
           "adv_no": "1971202100339576832",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -236,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796669325.8809605,
+      "fetched_at": 1796669630.4369586,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
