@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796753926.5595732,
+      "fetched_at": 1796754198.8664231,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1470.0,
-          "merchant_name": "HARLY-BABA",
-          "completion_rate": 1.0,
-          "order_count": 164,
-          "min_limit": 10000.0,
-          "max_limit": 50000.0,
-          "available": 97.9592,
+          "price": 1471.99,
+          "merchant_name": ".\u4e97.",
+          "completion_rate": 0.99,
+          "order_count": 1165,
+          "min_limit": 4500.0,
+          "max_limit": 74334.17,
+          "available": 50.4991,
           "payment_methods": [],
-          "adv_no": "2130363990653972480",
+          "adv_no": "2106815653076164608",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1471.0,
           "merchant_name": "ForbesEmpire-2",
           "completion_rate": 0.98,
-          "order_count": 2246,
+          "order_count": 2249,
           "min_limit": 50000.0,
-          "max_limit": 3040219.99,
-          "available": 2066.7709,
+          "max_limit": 1086279.22,
+          "available": 738.4631,
           "payment_methods": [],
           "adv_no": "2129651214180130816",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796753925.307739,
+      "fetched_at": 1796754197.2921367,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -272,7 +272,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 0,
+  "consecutive_poll_failures": 1,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1795211585.6414843,
