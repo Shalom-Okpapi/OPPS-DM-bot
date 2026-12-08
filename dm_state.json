@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796751290.6844628,
+      "fetched_at": 1796751576.0953968,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1472.8,
-          "merchant_name": "Zikconnect",
+          "price": 1472.0,
+          "merchant_name": "Xcellenzy",
           "completion_rate": 1.0,
-          "order_count": 238,
-          "min_limit": 30000.0,
-          "max_limit": 178208.94,
-          "available": 121.0001,
+          "order_count": 50,
+          "min_limit": 10000.0,
+          "max_limit": 50000.0,
+          "available": 291.3365,
           "payment_methods": [],
-          "adv_no": "2031760777403531264",
+          "adv_no": "2127323973759283200",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1470.0,
           "merchant_name": "Kings=Xchange",
           "completion_rate": 0.98,
-          "order_count": 580,
+          "order_count": 581,
           "min_limit": 40000.0,
           "max_limit": 264600.0,
           "available": 180.0,
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796751291.9254766,
+      "fetched_at": 1796751575.3036838,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -246,7 +246,7 @@
           "price": 0.999,
           "merchant_name": "GEO_PAPA",
           "completion_rate": 1.0,
-          "order_count": 1707,
+          "order_count": 1709,
           "min_limit": 3.0,
           "max_limit": 3000.0,
           "available": 5561.0224,
