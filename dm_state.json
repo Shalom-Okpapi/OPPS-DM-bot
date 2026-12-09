@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796835221.7883735,
+      "fetched_at": 1796835528.9476392,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1482.5,
-          "merchant_name": "Zikconnect",
-          "completion_rate": 1.0,
-          "order_count": 274,
-          "min_limit": 30000.0,
-          "max_limit": 229787.5,
-          "available": 155.0,
+          "price": 1480.0,
+          "merchant_name": "bomai",
+          "completion_rate": 0.95,
+          "order_count": 44,
+          "min_limit": 4500.0,
+          "max_limit": 148000.0,
+          "available": 100.0,
           "payment_methods": [],
-          "adv_no": "2031760777403531264",
+          "adv_no": "2128593296801361920",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1483.73,
           "merchant_name": "\ud835\udc02\ud835\udc2b\ud835\udc32\ud835\udc29\ud835\udc2d\ud835\udc28_\ud835\udc0f\ud835\udc28\ud835\udc22\ud835\udc27t",
           "completion_rate": 0.99,
-          "order_count": 1174,
+          "order_count": 1176,
           "min_limit": 4500.0,
           "max_limit": 50000.0,
           "available": 49989.503,
@@ -241,7 +241,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796835222.7780287,
+      "fetched_at": 1796835529.8447895,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
