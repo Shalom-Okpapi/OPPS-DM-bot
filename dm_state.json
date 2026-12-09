@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796824356.269928,
+      "fetched_at": 1796824952.0452754,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1483.48,
-          "merchant_name": "GEEBENZ01",
+          "price": 1483.0,
+          "merchant_name": "Zikconnect",
           "completion_rate": 1.0,
-          "order_count": 87,
-          "min_limit": 50000.0,
-          "max_limit": 1808475.01,
-          "available": 1219.0761,
+          "order_count": 263,
+          "min_limit": 30000.0,
+          "max_limit": 129021.0,
+          "available": 87.0,
           "payment_methods": [],
-          "adv_no": "2049247830517608448",
+          "adv_no": "2031760777403531264",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1481.0,
           "merchant_name": "\ud835\udc02\ud835\udc2b\ud835\udc32\ud835\udc29\ud835\udc2d\ud835\udc28_\ud835\udc0f\ud835\udc28\ud835\udc22\ud835\udc27t",
           "completion_rate": 0.99,
-          "order_count": 1044,
+          "order_count": 1051,
           "min_limit": 4500.0,
           "max_limit": 50000.0,
-          "available": 466.3102,
+          "available": 457.9292,
           "payment_methods": [],
           "adv_no": "2130017920468037632",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -236,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796824357.1898556,
+      "fetched_at": 1796824953.2275429,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
