@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796823522.4599302,
+      "fetched_at": 1796823828.1717873,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1483.99,
-          "merchant_name": "SNAP-PAY",
+          "price": 1483.0,
+          "merchant_name": "Kral-Sam",
           "completion_rate": 0.98,
-          "order_count": 479,
-          "min_limit": 9999.0,
-          "max_limit": 157948.47,
-          "available": 106.435,
+          "order_count": 955,
+          "min_limit": 4500.0,
+          "max_limit": 60000.0,
+          "available": 245.0,
           "payment_methods": [],
-          "adv_no": "2125164781540397056",
+          "adv_no": "2126179725492580352",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1481.0,
           "merchant_name": "\ud835\udc02\ud835\udc2b\ud835\udc32\ud835\udc29\ud835\udc2d\ud835\udc28_\ud835\udc0f\ud835\udc28\ud835\udc22\ud835\udc27t",
           "completion_rate": 0.99,
-          "order_count": 1035,
+          "order_count": 1039,
           "min_limit": 4500.0,
           "max_limit": 50000.0,
           "available": 471.3103,
@@ -236,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796823521.489343,
+      "fetched_at": 1796823829.2754428,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
