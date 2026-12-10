@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796922820.5661416,
+      "fetched_at": 1796923125.170621,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1493.0,
-          "merchant_name": "Galadima_fx",
-          "completion_rate": 0.99,
-          "order_count": 1153,
-          "min_limit": 5000.0,
-          "max_limit": 200000.0,
-          "available": 298.6136,
+          "price": 1490.0,
+          "merchant_name": "Andy_mfs",
+          "completion_rate": 1.0,
+          "order_count": 123,
+          "min_limit": 50000.0,
+          "max_limit": 150000.0,
+          "available": 101.0,
           "payment_methods": [],
-          "adv_no": "2065070639448502272",
+          "adv_no": "1973695517013372928",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 0.98,
           "order_count": 879,
           "min_limit": 30000.0,
-          "max_limit": 745010.0,
-          "available": 500.0,
+          "max_limit": 670509.0,
+          "available": 450.0,
           "payment_methods": [],
           "adv_no": "2119774497811931136",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796922819.5964453,
+      "fetched_at": 1796923124.0630047,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
