@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796911773.7324991,
+      "fetched_at": 1796912072.8934119,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1493.0,
-          "merchant_name": "Phemix",
+          "price": 1492.9,
+          "merchant_name": "Zikconnect",
           "completion_rate": 1.0,
-          "order_count": 56,
-          "min_limit": 10000.0,
-          "max_limit": 340404.0,
-          "available": 228.0,
+          "order_count": 296,
+          "min_limit": 30000.0,
+          "max_limit": 74645.0,
+          "available": 50.0,
           "payment_methods": [],
-          "adv_no": "1976305324006141952",
+          "adv_no": "2031760777403531264",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -72,7 +72,7 @@
           "merchant_name": "SOMICFUNDS",
           "completion_rate": 0.98,
           "order_count": 870,
-          "min_limit": 30000.0,
+          "min_limit": 20000.0,
           "max_limit": 222672.61,
           "available": 149.4427,
           "payment_methods": [],
@@ -238,7 +238,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796911774.8629816,
+      "fetched_at": 1796912073.8863404,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
