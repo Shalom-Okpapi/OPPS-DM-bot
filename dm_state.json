@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796924930.5187614,
+      "fetched_at": 1796925225.5730734,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1493.0,
-          "merchant_name": "FXSPOT.org",
-          "completion_rate": 1.0,
-          "order_count": 99,
-          "min_limit": 5000.0,
-          "max_limit": 52400.41,
-          "available": 35.0974,
+          "price": 1492.95,
+          "merchant_name": "SNAP-PAY",
+          "completion_rate": 0.99,
+          "order_count": 529,
+          "min_limit": 9999.0,
+          "max_limit": 554956.83,
+          "available": 371.7183,
           "payment_methods": [],
-          "adv_no": "2070394340914896896",
+          "adv_no": "2125164781540397056",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1490.02,
           "merchant_name": "SOMICFUNDS",
           "completion_rate": 0.98,
-          "order_count": 882,
+          "order_count": 883,
           "min_limit": 30000.0,
-          "max_limit": 496176.66,
-          "available": 333.0,
+          "max_limit": 385691.22,
+          "available": 258.8497,
           "payment_methods": [],
           "adv_no": "2119774497811931136",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -240,7 +240,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796924931.6732585,
+      "fetched_at": 1796925224.3796372,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
