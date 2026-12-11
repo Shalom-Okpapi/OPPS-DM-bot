@@ -47,33 +47,33 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797016422.4608438,
+      "fetched_at": 1797016719.6349874,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
           "price": 1498.0,
-          "merchant_name": "Alpha_Pips",
+          "merchant_name": "MACHUA_B",
           "completion_rate": 0.98,
-          "order_count": 63,
-          "min_limit": 6000.0,
-          "max_limit": 51396.82,
-          "available": 34.3103,
+          "order_count": 385,
+          "min_limit": 50000.0,
+          "max_limit": 350000.0,
+          "available": 528.9838,
           "payment_methods": [],
-          "adv_no": "2130421673956388864",
+          "adv_no": "2025021845203087360",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1494.27,
+          "price": 1494.57,
           "merchant_name": "Danbarter",
           "completion_rate": 0.95,
           "order_count": 407,
           "min_limit": 20000.0,
-          "max_limit": 1333523.6,
+          "max_limit": 1333791.33,
           "available": 892.4248,
           "payment_methods": [],
           "adv_no": "2124139442512355328",
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797016423.5048559,
+      "fetched_at": 1797016720.8554986,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -248,8 +248,8 @@
           "completion_rate": 1.0,
           "order_count": 217,
           "min_limit": 50.0,
-          "max_limit": 795.0,
-          "available": 993.75,
+          "max_limit": 639.878,
+          "available": 799.8486,
           "payment_methods": [],
           "adv_no": "1768869022963105792",
           "link": "https://www.bybit.com/fiat/trade/otc"
