@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1796960373.0198114,
+      "fetched_at": 1796960677.9350553,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -82,7 +82,7 @@
       }
     },
     "EUR": {
-      "fetched_at": 1796957080.426681,
+      "fetched_at": 1796960682.3795881,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -91,10 +91,10 @@
           "price": 0.929,
           "merchant_name": "alvik",
           "completion_rate": 1.0,
-          "order_count": 5994,
+          "order_count": 5995,
           "min_limit": 50.0,
           "max_limit": 300.0,
-          "available": 48677.3628,
+          "available": 48611.055,
           "payment_methods": [],
           "adv_no": "2038225274208436224",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -103,7 +103,7 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "EUR",
-          "price": 1.113,
+          "price": 1.114,
           "merchant_name": "SATOSHI9",
           "completion_rate": 1.0,
           "order_count": 22,
@@ -117,7 +117,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1796957077.0689008,
+      "fetched_at": 1796960678.992238,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -140,8 +140,8 @@
           "fiat": "JPY",
           "price": 155.0,
           "merchant_name": "vuonghbn",
-          "completion_rate": 1.0,
-          "order_count": 43,
+          "completion_rate": 0.97,
+          "order_count": 42,
           "min_limit": 250.0,
           "max_limit": 46500.0,
           "available": 300.0,
@@ -152,7 +152,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1796957078.1612153,
+      "fetched_at": 1796960680.0690396,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -172,30 +172,11 @@
           "adv_no": "12915872893755219968",
           "link": "https://c2c.binance.com/en/adv?code=12915872893755219968"
         },
-        "sell": {
-          "platform": "Binance",
-          "trade_type": "SELL",
-          "fiat": "CHF",
-          "price": 0.74,
-          "merchant_name": "Helvetic",
-          "completion_rate": 0.954,
-          "order_count": 61,
-          "min_limit": 20.0,
-          "max_limit": 20000.0,
-          "available": 30000.0,
-          "payment_methods": [
-            "Twint",
-            "Instant Transfer",
-            "Bank Transfer",
-            "Cash Deposit to Bank"
-          ],
-          "adv_no": "12962461878203375616",
-          "link": "https://c2c.binance.com/en/adv?code=12962461878203375616"
-        }
+        "sell": null
       }
     },
     "GBP": {
-      "fetched_at": 1796957079.242844,
+      "fetched_at": 1796960681.209332,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -232,7 +213,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1796960371.8155603,
+      "fetched_at": 1796960676.3789856,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
