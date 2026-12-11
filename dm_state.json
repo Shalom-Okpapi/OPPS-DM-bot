@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797018280.988174,
+      "fetched_at": 1797018575.6584108,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1498.0,
-          "merchant_name": "DON-BABA",
-          "completion_rate": 0.99,
-          "order_count": 321,
+          "price": 1499.49,
+          "merchant_name": "Hopetrade",
+          "completion_rate": 1.0,
+          "order_count": 590,
           "min_limit": 5000.0,
-          "max_limit": 57673.0,
-          "available": 38.5,
+          "max_limit": 100000.0,
+          "available": 982.4755,
           "payment_methods": [],
-          "adv_no": "1908403293708460032",
+          "adv_no": "2081075349460168704",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 0.95,
           "order_count": 407,
           "min_limit": 20000.0,
-          "max_limit": 1334184.0,
-          "available": 892.4248,
+          "max_limit": 1276684.12,
+          "available": 853.9636,
           "payment_methods": [],
           "adv_no": "2124139442512355328",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797018281.8748991,
+      "fetched_at": 1797018574.319484,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -248,8 +248,8 @@
           "completion_rate": 1.0,
           "order_count": 217,
           "min_limit": 50.0,
-          "max_limit": 850.0,
-          "available": 1062.5,
+          "max_limit": 795.385,
+          "available": 994.2314,
           "payment_methods": [],
           "adv_no": "1768869022963105792",
           "link": "https://www.bybit.com/fiat/trade/otc"
