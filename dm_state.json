@@ -47,10 +47,38 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797020921.1698673,
+      "fetched_at": 1797021276.9231586,
       "snapshot": {
-        "buy": null,
-        "sell": null
+        "buy": {
+          "platform": "Bybit",
+          "trade_type": "BUY",
+          "fiat": "NGN",
+          "price": 1499.98,
+          "merchant_name": "Hopetrade",
+          "completion_rate": 1.0,
+          "order_count": 596,
+          "min_limit": 5000.0,
+          "max_limit": 200000.0,
+          "available": 650.301,
+          "payment_methods": [],
+          "adv_no": "2081075349460168704",
+          "link": "https://www.bybit.com/fiat/trade/otc"
+        },
+        "sell": {
+          "platform": "Bybit",
+          "trade_type": "SELL",
+          "fiat": "NGN",
+          "price": 1500.0,
+          "merchant_name": "EricK",
+          "completion_rate": 1.0,
+          "order_count": 582,
+          "min_limit": 4500.0,
+          "max_limit": 100000.0,
+          "available": 2791.0312,
+          "payment_methods": [],
+          "adv_no": "2131478768865361920",
+          "link": "https://www.bybit.com/fiat/trade/otc"
+        }
       }
     },
     "EUR": {
@@ -207,43 +235,37 @@
       }
     },
     "USD": {
-      "fetched_at": 1797020916.6295843,
+      "fetched_at": 1797021275.8086925,
       "snapshot": {
         "buy": {
-          "platform": "Binance",
+          "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "USD",
-          "price": 1.002,
-          "merchant_name": "__F_O_M_A__",
-          "completion_rate": 0.993,
-          "order_count": 1289,
+          "price": 0.8,
+          "merchant_name": "DagestanDentist",
+          "completion_rate": 1.0,
+          "order_count": 219,
           "min_limit": 50.0,
-          "max_limit": 999.0,
-          "available": 719.08,
-          "payment_methods": [
-            "Credit Bank of Peru",
-            "Banco de Credito",
-            "Scotiabank Peru"
-          ],
-          "adv_no": "13895453085380501504",
-          "link": "https://c2c.binance.com/en/adv?code=13895453085380501504"
+          "max_limit": 800.138,
+          "available": 1000.1737,
+          "payment_methods": [],
+          "adv_no": "1768869022963105792",
+          "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
-          "platform": "Binance",
+          "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "USD",
-          "price": 1.1,
-          "merchant_name": "AlipayOnli",
+          "price": 1.2,
+          "merchant_name": "\ud835\udd40\ud835\udd5f\ud835\udd64\ud835\udd65\ud835\udd52\ud835\udd5f\ud835\udd65-\u2119\ud835\udd52\ud835\udd6a\ud835\udd5e\ud835\udd56\ud835\udd5f\ud835\udd65",
           "completion_rate": 1.0,
-          "order_count": 122,
+          "order_count": 101,
           "min_limit": 10.0,
-          "max_limit": 5000.0,
-          "available": 5000.0,
-          "payment_methods": [
-            "Alipay"
-          ],
-          "adv_no": "12860583244495060992",
-          "link": "https://c2c.binance.com/en/adv?code=12860583244495060992"
+          "max_limit": 48501.666,
+          "available": 40418.0551,
+          "payment_methods": [],
+          "adv_no": "2010777414108569600",
+          "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
     }
