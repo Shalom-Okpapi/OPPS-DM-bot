@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797110894.7467933,
+      "fetched_at": 1797111276.403661,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1492.99,
-          "merchant_name": "Asap-001",
-          "completion_rate": 0.99,
-          "order_count": 682,
+          "price": 1492.0,
+          "merchant_name": "MrStaac",
+          "completion_rate": 1.0,
+          "order_count": 1078,
           "min_limit": 4500.0,
-          "max_limit": 188495.81,
-          "available": 126.2539,
+          "max_limit": 250000.0,
+          "available": 942.6041,
           "payment_methods": [],
-          "adv_no": "2125256505796554752",
+          "adv_no": "2131850160718856192",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1492.0,
           "merchant_name": "iBiz",
           "completion_rate": 0.96,
-          "order_count": 231,
+          "order_count": 232,
           "min_limit": 4500.0,
           "max_limit": 920004.94,
           "available": 616.6253,
@@ -246,7 +246,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797110896.0002759,
+      "fetched_at": 1797111277.58751,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
