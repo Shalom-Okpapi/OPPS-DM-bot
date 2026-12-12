@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797037776.2267652,
+      "fetched_at": 1797038072.338606,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,7 +56,7 @@
           "price": 1498.0,
           "merchant_name": "KENOTECH",
           "completion_rate": 1.0,
-          "order_count": 85,
+          "order_count": 86,
           "min_limit": 20000.0,
           "max_limit": 183549.49,
           "available": 122.5297,
@@ -240,7 +240,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797037775.0162444,
+      "fetched_at": 1797038073.5591516,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -277,11 +277,7 @@
   },
   "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
-  "last_admin_notify_failure": {
-    "at": 1795211585.6414843,
-    "target": "5503157793",
-    "reason": "network/request error: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)"
-  },
+  "last_admin_notify_failure": null,
   "market_cache": {
     "BTC": {
       "fetched_at": 1785305961.2624185,
