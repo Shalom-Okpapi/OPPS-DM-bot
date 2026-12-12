@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797094180.8900013,
+      "fetched_at": 1797094396.0236678,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,7 +56,7 @@
           "price": 1494.0,
           "merchant_name": "Galadima_fx",
           "completion_rate": 0.99,
-          "order_count": 1144,
+          "order_count": 1145,
           "min_limit": 5000.0,
           "max_limit": 200000.0,
           "available": 400.6442,
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797094181.675561,
+      "fetched_at": 1797094397.2843914,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -272,7 +272,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 0,
+  "consecutive_poll_failures": 1,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": null,
   "market_cache": {
