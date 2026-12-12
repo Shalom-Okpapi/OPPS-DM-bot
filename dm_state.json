@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797096285.722627,
+      "fetched_at": 1797096573.7528028,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1495.9,
-          "merchant_name": "Fast-Swap",
+          "price": 1496.0,
+          "merchant_name": "MARV_PAYS",
           "completion_rate": 0.99,
-          "order_count": 106,
-          "min_limit": 4500.0,
-          "max_limit": 188938.75,
-          "available": 126.3044,
+          "order_count": 52070,
+          "min_limit": 5000.0,
+          "max_limit": 100000.0,
+          "available": 1401.6879,
           "payment_methods": [],
-          "adv_no": "2046497120183500800",
+          "adv_no": "1767833474110619648",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1495.0,
           "merchant_name": "Sultan01",
           "completion_rate": 1.0,
-          "order_count": 1307,
+          "order_count": 1309,
           "min_limit": 10000.0,
           "max_limit": 9000000.0,
-          "available": 47753.884,
+          "available": 47741.8792,
           "payment_methods": [],
           "adv_no": "1882338599149158400",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -235,7 +235,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797096284.8779852,
+      "fetched_at": 1797096575.1664402,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
