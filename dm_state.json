@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797110028.1711588,
+      "fetched_at": 1797110301.3824382,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,10 +56,10 @@
           "price": 1492.9,
           "merchant_name": "MrStaac",
           "completion_rate": 1.0,
-          "order_count": 1067,
+          "order_count": 1069,
           "min_limit": 4500.0,
           "max_limit": 250000.0,
-          "available": 979.6266,
+          "available": 771.8435,
           "payment_methods": [],
           "adv_no": "2131850160718856192",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -73,8 +73,8 @@
           "completion_rate": 0.96,
           "order_count": 231,
           "min_limit": 4500.0,
-          "max_limit": 969974.71,
-          "available": 650.1171,
+          "max_limit": 920004.94,
+          "available": 616.6253,
           "payment_methods": [],
           "adv_no": "2128962219190792192",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -242,22 +242,24 @@
       }
     },
     "USD": {
-      "fetched_at": 1797110029.3168716,
+      "fetched_at": 1797110300.5280042,
       "snapshot": {
         "buy": {
-          "platform": "Bybit",
+          "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "USD",
           "price": 0.999,
-          "merchant_name": "\ud835\udc06\ud835\udc25\ud835\udc28\ud835\udc1b\ud835\udc1a\ud835\udc25\ud835\udc04x",
-          "completion_rate": 0.99,
-          "order_count": 6714,
-          "min_limit": 5.0,
-          "max_limit": 133.0,
-          "available": 194.2316,
-          "payment_methods": [],
-          "adv_no": "2131810433726791680",
-          "link": "https://www.bybit.com/fiat/trade/otc"
+          "merchant_name": "Crypto Power_ MM",
+          "completion_rate": 0.984,
+          "order_count": 293,
+          "min_limit": 50.0,
+          "max_limit": 95.0,
+          "available": 95.0,
+          "payment_methods": [
+            "Credit Bank of Peru"
+          ],
+          "adv_no": "12954609640715948032",
+          "link": "https://c2c.binance.com/en/adv?code=12954609640715948032"
         },
         "sell": {
           "platform": "Bybit",
