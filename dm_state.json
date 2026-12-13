@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797178171.0538132,
+      "fetched_at": 1797178483.1866672,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,10 +56,10 @@
           "price": 1493.99,
           "merchant_name": "ONYX4EVER",
           "completion_rate": 0.99,
-          "order_count": 1626,
+          "order_count": 1627,
           "min_limit": 4500.0,
-          "max_limit": 65153.8,
-          "available": 43.6106,
+          "max_limit": 95033.6,
+          "available": 63.6106,
           "payment_methods": [],
           "adv_no": "2022252193348513792",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -155,48 +155,42 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797174575.302335,
+      "fetched_at": 1797178246.5147436,
       "snapshot": {
         "buy": {
           "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "CHF",
-          "price": 0.999,
-          "merchant_name": "Best_Twint_Exchange",
-          "completion_rate": 0.993,
-          "order_count": 249,
-          "min_limit": 5.0,
-          "max_limit": 5000.0,
-          "available": 5538.52,
+          "price": 0.99,
+          "merchant_name": "Helvetic",
+          "completion_rate": 0.95,
+          "order_count": 56,
+          "min_limit": 50.0,
+          "max_limit": 200.0,
+          "available": 639.95,
           "payment_methods": [
-            "Instant Transfer",
-            "Bank Transfer",
-            "Cash Deposit to Bank",
             "Twint"
           ],
-          "adv_no": "13894664478762012672",
-          "link": "https://c2c.binance.com/en/adv?code=13894664478762012672"
+          "adv_no": "13964265971983159296",
+          "link": "https://c2c.binance.com/en/adv?code=13964265971983159296"
         },
         "sell": {
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.79,
-          "merchant_name": "Best_Twint_Exchange",
-          "completion_rate": 0.993,
-          "order_count": 249,
-          "min_limit": 5.0,
-          "max_limit": 100000.0,
-          "available": 1920556.06,
+          "price": 0.846,
+          "merchant_name": "Aura_Change",
+          "completion_rate": 0.959,
+          "order_count": 46,
+          "min_limit": 50.0,
+          "max_limit": 2000.0,
+          "available": 800.0,
           "payment_methods": [
             "Twint",
-            "Instant Transfer",
-            "Bank Transfer",
-            "Cash Deposit to Bank",
-            "ZEN"
+            "Bank Transfer"
           ],
-          "adv_no": "12883507269642735616",
-          "link": "https://c2c.binance.com/en/adv?code=12883507269642735616"
+          "adv_no": "12903219218253856768",
+          "link": "https://c2c.binance.com/en/adv?code=12903219218253856768"
         }
       }
     },
@@ -240,7 +234,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797178172.1573632,
+      "fetched_at": 1797178482.1460764,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
