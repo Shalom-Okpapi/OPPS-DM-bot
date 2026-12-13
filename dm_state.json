@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797144592.46952,
+      "fetched_at": 1797144885.0099325,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,10 +56,10 @@
           "price": 1492.0,
           "merchant_name": "MIRA COLLECTION",
           "completion_rate": 0.95,
-          "order_count": 572,
+          "order_count": 574,
           "min_limit": 50000.0,
           "max_limit": 50000.0,
-          "available": 80.5356,
+          "available": 118.0509,
           "payment_methods": [],
           "adv_no": "1856324911855902720",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797144595.0018568,
+      "fetched_at": 1797144886.4939096,
       "snapshot": {
         "buy": null,
         "sell": null
@@ -205,7 +205,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797144593.491298,
+      "fetched_at": 1797144885.7373366,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -240,7 +240,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 1,
+  "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": null,
   "market_cache": {
