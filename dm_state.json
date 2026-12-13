@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797156291.21279,
+      "fetched_at": 1797156524.896068,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1491.95,
-          "merchant_name": "ICONEXPRESS",
-          "completion_rate": 0.98,
-          "order_count": 2582,
-          "min_limit": 4500.0,
-          "max_limit": 100000.0,
-          "available": 432.161,
+          "price": 1491.0,
+          "merchant_name": "oscar-bolt-pay",
+          "completion_rate": 0.97,
+          "order_count": 104,
+          "min_limit": 20000.0,
+          "max_limit": 183382.86,
+          "available": 122.9932,
           "payment_methods": [],
-          "adv_no": "1959372684645154816",
+          "adv_no": "2125221182730473472",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -155,9 +155,25 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797152816.5444694,
+      "fetched_at": 1797156445.248826,
       "snapshot": {
-        "buy": null,
+        "buy": {
+          "platform": "Binance",
+          "trade_type": "BUY",
+          "fiat": "CHF",
+          "price": 0.991,
+          "merchant_name": "Wechselstube_Schweiz",
+          "completion_rate": 0.958,
+          "order_count": 90,
+          "min_limit": 10.0,
+          "max_limit": 1000.0,
+          "available": 495.58,
+          "payment_methods": [
+            "Twint"
+          ],
+          "adv_no": "12964669784485052416",
+          "link": "https://c2c.binance.com/en/adv?code=12964669784485052416"
+        },
         "sell": {
           "platform": "Binance",
           "trade_type": "SELL",
@@ -165,7 +181,7 @@
           "price": 0.78,
           "merchant_name": "07_Exchange",
           "completion_rate": 0.995,
-          "order_count": 4510,
+          "order_count": 4511,
           "min_limit": 50.0,
           "max_limit": 100000.0,
           "available": 1979545.22,
@@ -218,7 +234,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797156290.5179386,
+      "fetched_at": 1797156523.1656976,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
