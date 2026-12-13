@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797186272.935156,
+      "fetched_at": 1797186518.754289,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1494.44,
-          "merchant_name": "\ud835\udde7\ud835\udde5\ud835\udde8\ud835\udde6\ud835\udde7_\ud835\udde3\ud835\uddd4\ud835\uddec\ud835\udde0\ud835\uddd8\ud835\udde1\ud835\udde7",
-          "completion_rate": 1.0,
-          "order_count": 652,
+          "price": 1494.0,
+          "merchant_name": "shugarxchange",
+          "completion_rate": 0.99,
+          "order_count": 206,
           "min_limit": 4500.0,
-          "max_limit": 597776.0,
-          "available": 400.0,
+          "max_limit": 58854.18,
+          "available": 39.3937,
           "payment_methods": [],
-          "adv_no": "2131134213422632960",
+          "adv_no": "2065625994660515840",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1492.0,
           "merchant_name": "EricK",
           "completion_rate": 0.99,
-          "order_count": 681,
+          "order_count": 683,
           "min_limit": 4500.0,
           "max_limit": 100000.0,
-          "available": 1580.3366,
+          "available": 1576.9854,
           "payment_methods": [],
           "adv_no": "2131881430398693376",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -242,7 +242,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797186274.228735,
+      "fetched_at": 1797186519.5890195,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
