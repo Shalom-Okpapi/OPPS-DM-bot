@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797236329.4414852,
+      "fetched_at": 1797236623.7231567,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -155,26 +155,9 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797233023.5178466,
+      "fetched_at": 1797236625.83778,
       "snapshot": {
-        "buy": {
-          "platform": "Binance",
-          "trade_type": "BUY",
-          "fiat": "CHF",
-          "price": 0.965,
-          "merchant_name": "Aura_Change",
-          "completion_rate": 0.962,
-          "order_count": 50,
-          "min_limit": 50.0,
-          "max_limit": 2000.0,
-          "available": 160.09,
-          "payment_methods": [
-            "Twint",
-            "Bank Transfer"
-          ],
-          "adv_no": "12915872893755219968",
-          "link": "https://c2c.binance.com/en/adv?code=12915872893755219968"
-        },
+        "buy": null,
         "sell": {
           "platform": "Binance",
           "trade_type": "SELL",
@@ -182,7 +165,7 @@
           "price": 0.78,
           "merchant_name": "07_Exchange",
           "completion_rate": 0.995,
-          "order_count": 4644,
+          "order_count": 4645,
           "min_limit": 50.0,
           "max_limit": 100000.0,
           "available": 1979545.22,
@@ -235,7 +218,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797236328.3920767,
+      "fetched_at": 1797236625.0262187,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
