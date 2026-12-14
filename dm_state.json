@@ -47,36 +47,36 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797237520.3166387,
+      "fetched_at": 1797237824.2061255,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1492.0,
-          "merchant_name": "bookxy_FX",
-          "completion_rate": 0.98,
-          "order_count": 405,
+          "price": 1494.99,
+          "merchant_name": "fast(S)trade",
+          "completion_rate": 1.0,
+          "order_count": 435,
           "min_limit": 50000.0,
-          "max_limit": 74600.14,
-          "available": 50.0001,
+          "max_limit": 150000.0,
+          "available": 199.548,
           "payment_methods": [],
-          "adv_no": "2132394759756083200",
+          "adv_no": "2020797855124865024",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1495.0,
-          "merchant_name": "slyexchange1",
+          "price": 1491.5,
+          "merchant_name": "ROBOT-PAY",
           "completion_rate": 1.0,
-          "order_count": 67,
-          "min_limit": 4500.0,
-          "max_limit": 56950.08,
-          "available": 38.0937,
+          "order_count": 6961,
+          "min_limit": 50000.0,
+          "max_limit": 690187.89,
+          "available": 462.7475,
           "payment_methods": [],
-          "adv_no": "2132386276138708992",
+          "adv_no": "2131575917127561216",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -218,7 +218,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797237519.5672722,
+      "fetched_at": 1797237823.0930908,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
