@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797252873.8013415,
+      "fetched_at": 1797253118.343336,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1496.0,
-          "merchant_name": "Dyoung ",
+          "price": 1498.49,
+          "merchant_name": "AHMAD_DYNASTY",
           "completion_rate": 1.0,
-          "order_count": 28,
-          "min_limit": 40000.0,
-          "max_limit": 50000.0,
-          "available": 35.0,
+          "order_count": 452,
+          "min_limit": 4500.0,
+          "max_limit": 193260.25,
+          "available": 128.97,
           "payment_methods": [],
-          "adv_no": "2132448453668425728",
+          "adv_no": "2130333483014729728",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -236,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797252872.901645,
+      "fetched_at": 1797253119.5798936,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -271,7 +271,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 0,
+  "consecutive_poll_failures": 1,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1797210753.9283369,
