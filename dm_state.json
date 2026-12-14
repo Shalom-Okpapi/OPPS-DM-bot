@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797272922.6221755,
+      "fetched_at": 1797273222.2227976,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1499.38,
-          "merchant_name": "MINIPULSE",
-          "completion_rate": 0.97,
-          "order_count": 141,
-          "min_limit": 50000.0,
-          "max_limit": 51100.66,
-          "available": 34.0812,
+          "price": 1490.0,
+          "merchant_name": "daxexchange",
+          "completion_rate": 0.99,
+          "order_count": 566,
+          "min_limit": 4500.0,
+          "max_limit": 128140.0,
+          "available": 86.0,
           "payment_methods": [],
-          "adv_no": "2132084231327694848",
+          "adv_no": "2105053048065617920",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -241,7 +241,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797272921.1253633,
+      "fetched_at": 1797273223.5838716,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -252,8 +252,8 @@
           "completion_rate": 1.0,
           "order_count": 230,
           "min_limit": 50.0,
-          "max_limit": 800.0,
-          "available": 1000.0,
+          "max_limit": 850.0,
+          "available": 1062.5,
           "payment_methods": [],
           "adv_no": "1768869022963105792",
           "link": "https://www.bybit.com/fiat/trade/otc"
