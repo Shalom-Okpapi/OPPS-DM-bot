@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797279575.6179001,
+      "fetched_at": 1797279822.52502,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1497.0,
-          "merchant_name": "ABK__EXCHANGE",
-          "completion_rate": 1.0,
-          "order_count": 478,
-          "min_limit": 50000.0,
-          "max_limit": 100000.0,
-          "available": 78.5224,
+          "price": 1497.5,
+          "merchant_name": "johndoe",
+          "completion_rate": 0.98,
+          "order_count": 76,
+          "min_limit": 20000.0,
+          "max_limit": 121000.24,
+          "available": 80.8015,
           "payment_methods": [],
-          "adv_no": "2132530044805824512",
+          "adv_no": "2132546688659865600",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -241,7 +241,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797279574.725229,
+      "fetched_at": 1797279821.6335588,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
