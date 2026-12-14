@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797253118.343336,
+      "fetched_at": 1797253482.230104,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,10 +56,10 @@
           "price": 1498.49,
           "merchant_name": "AHMAD_DYNASTY",
           "completion_rate": 1.0,
-          "order_count": 452,
+          "order_count": 453,
           "min_limit": 4500.0,
-          "max_limit": 193260.25,
-          "available": 128.97,
+          "max_limit": 103260.34,
+          "available": 68.9096,
           "payment_methods": [],
           "adv_no": "2130333483014729728",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -236,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797253119.5798936,
+      "fetched_at": 1797253481.3867815,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -271,7 +271,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 1,
+  "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1797210753.9283369,
