@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797239978.4818153,
+      "fetched_at": 1797240274.5581656,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -73,8 +73,8 @@
           "completion_rate": 1.0,
           "order_count": 1305,
           "min_limit": 50000.0,
-          "max_limit": 2445623.78,
-          "available": 1640.2354,
+          "max_limit": 2371507.41,
+          "available": 1590.5269,
           "payment_methods": [],
           "adv_no": "1828924729667497984",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -155,28 +155,46 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797236625.83778,
+      "fetched_at": 1797240275.7092175,
       "snapshot": {
-        "buy": null,
+        "buy": {
+          "platform": "Binance",
+          "trade_type": "BUY",
+          "fiat": "CHF",
+          "price": 0.965,
+          "merchant_name": "Aura_Change",
+          "completion_rate": 0.963,
+          "order_count": 51,
+          "min_limit": 50.0,
+          "max_limit": 2000.0,
+          "available": 160.09,
+          "payment_methods": [
+            "Twint",
+            "Bank Transfer"
+          ],
+          "adv_no": "12915872893755219968",
+          "link": "https://c2c.binance.com/en/adv?code=12915872893755219968"
+        },
         "sell": {
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.78,
-          "merchant_name": "07_Exchange",
-          "completion_rate": 0.995,
-          "order_count": 4645,
-          "min_limit": 50.0,
+          "price": 0.79,
+          "merchant_name": "Best_Twint_Exchange",
+          "completion_rate": 0.993,
+          "order_count": 251,
+          "min_limit": 5.0,
           "max_limit": 100000.0,
-          "available": 1979545.22,
+          "available": 1920556.06,
           "payment_methods": [
             "Twint",
             "Instant Transfer",
             "Bank Transfer",
-            "Cash Deposit to Bank"
+            "Cash Deposit to Bank",
+            "ZEN"
           ],
-          "adv_no": "12918342128406675456",
-          "link": "https://c2c.binance.com/en/adv?code=12918342128406675456"
+          "adv_no": "12883507269642735616",
+          "link": "https://c2c.binance.com/en/adv?code=12883507269642735616"
         }
       }
     },
@@ -218,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797239977.624014,
+      "fetched_at": 1797240273.4637644,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
