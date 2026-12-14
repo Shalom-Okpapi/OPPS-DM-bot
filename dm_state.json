@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797278378.203721,
+      "fetched_at": 1797278621.1881042,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1495.0,
-          "merchant_name": "SheddyXchange",
-          "completion_rate": 1.0,
-          "order_count": 38,
-          "min_limit": 10000.0,
-          "max_limit": 154400.16,
-          "available": 103.2777,
+          "price": 1497.5,
+          "merchant_name": "johndoe",
+          "completion_rate": 0.98,
+          "order_count": 76,
+          "min_limit": 20000.0,
+          "max_limit": 200000.11,
+          "available": 133.556,
           "payment_methods": [],
-          "adv_no": "2128435382648270848",
+          "adv_no": "2132546688659865600",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -241,7 +241,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797278376.9870741,
+      "fetched_at": 1797278622.2466683,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -267,8 +267,8 @@
           "completion_rate": 1.0,
           "order_count": 366,
           "min_limit": 30.0,
-          "max_limit": 62014.384,
-          "available": 51678.654,
+          "max_limit": 61969.827,
+          "available": 51641.5232,
           "payment_methods": [],
           "adv_no": "2029883488154591232",
           "link": "https://www.bybit.com/fiat/trade/otc"
