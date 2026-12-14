@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797278974.9153135,
+      "fetched_at": 1797279224.0835125,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1497.5,
-          "merchant_name": "johndoe",
-          "completion_rate": 0.98,
-          "order_count": 76,
-          "min_limit": 20000.0,
-          "max_limit": 200000.11,
-          "available": 133.556,
+          "price": 1497.0,
+          "merchant_name": "ABK__EXCHANGE",
+          "completion_rate": 1.0,
+          "order_count": 476,
+          "min_limit": 50000.0,
+          "max_limit": 100000.0,
+          "available": 78.5224,
           "payment_methods": [],
-          "adv_no": "2132546688659865600",
+          "adv_no": "2132530044805824512",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -82,7 +82,7 @@
       }
     },
     "EUR": {
-      "fetched_at": 1797275478.6376908,
+      "fetched_at": 1797279145.5288413,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -91,10 +91,10 @@
           "price": 0.931,
           "merchant_name": "alvik",
           "completion_rate": 1.0,
-          "order_count": 5892,
+          "order_count": 5897,
           "min_limit": 50.0,
           "max_limit": 300.0,
-          "available": 2454.3502,
+          "available": 2577.8732,
           "payment_methods": [],
           "adv_no": "2038225274208436224",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -117,13 +117,13 @@
       }
     },
     "JPY": {
-      "fetched_at": 1797275476.2075367,
+      "fetched_at": 1797279143.3295865,
       "snapshot": {
         "buy": {
           "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "JPY",
-          "price": 194.13,
+          "price": 194.18,
           "merchant_name": "\u5e63\u723a",
           "completion_rate": 0.958,
           "order_count": 113,
@@ -145,7 +145,7 @@
           "fiat": "JPY",
           "price": 156.0,
           "merchant_name": "Whitefx",
-          "completion_rate": 0.972,
+          "completion_rate": 0.965,
           "order_count": 137,
           "min_limit": 3000.0,
           "max_limit": 50000.0,
@@ -202,7 +202,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1797275477.3423343,
+      "fetched_at": 1797279144.461386,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -241,7 +241,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797278976.0350556,
+      "fetched_at": 1797279222.5688787,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
