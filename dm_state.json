@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797220473.0206356,
+      "fetched_at": 1797220725.5169785,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,7 +56,7 @@
           "price": 1493.0,
           "merchant_name": "ABK__EXCHANGE",
           "completion_rate": 1.0,
-          "order_count": 448,
+          "order_count": 449,
           "min_limit": 30000.0,
           "max_limit": 50000.0,
           "available": 44.3954,
@@ -71,7 +71,7 @@
           "price": 1492.0,
           "merchant_name": "ABK__EXCHANGE",
           "completion_rate": 1.0,
-          "order_count": 448,
+          "order_count": 449,
           "min_limit": 10000.0,
           "max_limit": 50000.0,
           "available": 19839.991,
@@ -82,7 +82,7 @@
       }
     },
     "EUR": {
-      "fetched_at": 1797217101.1022065,
+      "fetched_at": 1797220728.154277,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -91,12 +91,12 @@
           "price": 0.928,
           "merchant_name": "alvik",
           "completion_rate": 1.0,
-          "order_count": 5755,
-          "min_limit": 50.0,
-          "max_limit": 300.0,
-          "available": 49900.0,
+          "order_count": 5756,
+          "min_limit": 35.0,
+          "max_limit": 46271.555,
+          "available": 49861.59,
           "payment_methods": [],
-          "adv_no": "2038225274208436224",
+          "adv_no": "2015119116726616064",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -117,7 +117,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1797217098.4547696,
+      "fetched_at": 1797220726.498126,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -138,19 +138,19 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 162.88,
-          "merchant_name": "Dbitcoin",
-          "completion_rate": 0.968,
-          "order_count": 661,
-          "min_limit": 5000.0,
-          "max_limit": 98200.0,
-          "available": 100.0,
+          "price": 153.03,
+          "merchant_name": "Umi-chan-",
+          "completion_rate": 0.978,
+          "order_count": 262,
+          "min_limit": 1000.0,
+          "max_limit": 490000.0,
+          "available": 3441.02,
           "payment_methods": [
-            "Transfers with specific bank",
+            "au PAY",
             "Bank Transfer"
           ],
-          "adv_no": "12959568611606069248",
-          "link": "https://c2c.binance.com/en/adv?code=12959568611606069248"
+          "adv_no": "12744892257166848000",
+          "link": "https://c2c.binance.com/en/adv?code=12744892257166848000"
         }
       }
     },
@@ -199,7 +199,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1797217099.8432405,
+      "fetched_at": 1797220727.3472,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -222,27 +222,23 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "GBP",
-          "price": 0.769,
-          "merchant_name": "BitSooq",
-          "completion_rate": 0.964,
-          "order_count": 184,
-          "min_limit": 5.0,
-          "max_limit": 1100.0,
-          "available": 177.25,
+          "price": 0.768,
+          "merchant_name": "Alareke",
+          "completion_rate": 0.955,
+          "order_count": 21,
+          "min_limit": 10.0,
+          "max_limit": 1000.0,
+          "available": 150.0,
           "payment_methods": [
-            "Bank Transfer",
-            "Lloyds Bank",
-            "Monzo",
-            "Starling Bank",
-            "Faster Payments"
+            "Bank Transfer"
           ],
-          "adv_no": "12842276209828790272",
-          "link": "https://c2c.binance.com/en/adv?code=12842276209828790272"
+          "adv_no": "12965586914640818176",
+          "link": "https://c2c.binance.com/en/adv?code=12965586914640818176"
         }
       }
     },
     "USD": {
-      "fetched_at": 1797220471.940874,
+      "fetched_at": 1797220724.6496744,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
