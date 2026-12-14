@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797210575.341989,
+      "fetched_at": 1797210830.241076,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -242,7 +242,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797210576.394918,
+      "fetched_at": 1797210829.0205564,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -279,7 +279,11 @@
   },
   "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
-  "last_admin_notify_failure": null,
+  "last_admin_notify_failure": {
+    "at": 1797210753.9283369,
+    "target": "5503157793",
+    "reason": "network/request error: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)"
+  },
   "market_cache": {
     "BTC": {
       "fetched_at": 1785305961.2624185,
