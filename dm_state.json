@@ -47,36 +47,36 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797260088.0744793,
+      "fetched_at": 1797260321.6826339,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1499.0,
-          "merchant_name": "FAST.EDDY",
-          "completion_rate": 0.98,
-          "order_count": 722,
-          "min_limit": 4500.0,
-          "max_limit": 100000.0,
-          "available": 2456.6378,
+          "price": 1498.5,
+          "merchant_name": "Cashswift",
+          "completion_rate": 1.0,
+          "order_count": 38,
+          "min_limit": 50000.0,
+          "max_limit": 894604.5,
+          "available": 597.0,
           "payment_methods": [],
-          "adv_no": "1990814549347823616",
+          "adv_no": "2105701647083823104",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1495.0,
-          "merchant_name": "iBiz",
-          "completion_rate": 0.96,
-          "order_count": 265,
-          "min_limit": 4500.0,
-          "max_limit": 1000000.0,
-          "available": 669.4565,
+          "price": 1494.7,
+          "merchant_name": "coinwax",
+          "completion_rate": 0.97,
+          "order_count": 78,
+          "min_limit": 50000.0,
+          "max_limit": 64141457.98,
+          "available": 42912.5965,
           "payment_methods": [],
-          "adv_no": "2128962219190792192",
+          "adv_no": "2131044085060653056",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -239,7 +239,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797260087.2872808,
+      "fetched_at": 1797260320.691984,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
