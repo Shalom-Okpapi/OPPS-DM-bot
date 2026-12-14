@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797229175.8065045,
+      "fetched_at": 1797229482.0730622,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797225799.3960917,
+      "fetched_at": 1797229403.855599,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -167,7 +167,7 @@
           "order_count": 50,
           "min_limit": 50.0,
           "max_limit": 2000.0,
-          "available": 211.9,
+          "available": 160.09,
           "payment_methods": [
             "Twint",
             "Bank Transfer"
@@ -175,7 +175,26 @@
           "adv_no": "12915872893755219968",
           "link": "https://c2c.binance.com/en/adv?code=12915872893755219968"
         },
-        "sell": null
+        "sell": {
+          "platform": "Binance",
+          "trade_type": "SELL",
+          "fiat": "CHF",
+          "price": 0.78,
+          "merchant_name": "07_Exchange",
+          "completion_rate": 0.995,
+          "order_count": 4633,
+          "min_limit": 50.0,
+          "max_limit": 100000.0,
+          "available": 1979545.22,
+          "payment_methods": [
+            "Twint",
+            "Instant Transfer",
+            "Bank Transfer",
+            "Cash Deposit to Bank"
+          ],
+          "adv_no": "12918342128406675456",
+          "link": "https://c2c.binance.com/en/adv?code=12918342128406675456"
+        }
       }
     },
     "GBP": {
@@ -218,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797229174.5304875,
+      "fetched_at": 1797229481.3758936,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
