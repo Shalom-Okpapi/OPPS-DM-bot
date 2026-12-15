@@ -47,18 +47,18 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797331122.7337465,
+      "fetched_at": 1797331476.696484,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1499.5,
+          "price": 1499.0,
           "merchant_name": "FASTPAYMENT@",
           "completion_rate": 0.99,
           "order_count": 1786,
           "min_limit": 50000.0,
-          "max_limit": 52691.38,
+          "max_limit": 52673.81,
           "available": 35.1393,
           "payment_methods": [],
           "adv_no": "2080240461636485120",
@@ -71,10 +71,10 @@
           "price": 1497.0,
           "merchant_name": "ABK__EXCHANGE",
           "completion_rate": 0.99,
-          "order_count": 499,
+          "order_count": 500,
           "min_limit": 10000.0,
           "max_limit": 100000.0,
-          "available": 19039.9464,
+          "available": 18947.5128,
           "payment_methods": [],
           "adv_no": "2132139808695046144",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -156,7 +156,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797327673.1491866,
+      "fetched_at": 1797331319.305205,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -183,7 +183,7 @@
           "price": 0.8,
           "merchant_name": "07_Exchange",
           "completion_rate": 0.995,
-          "order_count": 4718,
+          "order_count": 4724,
           "min_limit": 50.0,
           "max_limit": 100000.0,
           "available": 1979545.22,
@@ -238,7 +238,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797331121.550386,
+      "fetched_at": 1797331475.540183,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -249,8 +249,8 @@
           "completion_rate": 1.0,
           "order_count": 227,
           "min_limit": 50.0,
-          "max_limit": 750.0,
-          "available": 937.5,
+          "max_limit": 700.0,
+          "available": 875.0,
           "payment_methods": [],
           "adv_no": "1768869022963105792",
           "link": "https://www.bybit.com/fiat/trade/otc"
