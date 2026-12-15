@@ -47,36 +47,36 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797363195.7862365,
+      "fetched_at": 1797363584.71196,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1506.4,
-          "merchant_name": "Euro~Flex",
-          "completion_rate": 0.99,
-          "order_count": 725,
-          "min_limit": 4500.0,
-          "max_limit": 134941.65,
-          "available": 89.5789,
+          "price": 1506.8,
+          "merchant_name": "Zikconnect",
+          "completion_rate": 1.0,
+          "order_count": 299,
+          "min_limit": 30000.0,
+          "max_limit": 500000.0,
+          "available": 489.8001,
           "payment_methods": [],
-          "adv_no": "1914000586297577472",
+          "adv_no": "2031760777403531264",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1504.3,
-          "merchant_name": "Clips_xchange",
-          "completion_rate": 0.97,
-          "order_count": 243,
-          "min_limit": 50000.0,
-          "max_limit": 179011.7,
-          "available": 119.0,
+          "price": 1504.0,
+          "merchant_name": "iBiz",
+          "completion_rate": 0.96,
+          "order_count": 274,
+          "min_limit": 4500.0,
+          "max_limit": 112812.03,
+          "available": 75.008,
           "payment_methods": [],
-          "adv_no": "2132503407410073600",
+          "adv_no": "2128962219190792192",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -229,7 +229,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797363196.9594555,
+      "fetched_at": 1797363585.6791756,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -264,7 +264,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 1,
+  "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": null,
   "market_cache": {
