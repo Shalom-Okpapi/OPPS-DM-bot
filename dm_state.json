@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797300826.1884344,
+      "fetched_at": 1797301181.1048226,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,10 +56,10 @@
           "price": 1493.05,
           "merchant_name": "TMEXTRADINGLTD",
           "completion_rate": 1.0,
-          "order_count": 182,
+          "order_count": 184,
           "min_limit": 30000.0,
           "max_limit": 50000.0,
-          "available": 151.8603,
+          "available": 84.8835,
           "payment_methods": [],
           "adv_no": "2132638681343836160",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -82,7 +82,7 @@
       }
     },
     "EUR": {
-      "fetched_at": 1797297369.431711,
+      "fetched_at": 1797301023.7221854,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -117,7 +117,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1797297366.9281003,
+      "fetched_at": 1797301021.486968,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -138,16 +138,16 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 162.88,
+          "price": 163.01,
           "merchant_name": "Dbitcoin",
           "completion_rate": 0.969,
-          "order_count": 677,
+          "order_count": 679,
           "min_limit": 5000.0,
           "max_limit": 98200.0,
           "available": 100.0,
           "payment_methods": [
-            "Bank Transfer",
-            "Transfers with specific bank"
+            "Transfers with specific bank",
+            "Bank Transfer"
           ],
           "adv_no": "12959568611606069248",
           "link": "https://c2c.binance.com/en/adv?code=12959568611606069248"
@@ -199,7 +199,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1797297368.2194602,
+      "fetched_at": 1797301022.5941694,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -222,25 +222,27 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "GBP",
-          "price": 0.755,
-          "merchant_name": "bobchris52a",
-          "completion_rate": 0.987,
-          "order_count": 73,
+          "price": 0.761,
+          "merchant_name": "BitSooq",
+          "completion_rate": 0.966,
+          "order_count": 198,
           "min_limit": 20.0,
-          "max_limit": 50.0,
-          "available": 810.84,
+          "max_limit": 1600.0,
+          "available": 280.0,
           "payment_methods": [
-            "Lloyds Bank",
             "Bank Transfer",
+            "Lloyds Bank",
+            "Monzo",
+            "Starling Bank",
             "Faster Payments"
           ],
-          "adv_no": "12834240537108455424",
-          "link": "https://c2c.binance.com/en/adv?code=12834240537108455424"
+          "adv_no": "12842276209828790272",
+          "link": "https://c2c.binance.com/en/adv?code=12842276209828790272"
         }
       }
     },
     "USD": {
-      "fetched_at": 1797300824.958026,
+      "fetched_at": 1797301179.837991,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
