@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797367420.201147,
+      "fetched_at": 1797367721.2542112,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1505.0,
-          "merchant_name": "MACHUA_B",
-          "completion_rate": 0.99,
-          "order_count": 429,
+          "price": 1505.5,
+          "merchant_name": "KENOTECH",
+          "completion_rate": 1.0,
+          "order_count": 86,
           "min_limit": 50000.0,
-          "max_limit": 350000.0,
-          "available": 332.8031,
+          "max_limit": 211441.0,
+          "available": 140.4457,
           "payment_methods": [],
-          "adv_no": "2025021845203087360",
+          "adv_no": "2051038672215470080",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 0.98,
           "order_count": 531,
           "min_limit": 10000.0,
-          "max_limit": 286500.06,
-          "available": 190.9364,
+          "max_limit": 256500.12,
+          "available": 170.9431,
           "payment_methods": [],
           "adv_no": "2088286917378543616",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -229,7 +229,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797367421.3063028,
+      "fetched_at": 1797367720.162366,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
