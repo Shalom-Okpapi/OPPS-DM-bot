@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797449078.684597,
+      "fetched_at": 1797449388.3775353,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1509.9,
-          "merchant_name": "FaruqAlarape",
-          "completion_rate": 0.97,
-          "order_count": 170,
-          "min_limit": 4500.0,
-          "max_limit": 68462.03,
-          "available": 45.3421,
+          "price": 1509.99,
+          "merchant_name": "fast(S)trade",
+          "completion_rate": 1.0,
+          "order_count": 508,
+          "min_limit": 50000.0,
+          "max_limit": 150000.0,
+          "available": 401.2149,
           "payment_methods": [],
-          "adv_no": "2133146633648107520",
+          "adv_no": "2020797855124865024",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -227,7 +227,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797449080.299765,
+      "fetched_at": 1797449387.3418155,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -238,8 +238,8 @@
           "completion_rate": 1.0,
           "order_count": 230,
           "min_limit": 50.0,
-          "max_limit": 650.0,
-          "available": 812.5,
+          "max_limit": 150.0,
+          "available": 187.5,
           "payment_methods": [],
           "adv_no": "1768869022963105792",
           "link": "https://www.bybit.com/fiat/trade/otc"
