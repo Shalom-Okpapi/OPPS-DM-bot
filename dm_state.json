@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797459276.9313314,
+      "fetched_at": 1797459520.5956712,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,10 +56,10 @@
           "price": 1507.5,
           "merchant_name": "XprexxPay",
           "completion_rate": 0.98,
-          "order_count": 236,
+          "order_count": 238,
           "min_limit": 4500.0,
-          "max_limit": 466166.18,
-          "available": 309.2313,
+          "max_limit": 129044.26,
+          "available": 85.6015,
           "payment_methods": [],
           "adv_no": "2132227369820209152",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -68,15 +68,15 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1503.0,
-          "merchant_name": "iBiz",
-          "completion_rate": 0.97,
-          "order_count": 332,
-          "min_limit": 4500.0,
-          "max_limit": 53970.92,
-          "available": 35.9088,
+          "price": 1501.5,
+          "merchant_name": "linus001",
+          "completion_rate": 0.99,
+          "order_count": 981,
+          "min_limit": 50000.0,
+          "max_limit": 1340000.16,
+          "available": 892.441,
           "payment_methods": [],
-          "adv_no": "2128962219190792192",
+          "adv_no": "2046585973904064512",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -154,7 +154,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797455899.2628112,
+      "fetched_at": 1797459522.7629511,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -182,11 +182,11 @@
           "fiat": "CHF",
           "price": 0.862,
           "merchant_name": "FasstChangee",
-          "completion_rate": 0.967,
-          "order_count": 29,
+          "completion_rate": 0.969,
+          "order_count": 31,
           "min_limit": 50.0,
           "max_limit": 1100.0,
-          "available": 1272.0,
+          "available": 1091.04,
           "payment_methods": [
             "Twint"
           ],
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797459275.7846231,
+      "fetched_at": 1797459521.7102485,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
