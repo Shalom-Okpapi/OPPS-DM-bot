@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797450227.786801,
+      "fetched_at": 1797450527.8137114,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -82,21 +82,21 @@
       }
     },
     "EUR": {
-      "fetched_at": 1797446748.9116335,
+      "fetched_at": 1797450368.7596526,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "EUR",
-          "price": 0.937,
-          "merchant_name": "alvik",
-          "completion_rate": 1.0,
-          "order_count": 5821,
+          "price": 0.936,
+          "merchant_name": "EuroSwift",
+          "completion_rate": 0.98,
+          "order_count": 1213,
           "min_limit": 50.0,
-          "max_limit": 300.0,
-          "available": 2561.366,
+          "max_limit": 50.0,
+          "available": 70.0,
           "payment_methods": [],
-          "adv_no": "2038225274208436224",
+          "adv_no": "2106471498697728000",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -109,7 +109,7 @@
           "order_count": 32,
           "min_limit": 50.0,
           "max_limit": 500.0,
-          "available": 19910.7143,
+          "available": 20000.0,
           "payment_methods": [],
           "adv_no": "2133079994471862272",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -117,14 +117,14 @@
       }
     },
     "JPY": {
-      "fetched_at": 1797446746.6326458,
+      "fetched_at": 1797450366.374977,
       "snapshot": {
         "buy": null,
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 154.11,
+          "price": 154.12,
           "merchant_name": "Trueman",
           "completion_rate": 1.0,
           "order_count": 71,
@@ -183,25 +183,27 @@
       }
     },
     "GBP": {
-      "fetched_at": 1797446747.698715,
+      "fetched_at": 1797450367.5627398,
       "snapshot": {
         "buy": {
           "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "GBP",
-          "price": 0.799,
-          "merchant_name": "Sallam_96",
+          "price": 0.784,
+          "merchant_name": "Romchik_b20",
           "completion_rate": 1.0,
-          "order_count": 78,
-          "min_limit": 5.0,
-          "max_limit": 500.0,
-          "available": 67.46,
+          "order_count": 828,
+          "min_limit": 40.0,
+          "max_limit": 40.0,
+          "available": 100.0,
           "payment_methods": [
-            "Neteller",
-            "Skrill"
+            "Lloyds Bank",
+            "Starling Bank",
+            "Monzo",
+            "Bank Transfer"
           ],
-          "adv_no": "12965059321686810624",
-          "link": "https://c2c.binance.com/en/adv?code=12965059321686810624"
+          "adv_no": "12932972920186748928",
+          "link": "https://c2c.binance.com/en/adv?code=12932972920186748928"
         },
         "sell": {
           "platform": "Binance",
@@ -209,11 +211,11 @@
           "fiat": "GBP",
           "price": 0.78,
           "merchant_name": "BABGTTRADE",
-          "completion_rate": 0.986,
-          "order_count": 703,
+          "completion_rate": 0.987,
+          "order_count": 705,
           "min_limit": 10.0,
           "max_limit": 300.0,
-          "available": 13959.11,
+          "available": 13471.61,
           "payment_methods": [
             "Bank Transfer",
             "Faster Payments",
@@ -227,7 +229,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797450226.7132344,
+      "fetched_at": 1797450526.0792537,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
