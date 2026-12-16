@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797422389.6424239,
+      "fetched_at": 1797422683.9191043,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1507.0,
-          "merchant_name": "RoyalDeluxe",
-          "completion_rate": 0.99,
-          "order_count": 131,
-          "min_limit": 20000.0,
-          "max_limit": 86258.72,
-          "available": 57.2387,
+          "price": 1505.0,
+          "merchant_name": "BRIGHTEVER",
+          "completion_rate": 1.0,
+          "order_count": 184,
+          "min_limit": 50000.0,
+          "max_limit": 101267.53,
+          "available": 67.2874,
           "payment_methods": [],
-          "adv_no": "1975837552237629440",
+          "adv_no": "2133139249055821824",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -69,14 +69,14 @@
           "trade_type": "SELL",
           "fiat": "NGN",
           "price": 1503.31,
-          "merchant_name": "AZAPAY",
+          "merchant_name": "ABUPAY",
           "completion_rate": 1.0,
-          "order_count": 13282,
+          "order_count": 6425,
           "min_limit": 50000.0,
-          "max_limit": 599526.79,
-          "available": 398.8045,
+          "max_limit": 131139460.11,
+          "available": 87233.8108,
           "payment_methods": [],
-          "adv_no": "2131630805703704576",
+          "adv_no": "2092586928295096320",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797419022.8191738,
+      "fetched_at": 1797422684.811106,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -181,21 +181,19 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.8,
-          "merchant_name": "07_Exchange",
-          "completion_rate": 0.995,
-          "order_count": 4755,
+          "price": 0.865,
+          "merchant_name": "FasstChangee",
+          "completion_rate": 0.955,
+          "order_count": 21,
           "min_limit": 50.0,
-          "max_limit": 100000.0,
-          "available": 1979545.22,
+          "max_limit": 90.0,
+          "available": 104.04,
           "payment_methods": [
             "Twint",
-            "Instant Transfer",
-            "Bank Transfer",
-            "Cash Deposit to Bank"
+            "Instant Transfer"
           ],
-          "adv_no": "12918342128406675456",
-          "link": "https://c2c.binance.com/en/adv?code=12918342128406675456"
+          "adv_no": "12966273552539803648",
+          "link": "https://c2c.binance.com/en/adv?code=12966273552539803648"
         }
       }
     },
@@ -239,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797422390.6795447,
+      "fetched_at": 1797422682.7248747,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
