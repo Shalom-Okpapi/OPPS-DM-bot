@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797439418.4760528,
+      "fetched_at": 1797439776.5679545,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1509.5,
-          "merchant_name": "Xcellenzy",
+          "price": 1510.0,
+          "merchant_name": "BetaOFFER",
           "completion_rate": 1.0,
-          "order_count": 297,
-          "min_limit": 40000.0,
-          "max_limit": 100000.0,
-          "available": 230.8057,
+          "order_count": 213,
+          "min_limit": 4500.0,
+          "max_limit": 60000.0,
+          "available": 210.0447,
           "payment_methods": [],
-          "adv_no": "2127323973759283200",
+          "adv_no": "2132860430182367232",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 1.0,
           "order_count": 190,
           "min_limit": 4500.0,
-          "max_limit": 120480.0,
-          "available": 80.0,
+          "max_limit": 105480.08,
+          "available": 70.0399,
           "payment_methods": [],
           "adv_no": "2133240294890651648",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -239,7 +239,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797439421.0409086,
+      "fetched_at": 1797439778.0927293,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
