@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797402220.6978562,
+      "fetched_at": 1797402581.5719972,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1504.99,
-          "merchant_name": "_\u4e97_",
-          "completion_rate": 1.0,
-          "order_count": 128,
+          "price": 1505.0,
+          "merchant_name": "CrystalXchange",
+          "completion_rate": 0.99,
+          "order_count": 1375,
           "min_limit": 4500.0,
-          "max_limit": 61934.55,
-          "available": 41.1528,
+          "max_limit": 67963.99,
+          "available": 45.1588,
           "payment_methods": [],
-          "adv_no": "2132176862481334272",
+          "adv_no": "2133032435040702464",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1503.0,
           "merchant_name": "ABK__EXCHANGE",
           "completion_rate": 0.99,
-          "order_count": 507,
+          "order_count": 508,
           "min_limit": 30000.0,
           "max_limit": 500000.0,
           "available": 20000.0,
@@ -218,7 +218,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797402221.9069698,
+      "fetched_at": 1797402580.6974323,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
