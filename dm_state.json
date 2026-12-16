@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797438884.5905998,
+      "fetched_at": 1797439185.5537634,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1509.99,
-          "merchant_name": "Clips_xchange",
-          "completion_rate": 0.97,
-          "order_count": 284,
-          "min_limit": 10000.0,
-          "max_limit": 56029.53,
-          "available": 37.1059,
+          "price": 1509.5,
+          "merchant_name": "Xcellenzy",
+          "completion_rate": 1.0,
+          "order_count": 297,
+          "min_limit": 40000.0,
+          "max_limit": 100000.0,
+          "available": 389.7987,
           "payment_methods": [],
-          "adv_no": "2132944681275543552",
+          "adv_no": "2127323973759283200",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -69,14 +69,14 @@
           "trade_type": "SELL",
           "fiat": "NGN",
           "price": 1506.0,
-          "merchant_name": "Echoe",
-          "completion_rate": 0.98,
-          "order_count": 684,
+          "merchant_name": "Pay_In_Minutes",
+          "completion_rate": 1.0,
+          "order_count": 190,
           "min_limit": 4500.0,
-          "max_limit": 50000.0,
-          "available": 4946.4007,
+          "max_limit": 150600.0,
+          "available": 100.0,
           "payment_methods": [],
-          "adv_no": "2110108803927429120",
+          "adv_no": "2133240294890651648",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797438882.3844523,
+      "fetched_at": 1797439184.5346355,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -248,8 +248,8 @@
           "completion_rate": 1.0,
           "order_count": 228,
           "min_limit": 50.0,
-          "max_limit": 600.0,
-          "available": 750.0,
+          "max_limit": 650.0,
+          "available": 812.5,
           "payment_methods": [],
           "adv_no": "1768869022963105792",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -263,8 +263,8 @@
           "completion_rate": 1.0,
           "order_count": 130,
           "min_limit": 10.0,
-          "max_limit": 48501.666,
-          "available": 40418.0551,
+          "max_limit": 48460.866,
+          "available": 40384.0551,
           "payment_methods": [],
           "adv_no": "2010777414108569600",
           "link": "https://www.bybit.com/fiat/trade/otc"
