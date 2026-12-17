@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797469781.489681,
+      "fetched_at": 1797470036.153771,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,10 +56,10 @@
           "price": 1506.99,
           "merchant_name": "\u0627\u0628\u0641\u0644\u0633",
           "completion_rate": 0.97,
-          "order_count": 1108,
+          "order_count": 1109,
           "min_limit": 50000.0,
           "max_limit": 500000.0,
-          "available": 897.9121,
+          "available": 951.3213,
           "payment_methods": [],
           "adv_no": "2123145050865610752",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -240,7 +240,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797469780.330949,
+      "fetched_at": 1797470034.82588,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -277,7 +277,11 @@
   },
   "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
-  "last_admin_notify_failure": null,
+  "last_admin_notify_failure": {
+    "at": 1797470028.1993608,
+    "target": "5503157793",
+    "reason": "network/request error: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)"
+  },
   "market_cache": {
     "BTC": {
       "fetched_at": 1785305961.2624185,
