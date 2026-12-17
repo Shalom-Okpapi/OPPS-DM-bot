@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797482920.7659256,
+      "fetched_at": 1797483288.5077302,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1506.9,
-          "merchant_name": "AUL-BAWA-NGN",
-          "completion_rate": 0.99,
-          "order_count": 1170,
-          "min_limit": 4500.0,
-          "max_limit": 1512820.3,
-          "available": 1003.9288,
+          "price": 1506.8,
+          "merchant_name": "Cashswift",
+          "completion_rate": 1.0,
+          "order_count": 70,
+          "min_limit": 50000.0,
+          "max_limit": 1054215.44,
+          "available": 699.6386,
           "payment_methods": [],
-          "adv_no": "2120350275236282368",
+          "adv_no": "2105701647083823104",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -82,7 +82,7 @@
       }
     },
     "EUR": {
-      "fetched_at": 1797479521.6932833,
+      "fetched_at": 1797483131.9242253,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -91,10 +91,10 @@
           "price": 0.937,
           "merchant_name": "alvik",
           "completion_rate": 1.0,
-          "order_count": 5648,
+          "order_count": 5655,
           "min_limit": 35.0,
-          "max_limit": 44741.24,
-          "available": 47749.4559,
+          "max_limit": 44383.24,
+          "available": 47367.3857,
           "payment_methods": [],
           "adv_no": "2015119116726616064",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -117,7 +117,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1797479519.9712548,
+      "fetched_at": 1797483129.8858852,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -126,10 +126,10 @@
           "price": 168.0,
           "merchant_name": "WUN-USDT-STORE",
           "completion_rate": 1.0,
-          "order_count": 270,
+          "order_count": 271,
           "min_limit": 1000.0,
-          "max_limit": 238225.78,
-          "available": 1418.0106,
+          "max_limit": 233225.78,
+          "available": 1388.2487,
           "payment_methods": [],
           "adv_no": "1568966526221668352",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -138,13 +138,13 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 158.92,
+          "price": 158.84,
           "merchant_name": "\u5e63\u723a",
           "completion_rate": 0.952,
-          "order_count": 137,
+          "order_count": 138,
           "min_limit": 200.0,
           "max_limit": 20000.0,
-          "available": 1998917.55,
+          "available": 1998787.76,
           "payment_methods": [
             "PayPay Money",
             "au PAY",
@@ -180,7 +180,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1797479520.8079271,
+      "fetched_at": 1797483130.9710703,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -189,10 +189,10 @@
           "price": 0.788,
           "merchant_name": "ezswap2025",
           "completion_rate": 0.981,
-          "order_count": 149,
+          "order_count": 150,
           "min_limit": 10.0,
           "max_limit": 2000.0,
-          "available": 5099.65,
+          "available": 3679.57,
           "payment_methods": [
             "Alipay"
           ],
@@ -219,7 +219,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797482919.5697181,
+      "fetched_at": 1797483287.6056304,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
