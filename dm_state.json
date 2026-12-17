@@ -47,36 +47,36 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797513905.1743052,
+      "fetched_at": 1797514407.578124,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
           "price": 1508.0,
-          "merchant_name": "Primmybtc",
+          "merchant_name": "KENOTECH",
           "completion_rate": 1.0,
-          "order_count": 38,
-          "min_limit": 10000.0,
-          "max_limit": 157015.37,
-          "available": 104.1216,
+          "order_count": 88,
+          "min_limit": 50000.0,
+          "max_limit": 452400.0,
+          "available": 300.0,
           "payment_methods": [],
-          "adv_no": "1788500810856390656",
+          "adv_no": "2051038672215470080",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1506.1,
-          "merchant_name": "Nasiru@001",
-          "completion_rate": 0.99,
-          "order_count": 271,
-          "min_limit": 4500.0,
+          "price": 1509.0,
+          "merchant_name": "yakzy",
+          "completion_rate": 1.0,
+          "order_count": 26,
+          "min_limit": 50000.0,
           "max_limit": 100000.0,
-          "available": 49902.3057,
+          "available": 100.0,
           "payment_methods": [],
-          "adv_no": "2133409626822701056",
+          "adv_no": "2133555703850319872",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797510744.2581484,
+      "fetched_at": 1797514409.9677403,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -181,7 +181,7 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.862,
+          "price": 0.87,
           "merchant_name": "FasstChangee",
           "completion_rate": 0.971,
           "order_count": 33,
@@ -240,7 +240,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797513905.9943557,
+      "fetched_at": 1797514408.7744179,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
