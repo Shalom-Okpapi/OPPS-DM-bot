@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797611609.7784846,
+      "fetched_at": 1797611981.6891541,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1505.0,
-          "merchant_name": "Desmoney247",
+          "price": 1504.99,
+          "merchant_name": "Echoe",
           "completion_rate": 0.98,
-          "order_count": 87,
-          "min_limit": 20000.0,
-          "max_limit": 150000.0,
-          "available": 300.0001,
+          "order_count": 733,
+          "min_limit": 10000.0,
+          "max_limit": 90000.0,
+          "available": 71.0,
           "payment_methods": [],
-          "adv_no": "2133963048412147712",
+          "adv_no": "2110130484508520448",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 1.0,
           "order_count": 58,
           "min_limit": 10000.0,
-          "max_limit": 870614.7,
-          "available": 579.2513,
+          "max_limit": 218193.21,
+          "available": 145.1718,
           "payment_methods": [],
           "adv_no": "2133846170142404608",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -240,7 +240,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797611608.5622275,
+      "fetched_at": 1797611982.7621183,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
