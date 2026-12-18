@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797628726.1946058,
+      "fetched_at": 1797629099.856236,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1503.99,
-          "merchant_name": "_\u4e97_",
-          "completion_rate": 1.0,
-          "order_count": 247,
-          "min_limit": 4500.0,
-          "max_limit": 50153.85,
-          "available": 33.3472,
+          "price": 1504.0,
+          "merchant_name": "PipMaster",
+          "completion_rate": 0.99,
+          "order_count": 309,
+          "min_limit": 50000.0,
+          "max_limit": 85843.5,
+          "available": 57.0768,
           "payment_methods": [],
-          "adv_no": "2132176862481334272",
+          "adv_no": "2130930691456020480",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -241,7 +241,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797628727.4016552,
+      "fetched_at": 1797629100.8376749,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -252,8 +252,8 @@
           "completion_rate": 1.0,
           "order_count": 233,
           "min_limit": 50.0,
-          "max_limit": 470.0,
-          "available": 587.5,
+          "max_limit": 420.0,
+          "available": 525.0,
           "payment_methods": [],
           "adv_no": "1768869022963105792",
           "link": "https://www.bybit.com/fiat/trade/otc"
