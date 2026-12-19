@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797656974.0866961,
+      "fetched_at": 1797657227.05716,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1504.9,
-          "merchant_name": "Zikconnect",
-          "completion_rate": 1.0,
-          "order_count": 312,
-          "min_limit": 30000.0,
-          "max_limit": 350120.25,
-          "available": 232.6535,
+          "price": 1499.0,
+          "merchant_name": "daxexchange",
+          "completion_rate": 0.99,
+          "order_count": 575,
+          "min_limit": 4500.0,
+          "max_limit": 59960.0,
+          "available": 40.0,
           "payment_methods": [],
-          "adv_no": "2031760777403531264",
+          "adv_no": "2105053048065617920",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -69,14 +69,14 @@
           "trade_type": "SELL",
           "fiat": "NGN",
           "price": 1500.0,
-          "merchant_name": "Greenlinecore",
-          "completion_rate": 0.97,
-          "order_count": 40,
+          "merchant_name": "dammy exchange ",
+          "completion_rate": 0.95,
+          "order_count": 655,
           "min_limit": 50000.0,
-          "max_limit": 200000.0,
-          "available": 500.0,
+          "max_limit": 116926110.3,
+          "available": 77950.7402,
           "payment_methods": [],
-          "adv_no": "2109173682648834048",
+          "adv_no": "2124408438022275072",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -239,7 +239,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797656975.2962463,
+      "fetched_at": 1797657225.963852,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
