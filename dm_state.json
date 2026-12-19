@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797644383.0131981,
+      "fetched_at": 1797644704.0054626,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -73,8 +73,8 @@
           "completion_rate": 0.98,
           "order_count": 4903,
           "min_limit": 50000.0,
-          "max_limit": 6054060.75,
-          "available": 4036.0405,
+          "max_limit": 5902422.9,
+          "available": 3934.9486,
           "payment_methods": [],
           "adv_no": "1890897767952150528",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -82,7 +82,7 @@
       }
     },
     "EUR": {
-      "fetched_at": 1797640876.6726205,
+      "fetched_at": 1797644546.1354527,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -100,26 +100,24 @@
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
-          "platform": "Binance",
+          "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "EUR",
-          "price": 0.938,
-          "merchant_name": "Cstredel",
-          "completion_rate": 0.997,
-          "order_count": 501,
+          "price": 1.124,
+          "merchant_name": "Supergel689",
+          "completion_rate": 0.95,
+          "order_count": 21,
           "min_limit": 50.0,
-          "max_limit": 155.0,
-          "available": 165.25,
-          "payment_methods": [
-            "Dukascopy Bank"
-          ],
-          "adv_no": "12938981805004296192",
-          "link": "https://c2c.binance.com/en/adv?code=12938981805004296192"
+          "max_limit": 250.0,
+          "available": 16250.0,
+          "payment_methods": [],
+          "adv_no": "2133595458763542528",
+          "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
     },
     "JPY": {
-      "fetched_at": 1797640874.7516897,
+      "fetched_at": 1797644544.2478948,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -128,10 +126,10 @@
           "price": 168.0,
           "merchant_name": "WUN-USDT-STORE",
           "completion_rate": 1.0,
-          "order_count": 270,
+          "order_count": 262,
           "min_limit": 1000.0,
-          "max_limit": 241332.85,
-          "available": 1436.5051,
+          "max_limit": 234532.87,
+          "available": 1396.029,
           "payment_methods": [],
           "adv_no": "1568966526221668352",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -140,19 +138,19 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 161.39,
-          "merchant_name": "Dbitcoin",
-          "completion_rate": 0.972,
-          "order_count": 793,
-          "min_limit": 3000.0,
-          "max_limit": 98200.0,
-          "available": 41.62,
+          "price": 150.01,
+          "merchant_name": "Umi-chan-",
+          "completion_rate": 0.976,
+          "order_count": 236,
+          "min_limit": 1000.0,
+          "max_limit": 499000.0,
+          "available": 5007.92,
           "payment_methods": [
-            "Bank Transfer",
-            "Transfers with specific bank"
+            "au PAY",
+            "Bank Transfer"
           ],
-          "adv_no": "12959568611606069248",
-          "link": "https://c2c.binance.com/en/adv?code=12959568611606069248"
+          "adv_no": "12744892257166848000",
+          "link": "https://c2c.binance.com/en/adv?code=12744892257166848000"
         }
       }
     },
@@ -203,7 +201,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1797640875.747956,
+      "fetched_at": 1797644545.2007208,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -242,7 +240,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797644382.2416987,
+      "fetched_at": 1797644703.1093156,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -251,7 +249,7 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 0.99,
-          "order_count": 1452,
+          "order_count": 1453,
           "min_limit": 2.0,
           "max_limit": 10000.0,
           "available": 21584.5077,
