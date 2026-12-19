@@ -47,18 +47,18 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797696231.9603045,
+      "fetched_at": 1797696524.7317357,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1503.0,
+          "price": 1502.0,
           "merchant_name": "NOBLE_CREST_EXC",
           "completion_rate": 1.0,
           "order_count": 65,
           "min_limit": 4500.0,
-          "max_limit": 150300.0,
+          "max_limit": 150200.0,
           "available": 100.0,
           "payment_methods": [],
           "adv_no": "2106217988353318912",
@@ -238,7 +238,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797696232.9397917,
+      "fetched_at": 1797696525.7894716,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -275,11 +275,7 @@
   },
   "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
-  "last_admin_notify_failure": {
-    "at": 1797642756.721865,
-    "target": "5503157793",
-    "reason": "network/request error: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)"
-  },
+  "last_admin_notify_failure": null,
   "market_cache": {
     "BTC": {
       "fetched_at": 1785305961.2624185,
