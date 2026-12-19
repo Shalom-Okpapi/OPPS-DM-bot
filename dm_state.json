@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797664197.6017532,
+      "fetched_at": 1797664476.2211492,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1503.0,
-          "merchant_name": "myfavourite",
-          "completion_rate": 1.0,
-          "order_count": 26,
-          "min_limit": 9500.0,
-          "max_limit": 65135.21,
-          "available": 43.3368,
+          "price": 1504.0,
+          "merchant_name": "MACHUA_B",
+          "completion_rate": 0.99,
+          "order_count": 467,
+          "min_limit": 50000.0,
+          "max_limit": 500000.0,
+          "available": 629.5711,
           "payment_methods": [],
-          "adv_no": "2038967646980603904",
+          "adv_no": "2025021845203087360",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1503.0,
           "merchant_name": "Kings=Xchange",
           "completion_rate": 0.99,
-          "order_count": 625,
+          "order_count": 626,
           "min_limit": 50000.0,
-          "max_limit": 575649.0,
-          "available": 383.0,
+          "max_limit": 510513.93,
+          "available": 339.6633,
           "payment_methods": [],
           "adv_no": "2106850135800733696",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -154,7 +154,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797664198.3777204,
+      "fetched_at": 1797664477.2382247,
       "snapshot": {
         "buy": null,
         "sell": null
@@ -200,7 +200,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797664196.815435,
+      "fetched_at": 1797664474.9215932,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
