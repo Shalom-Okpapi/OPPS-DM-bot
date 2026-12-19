@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797660601.468722,
+      "fetched_at": 1797661131.6206954,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1505.0,
-          "merchant_name": "Richie_exchange",
-          "completion_rate": 1.0,
-          "order_count": 54,
-          "min_limit": 50000.0,
-          "max_limit": 56444.57,
-          "available": 37.5047,
+          "price": 1505.35,
+          "merchant_name": "ICONEXPRESS",
+          "completion_rate": 0.98,
+          "order_count": 3141,
+          "min_limit": 4500.0,
+          "max_limit": 100000.0,
+          "available": 322.3967,
           "payment_methods": [],
-          "adv_no": "2129102262396481536",
+          "adv_no": "1959372684645154816",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1500.0,
           "merchant_name": "Greenlinecore",
           "completion_rate": 0.97,
-          "order_count": 43,
+          "order_count": 44,
           "min_limit": 50000.0,
           "max_limit": 200000.0,
-          "available": 383.7334,
+          "available": 2000.0,
           "payment_methods": [],
           "adv_no": "2109173682648834048",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -154,7 +154,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797660602.2487411,
+      "fetched_at": 1797661133.8650928,
       "snapshot": {
         "buy": null,
         "sell": null
@@ -200,7 +200,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797660600.3640482,
+      "fetched_at": 1797661132.7758873,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
