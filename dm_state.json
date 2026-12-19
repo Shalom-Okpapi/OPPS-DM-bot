@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797686679.0974288,
+      "fetched_at": 1797686977.4865696,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -71,7 +71,7 @@
           "price": 1501.51,
           "merchant_name": "5STAR_GENERAL",
           "completion_rate": 1.0,
-          "order_count": 1177,
+          "order_count": 1178,
           "min_limit": 30000.0,
           "max_limit": 73745.31,
           "available": 49.1141,
@@ -152,25 +152,43 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797683317.86527,
+      "fetched_at": 1797686978.2189286,
       "snapshot": {
-        "buy": null,
+        "buy": {
+          "platform": "Binance",
+          "trade_type": "BUY",
+          "fiat": "CHF",
+          "price": 0.989,
+          "merchant_name": "Aura_Change",
+          "completion_rate": 0.98,
+          "order_count": 47,
+          "min_limit": 50.0,
+          "max_limit": 2000.0,
+          "available": 77.92,
+          "payment_methods": [
+            "Twint",
+            "Bank Transfer"
+          ],
+          "adv_no": "12915872893755219968",
+          "link": "https://c2c.binance.com/en/adv?code=12915872893755219968"
+        },
         "sell": {
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.869,
-          "merchant_name": "FasstChangee",
-          "completion_rate": 0.979,
-          "order_count": 46,
+          "price": 0.873,
+          "merchant_name": "Aura_Change",
+          "completion_rate": 0.98,
+          "order_count": 47,
           "min_limit": 50.0,
-          "max_limit": 150.0,
-          "available": 172.61,
+          "max_limit": 2000.0,
+          "available": 1242.09,
           "payment_methods": [
-            "Twint"
+            "Twint",
+            "Bank Transfer"
           ],
-          "adv_no": "12966273552539803648",
-          "link": "https://c2c.binance.com/en/adv?code=12966273552539803648"
+          "adv_no": "12903219218253856768",
+          "link": "https://c2c.binance.com/en/adv?code=12903219218253856768"
         }
       }
     },
@@ -218,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797686679.8811834,
+      "fetched_at": 1797686976.680554,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -242,7 +260,7 @@
           "price": 1.2,
           "merchant_name": "INSTANT~PAYMENT",
           "completion_rate": 1.0,
-          "order_count": 160,
+          "order_count": 161,
           "min_limit": 10.0,
           "max_limit": 48194.466,
           "available": 40162.0551,
