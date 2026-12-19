@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797672521.680671,
+      "fetched_at": 1797672888.0983279,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1501.5,
-          "merchant_name": "HASSAN+01",
+          "price": 1503.99,
+          "merchant_name": "_\u4e97_",
           "completion_rate": 1.0,
-          "order_count": 161,
-          "min_limit": 30000.0,
-          "max_limit": 120000.0,
-          "available": 203.4701,
+          "order_count": 263,
+          "min_limit": 4500.0,
+          "max_limit": 66245.49,
+          "available": 44.0465,
           "payment_methods": [],
-          "adv_no": "2066080976440672256",
+          "adv_no": "2132176862481334272",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -152,10 +152,27 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797672523.5350826,
+      "fetched_at": 1797672731.7730849,
       "snapshot": {
         "buy": null,
-        "sell": null
+        "sell": {
+          "platform": "Binance",
+          "trade_type": "SELL",
+          "fiat": "CHF",
+          "price": 0.872,
+          "merchant_name": "Aura_Change",
+          "completion_rate": 0.98,
+          "order_count": 47,
+          "min_limit": 50.0,
+          "max_limit": 2000.0,
+          "available": 1242.09,
+          "payment_methods": [
+            "Twint",
+            "Bank Transfer"
+          ],
+          "adv_no": "12903219218253856768",
+          "link": "https://c2c.binance.com/en/adv?code=12903219218253856768"
+        }
       }
     },
     "GBP": {
@@ -198,7 +215,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797672522.59082,
+      "fetched_at": 1797672887.222808,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
