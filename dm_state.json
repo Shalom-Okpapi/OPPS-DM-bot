@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797642521.3953583,
+      "fetched_at": 1797642834.2860625,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -157,7 +157,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797639160.9814386,
+      "fetched_at": 1797642765.5722063,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -242,7 +242,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797642522.9945998,
+      "fetched_at": 1797642835.7370698,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -266,7 +266,7 @@
           "price": 1.2,
           "merchant_name": "ABnasReen\u2014Fx",
           "completion_rate": 1.0,
-          "order_count": 343,
+          "order_count": 337,
           "min_limit": 30.0,
           "max_limit": 59051.251,
           "available": 49209.3765,
@@ -279,7 +279,11 @@
   },
   "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
-  "last_admin_notify_failure": null,
+  "last_admin_notify_failure": {
+    "at": 1797642756.721865,
+    "target": "5503157793",
+    "reason": "network/request error: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)"
+  },
   "market_cache": {
     "BTC": {
       "fetched_at": 1785305961.2624185,
