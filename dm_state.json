@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797683025.5130827,
+      "fetched_at": 1797683395.5408866,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1503.99,
-          "merchant_name": "_\u4e97_",
+          "price": 1503.0,
+          "merchant_name": "fast_chuks",
           "completion_rate": 1.0,
-          "order_count": 292,
-          "min_limit": 4500.0,
-          "max_limit": 112805.86,
-          "available": 75.0044,
+          "order_count": 108,
+          "min_limit": 5000.0,
+          "max_limit": 79650.28,
+          "available": 52.9942,
           "payment_methods": [],
-          "adv_no": "2132176862481334272",
+          "adv_no": "1731719823147819008",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -152,10 +152,26 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797683027.9402916,
+      "fetched_at": 1797683317.86527,
       "snapshot": {
         "buy": null,
-        "sell": null
+        "sell": {
+          "platform": "Binance",
+          "trade_type": "SELL",
+          "fiat": "CHF",
+          "price": 0.869,
+          "merchant_name": "FasstChangee",
+          "completion_rate": 0.979,
+          "order_count": 46,
+          "min_limit": 50.0,
+          "max_limit": 150.0,
+          "available": 172.61,
+          "payment_methods": [
+            "Twint"
+          ],
+          "adv_no": "12966273552539803648",
+          "link": "https://c2c.binance.com/en/adv?code=12966273552539803648"
+        }
       }
     },
     "GBP": {
@@ -196,7 +212,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797683026.7544806,
+      "fetched_at": 1797683394.612488,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
