@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797749029.6097124,
+      "fetched_at": 1797749326.7227042,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1502.0,
-          "merchant_name": "Ahmed5G",
+          "price": 1502.58,
+          "merchant_name": "GEEBENZ01",
           "completion_rate": 0.99,
-          "order_count": 1057,
+          "order_count": 160,
           "min_limit": 50000.0,
-          "max_limit": 1000000.0,
-          "available": 676.4733,
+          "max_limit": 98786.82,
+          "available": 65.7448,
           "payment_methods": [],
-          "adv_no": "2058498147832987648",
+          "adv_no": "2049247830517608448",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1497.21,
           "merchant_name": "obsy20",
           "completion_rate": 0.99,
-          "order_count": 18888,
+          "order_count": 18902,
           "min_limit": 47000.0,
           "max_limit": 137000000.0,
-          "available": 96658.8602,
+          "available": 96263.1186,
           "payment_methods": [],
           "adv_no": "2117695868633083904",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -154,41 +154,43 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797745522.0814576,
+      "fetched_at": 1797749169.490002,
       "snapshot": {
         "buy": {
           "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "CHF",
-          "price": 0.97,
-          "merchant_name": "FasstChangee",
-          "completion_rate": 0.982,
-          "order_count": 52,
+          "price": 0.969,
+          "merchant_name": "Aura_Change",
+          "completion_rate": 0.981,
+          "order_count": 51,
           "min_limit": 50.0,
-          "max_limit": 383.0,
-          "available": 219.85,
+          "max_limit": 2000.0,
+          "available": 556.25,
           "payment_methods": [
-            "Twint"
+            "Twint",
+            "Bank Transfer"
           ],
-          "adv_no": "12966502581456494592",
-          "link": "https://c2c.binance.com/en/adv?code=12966502581456494592"
+          "adv_no": "12915872893755219968",
+          "link": "https://c2c.binance.com/en/adv?code=12915872893755219968"
         },
         "sell": {
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.859,
-          "merchant_name": "exchangeCH",
-          "completion_rate": 0.951,
-          "order_count": 58,
+          "price": 0.871,
+          "merchant_name": "Aura_Change",
+          "completion_rate": 0.981,
+          "order_count": 51,
           "min_limit": 50.0,
-          "max_limit": 144.0,
-          "available": 167.64,
+          "max_limit": 2000.0,
+          "available": 242.17,
           "payment_methods": [
-            "Twint"
+            "Twint",
+            "Bank Transfer"
           ],
-          "adv_no": "12966163370133577728",
-          "link": "https://c2c.binance.com/en/adv?code=12966163370133577728"
+          "adv_no": "12903219218253856768",
+          "link": "https://c2c.binance.com/en/adv?code=12903219218253856768"
         }
       }
     },
@@ -236,7 +238,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797749030.510771,
+      "fetched_at": 1797749325.1139846,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
