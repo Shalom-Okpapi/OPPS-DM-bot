@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797728958.4271538,
+      "fetched_at": 1797729530.6897366,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -82,7 +82,7 @@
       }
     },
     "EUR": {
-      "fetched_at": 1797725500.2945051,
+      "fetched_at": 1797729372.5437722,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -100,26 +100,24 @@
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
-          "platform": "Binance",
+          "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "EUR",
-          "price": 0.94,
-          "merchant_name": "reda_reda2020",
+          "price": 1.124,
+          "merchant_name": "Satoshhi",
           "completion_rate": 1.0,
-          "order_count": 22,
-          "min_limit": 10.0,
-          "max_limit": 550.0,
-          "available": 510.16,
-          "payment_methods": [
-            "Dukascopy Bank"
-          ],
-          "adv_no": "12965150639779799040",
-          "link": "https://c2c.binance.com/en/adv?code=12965150639779799040"
+          "order_count": 20,
+          "min_limit": 50.0,
+          "max_limit": 250.0,
+          "available": 12500.0,
+          "payment_methods": [],
+          "adv_no": "2133960035992915968",
+          "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
     },
     "JPY": {
-      "fetched_at": 1797725498.3678095,
+      "fetched_at": 1797729370.06569,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -193,7 +191,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1797725499.3650222,
+      "fetched_at": 1797729371.392808,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -201,8 +199,8 @@
           "fiat": "GBP",
           "price": 0.788,
           "merchant_name": "ezswap2025",
-          "completion_rate": 0.987,
-          "order_count": 141,
+          "completion_rate": 0.986,
+          "order_count": 132,
           "min_limit": 10.0,
           "max_limit": 2000.0,
           "available": 3501.33,
@@ -219,10 +217,10 @@
           "price": 0.781,
           "merchant_name": "BABGTTRADE",
           "completion_rate": 0.991,
-          "order_count": 650,
+          "order_count": 652,
           "min_limit": 10.0,
           "max_limit": 300.0,
-          "available": 12720.29,
+          "available": 12543.09,
           "payment_methods": [
             "Bank Transfer",
             "Faster Payments",
@@ -236,7 +234,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797728959.2579403,
+      "fetched_at": 1797729531.908538,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
