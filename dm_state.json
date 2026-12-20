@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797800194.283382,
+      "fetched_at": 1797800911.5187,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1494.99,
-          "merchant_name": "BetaOFFER",
+          "price": 1493.99,
+          "merchant_name": "_\u4e97_",
           "completion_rate": 1.0,
-          "order_count": 810,
+          "order_count": 335,
           "min_limit": 4500.0,
-          "max_limit": 50000.0,
-          "available": 181.8152,
+          "max_limit": 52631.32,
+          "available": 35.2287,
           "payment_methods": [],
-          "adv_no": "2132860430182367232",
+          "adv_no": "2132176862481334272",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1492.0,
           "merchant_name": "Nasiru@001",
           "completion_rate": 0.99,
-          "order_count": 544,
+          "order_count": 545,
           "min_limit": 4500.0,
           "max_limit": 100000.0,
-          "available": 49446.63,
+          "available": 49443.0845,
           "payment_methods": [],
           "adv_no": "2134271005323743232",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -152,7 +152,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797797168.7088346,
+      "fetched_at": 1797800833.971436,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -160,11 +160,11 @@
           "fiat": "CHF",
           "price": 0.959,
           "merchant_name": "FasstChangee",
-          "completion_rate": 0.983,
-          "order_count": 57,
+          "completion_rate": 0.984,
+          "order_count": 58,
           "min_limit": 50.0,
           "max_limit": 1196.0,
-          "available": 864.95,
+          "available": 552.13,
           "payment_methods": [
             "Twint"
           ],
@@ -228,7 +228,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797800195.5214932,
+      "fetched_at": 1797800912.6813383,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -263,7 +263,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 1,
+  "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": null,
   "market_cache": {
