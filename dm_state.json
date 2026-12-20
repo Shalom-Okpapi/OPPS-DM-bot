@@ -47,36 +47,36 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797782252.6181207,
+      "fetched_at": 1797782804.857171,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1495.0,
-          "merchant_name": "FASTPAY",
-          "completion_rate": 1.0,
-          "order_count": 29,
-          "min_limit": 20000.0,
-          "max_limit": 80000.0,
-          "available": 61.5982,
+          "price": 1496.0,
+          "merchant_name": "PipMaster",
+          "completion_rate": 0.99,
+          "order_count": 312,
+          "min_limit": 50000.0,
+          "max_limit": 144190.76,
+          "available": 96.3842,
           "payment_methods": [],
-          "adv_no": "2134672360748466176",
+          "adv_no": "2130930691456020480",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1492.21,
-          "merchant_name": "MARKETpilot",
-          "completion_rate": 1.0,
-          "order_count": 12540,
+          "price": 1492.51,
+          "merchant_name": "AMINCHI G S",
+          "completion_rate": 0.96,
+          "order_count": 150,
           "min_limit": 50000.0,
-          "max_limit": 112411518.71,
-          "available": 75332.2379,
+          "max_limit": 9701315.0,
+          "available": 6500.0,
           "payment_methods": [],
-          "adv_no": "2114996856258740224",
+          "adv_no": "1973504223071342592",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -231,7 +231,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797782251.696875,
+      "fetched_at": 1797782806.0486305,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
