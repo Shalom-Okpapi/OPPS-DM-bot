@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797725082.3660517,
+      "fetched_at": 1797725655.8961349,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -74,7 +74,7 @@
           "order_count": 485,
           "min_limit": 4500.0,
           "max_limit": 100000.0,
-          "available": 49746.4653,
+          "available": 49743.0683,
           "payment_methods": [],
           "adv_no": "2134271005323743232",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -82,7 +82,7 @@
       }
     },
     "EUR": {
-      "fetched_at": 1797721872.3405936,
+      "fetched_at": 1797725500.2945051,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -100,24 +100,26 @@
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
-          "platform": "Bybit",
+          "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "EUR",
-          "price": 0.965,
-          "merchant_name": "javelin",
+          "price": 0.94,
+          "merchant_name": "reda_reda2020",
           "completion_rate": 1.0,
-          "order_count": 2418,
-          "min_limit": 50.0,
-          "max_limit": 85500.0,
-          "available": 99948.0,
-          "payment_methods": [],
-          "adv_no": "2132783837804085248",
-          "link": "https://www.bybit.com/fiat/trade/otc"
+          "order_count": 22,
+          "min_limit": 10.0,
+          "max_limit": 550.0,
+          "available": 510.16,
+          "payment_methods": [
+            "Dukascopy Bank"
+          ],
+          "adv_no": "12965150639779799040",
+          "link": "https://c2c.binance.com/en/adv?code=12965150639779799040"
         }
       }
     },
     "JPY": {
-      "fetched_at": 1797721870.4557264,
+      "fetched_at": 1797725498.3678095,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -191,7 +193,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1797721871.209273,
+      "fetched_at": 1797725499.3650222,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -216,11 +218,11 @@
           "fiat": "GBP",
           "price": 0.781,
           "merchant_name": "BABGTTRADE",
-          "completion_rate": 0.992,
-          "order_count": 706,
+          "completion_rate": 0.991,
+          "order_count": 650,
           "min_limit": 10.0,
           "max_limit": 300.0,
-          "available": 12734.07,
+          "available": 12720.29,
           "payment_methods": [
             "Bank Transfer",
             "Faster Payments",
@@ -234,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797725083.513547,
+      "fetched_at": 1797725657.1195738,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -243,7 +245,7 @@
           "price": 0.999,
           "merchant_name": "alvik",
           "completion_rate": 1.0,
-          "order_count": 5598,
+          "order_count": 5599,
           "min_limit": 50.0,
           "max_limit": 43405.581,
           "available": 43449.0302,
