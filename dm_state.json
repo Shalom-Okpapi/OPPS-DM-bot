@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797807627.5608602,
+      "fetched_at": 1797808190.2104394,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1494.0,
-          "merchant_name": "HARLY-BABA",
-          "completion_rate": 1.0,
-          "order_count": 439,
-          "min_limit": 5000.0,
-          "max_limit": 50000.0,
-          "available": 371.1008,
+          "price": 1487.0,
+          "merchant_name": "daxexchange",
+          "completion_rate": 0.99,
+          "order_count": 592,
+          "min_limit": 4500.0,
+          "max_limit": 74350.0,
+          "available": 50.0,
           "payment_methods": [],
-          "adv_no": "2134768816138338304",
+          "adv_no": "2105053048065617920",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -152,7 +152,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797804500.4454384,
+      "fetched_at": 1797808112.8200896,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -163,8 +163,8 @@
           "completion_rate": 0.984,
           "order_count": 58,
           "min_limit": 50.0,
-          "max_limit": 1196.0,
-          "available": 552.13,
+          "max_limit": 221.0,
+          "available": 230.0,
           "payment_methods": [
             "Twint"
           ],
@@ -234,7 +234,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797807628.505939,
+      "fetched_at": 1797808191.1988544,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
