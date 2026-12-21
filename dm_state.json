@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797815321.8726768,
+      "fetched_at": 1797815666.3788488,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -68,15 +68,15 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1490.3,
-          "merchant_name": "Danbarter",
-          "completion_rate": 0.97,
-          "order_count": 572,
-          "min_limit": 20000.0,
-          "max_limit": 1168037.97,
-          "available": 783.7603,
+          "price": 1489.55,
+          "merchant_name": "MARK EXCHANGE",
+          "completion_rate": 0.99,
+          "order_count": 1425,
+          "min_limit": 50000.0,
+          "max_limit": 152264.78,
+          "available": 102.222,
           "payment_methods": [],
-          "adv_no": "2124139442512355328",
+          "adv_no": "1838299217289146368",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -154,7 +154,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797811779.976183,
+      "fetched_at": 1797815446.4501185,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -230,7 +230,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797815322.7705348,
+      "fetched_at": 1797815667.5361023,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -239,10 +239,10 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 0.99,
-          "order_count": 1436,
+          "order_count": 1437,
           "min_limit": 2.0,
           "max_limit": 10000.0,
-          "available": 16573.191,
+          "available": 16648.191,
           "payment_methods": [],
           "adv_no": "2080967302742315008",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -267,7 +267,11 @@
   },
   "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
-  "last_admin_notify_failure": null,
+  "last_admin_notify_failure": {
+    "at": 1797815581.0906732,
+    "target": "5503157793",
+    "reason": "network/request error: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)"
+  },
   "market_cache": {
     "BTC": {
       "fetched_at": 1785305961.2624185,
