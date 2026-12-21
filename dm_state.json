@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797830078.6606731,
+      "fetched_at": 1797830400.5874696,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1494.5,
-          "merchant_name": "Zikconnect",
-          "completion_rate": 1.0,
-          "order_count": 325,
-          "min_limit": 30000.0,
-          "max_limit": 65130.45,
-          "available": 43.5801,
+          "price": 1498.2,
+          "merchant_name": "Topeguru",
+          "completion_rate": 0.95,
+          "order_count": 22,
+          "min_limit": 20000.0,
+          "max_limit": 373716.55,
+          "available": 249.4437,
           "payment_methods": [],
-          "adv_no": "2031760777403531264",
+          "adv_no": "2134837397333065728",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -152,7 +152,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797826547.6524599,
+      "fetched_at": 1797830166.231329,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -171,23 +171,7 @@
           "adv_no": "12966502581456494592",
           "link": "https://c2c.binance.com/en/adv?code=12966502581456494592"
         },
-        "sell": {
-          "platform": "Binance",
-          "trade_type": "SELL",
-          "fiat": "CHF",
-          "price": 0.85,
-          "merchant_name": "User-63027",
-          "completion_rate": 1.0,
-          "order_count": 23,
-          "min_limit": 20.0,
-          "max_limit": 998.0,
-          "available": 818.48,
-          "payment_methods": [
-            "Twint"
-          ],
-          "adv_no": "12966912788307034112",
-          "link": "https://c2c.binance.com/en/adv?code=12966912788307034112"
-        }
+        "sell": null
       }
     },
     "GBP": {
@@ -228,7 +212,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797830079.843158,
+      "fetched_at": 1797830401.7162628,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -237,10 +221,10 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 0.99,
-          "order_count": 1453,
+          "order_count": 1455,
           "min_limit": 2.0,
           "max_limit": 10000.0,
-          "available": 18697.6896,
+          "available": 18710.1229,
           "payment_methods": [],
           "adv_no": "2080967302742315008",
           "link": "https://www.bybit.com/fiat/trade/otc"
