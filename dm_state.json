@@ -47,36 +47,36 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797848325.6543796,
+      "fetched_at": 1797848682.1254292,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1492.99,
-          "merchant_name": "HARLY-BABA",
+          "price": 1492.0,
+          "merchant_name": "Jetkeyglobal",
           "completion_rate": 1.0,
-          "order_count": 442,
-          "min_limit": 5000.0,
-          "max_limit": 50000.0,
-          "available": 337.1008,
+          "order_count": 40,
+          "min_limit": 4500.0,
+          "max_limit": 70000.0,
+          "available": 50.0,
           "payment_methods": [],
-          "adv_no": "2134935096370294784",
+          "adv_no": "2065730525073907712",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1490.3,
-          "merchant_name": "MothXchange",
-          "completion_rate": 0.96,
-          "order_count": 53,
-          "min_limit": 40000.0,
-          "max_limit": 1000000.0,
-          "available": 16260.555,
+          "price": 1489.55,
+          "merchant_name": "ELITE_XCHANGE",
+          "completion_rate": 0.99,
+          "order_count": 8573,
+          "min_limit": 50000.0,
+          "max_limit": 137000000.0,
+          "available": 94769.9856,
           "payment_methods": [],
-          "adv_no": "2125876065558736896",
+          "adv_no": "2103380789826387968",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -152,7 +152,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797844846.9388723,
+      "fetched_at": 1797848525.2331471,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -162,7 +162,7 @@
           "merchant_name": "echte_schwizer_1291",
           "completion_rate": 0.987,
           "order_count": 74,
-          "min_limit": 10.0,
+          "min_limit": 50.0,
           "max_limit": 15000.0,
           "available": 5870.85,
           "payment_methods": [
@@ -174,7 +174,23 @@
           "adv_no": "13953174187987804160",
           "link": "https://c2c.binance.com/en/adv?code=13953174187987804160"
         },
-        "sell": null
+        "sell": {
+          "platform": "Binance",
+          "trade_type": "SELL",
+          "fiat": "CHF",
+          "price": 0.85,
+          "merchant_name": "User-63027",
+          "completion_rate": 1.0,
+          "order_count": 23,
+          "min_limit": 20.0,
+          "max_limit": 998.0,
+          "available": 818.48,
+          "payment_methods": [
+            "Twint"
+          ],
+          "adv_no": "12966912788307034112",
+          "link": "https://c2c.binance.com/en/adv?code=12966912788307034112"
+        }
       }
     },
     "GBP": {
@@ -215,7 +231,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797848326.7245343,
+      "fetched_at": 1797848681.0090282,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
