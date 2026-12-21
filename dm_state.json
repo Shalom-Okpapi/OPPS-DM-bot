@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797834883.2924917,
+      "fetched_at": 1797835123.309217,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1495.99,
-          "merchant_name": "fast(S)trade",
-          "completion_rate": 0.99,
-          "order_count": 617,
+          "price": 1495.4,
+          "merchant_name": "FUTURE_EXCHANGE",
+          "completion_rate": 0.98,
+          "order_count": 205,
           "min_limit": 50000.0,
-          "max_limit": 150000.0,
-          "available": 460.8475,
+          "max_limit": 2201707.92,
+          "available": 1472.3204,
           "payment_methods": [],
-          "adv_no": "2020797855124865024",
+          "adv_no": "2034179451765051392",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1490.0,
           "merchant_name": "ALPHA.FX",
           "completion_rate": 0.99,
-          "order_count": 176,
+          "order_count": 179,
           "min_limit": 4500.0,
           "max_limit": 1401374.8,
           "available": 940.52,
@@ -212,7 +212,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797834882.1700969,
+      "fetched_at": 1797835124.4412436,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
