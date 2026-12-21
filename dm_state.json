@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797859429.1886458,
+      "fetched_at": 1797859725.6160674,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,10 +56,10 @@
           "price": 1482.99,
           "merchant_name": "BARON__",
           "completion_rate": 1.0,
-          "order_count": 191,
+          "order_count": 192,
           "min_limit": 10000.0,
           "max_limit": 50000.0,
-          "available": 150.0,
+          "available": 73.5688,
           "payment_methods": [],
           "adv_no": "2133864301540986880",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -68,15 +68,15 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1482.81,
-          "merchant_name": "Danbarter",
-          "completion_rate": 0.97,
-          "order_count": 583,
-          "min_limit": 20000.0,
-          "max_limit": 776478.2,
-          "available": 523.6532,
+          "price": 1482.3,
+          "merchant_name": "5STAR_GENERAL",
+          "completion_rate": 1.0,
+          "order_count": 1146,
+          "min_limit": 30000.0,
+          "max_limit": 844629.36,
+          "available": 569.81,
           "payment_methods": [],
-          "adv_no": "2124139442512355328",
+          "adv_no": "1828924729667497984",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -235,7 +235,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797859430.460802,
+      "fetched_at": 1797859726.8319273,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -270,7 +270,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 1,
+  "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1797815581.0906732,
