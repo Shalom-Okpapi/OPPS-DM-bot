@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797859130.575212,
+      "fetched_at": 1797859429.1886458,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1485.0,
-          "merchant_name": "BESTGAL",
-          "completion_rate": 0.98,
-          "order_count": 699,
-          "min_limit": 20000.0,
-          "max_limit": 274782.91,
-          "available": 185.039,
+          "price": 1482.99,
+          "merchant_name": "BARON__",
+          "completion_rate": 1.0,
+          "order_count": 191,
+          "min_limit": 10000.0,
+          "max_limit": 50000.0,
+          "available": 150.0,
           "payment_methods": [],
-          "adv_no": "2064763801622646784",
+          "adv_no": "2133864301540986880",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -235,7 +235,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797859132.0505311,
+      "fetched_at": 1797859430.460802,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -270,7 +270,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 0,
+  "consecutive_poll_failures": 1,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1797815581.0906732,
