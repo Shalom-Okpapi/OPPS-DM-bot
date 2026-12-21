@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797835727.6012452,
+      "fetched_at": 1797836095.5076694,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1494.0,
-          "merchant_name": "Richie_exchange",
+          "price": 1494.99,
+          "merchant_name": "_\u4e97_",
           "completion_rate": 1.0,
-          "order_count": 63,
-          "min_limit": 50000.0,
-          "max_limit": 70730.29,
-          "available": 47.3429,
+          "order_count": 355,
+          "min_limit": 4500.0,
+          "max_limit": 171179.49,
+          "available": 114.5021,
           "payment_methods": [],
-          "adv_no": "2129102262396481536",
+          "adv_no": "2132176862481334272",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 0.99,
           "order_count": 180,
           "min_limit": 4500.0,
-          "max_limit": 1302081.49,
-          "available": 873.8802,
+          "max_limit": 1249779.96,
+          "available": 838.7785,
           "payment_methods": [],
           "adv_no": "2100167577104936960",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -212,7 +212,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797835726.4668407,
+      "fetched_at": 1797836096.5990012,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -236,7 +236,7 @@
           "price": 1.2,
           "merchant_name": "INSTANT~PAYMENT",
           "completion_rate": 1.0,
-          "order_count": 168,
+          "order_count": 169,
           "min_limit": 10.0,
           "max_limit": 47713.665,
           "available": 39761.3879,
