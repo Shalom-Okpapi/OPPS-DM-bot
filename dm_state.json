@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797933527.734576,
+      "fetched_at": 1797933886.0674517,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1464.0,
-          "merchant_name": "Ahmed5G",
-          "completion_rate": 0.99,
-          "order_count": 1125,
-          "min_limit": 50000.0,
-          "max_limit": 500000.0,
-          "available": 487.9082,
+          "price": 1463.9,
+          "merchant_name": "Galadima_fx",
+          "completion_rate": 0.98,
+          "order_count": 1072,
+          "min_limit": 5000.0,
+          "max_limit": 200000.0,
+          "available": 476.7574,
           "payment_methods": [],
-          "adv_no": "2058498147832987648",
+          "adv_no": "2065070639448502272",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -152,45 +152,41 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797930079.5921843,
+      "fetched_at": 1797933727.9337933,
       "snapshot": {
         "buy": {
           "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "CHF",
-          "price": 0.992,
-          "merchant_name": "echte_schwizer_1291",
-          "completion_rate": 0.986,
-          "order_count": 72,
-          "min_limit": 5.0,
-          "max_limit": 15000.0,
-          "available": 5716.63,
+          "price": 0.99,
+          "merchant_name": "Shange-SUI",
+          "completion_rate": 0.963,
+          "order_count": 77,
+          "min_limit": 50.0,
+          "max_limit": 100.0,
+          "available": 103.0,
           "payment_methods": [
-            "Bank Transfer",
-            "Instant Transfer",
-            "FPS",
-            "BANK"
+            "Twint"
           ],
-          "adv_no": "13953174187987804160",
-          "link": "https://c2c.binance.com/en/adv?code=13953174187987804160"
+          "adv_no": "12967162887768907776",
+          "link": "https://c2c.binance.com/en/adv?code=12967162887768907776"
         },
         "sell": {
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.872,
-          "merchant_name": "Aura_Change",
-          "completion_rate": 0.981,
-          "order_count": 50,
+          "price": 0.79,
+          "merchant_name": "Shange-SUI",
+          "completion_rate": 0.963,
+          "order_count": 77,
           "min_limit": 50.0,
-          "max_limit": 2000.0,
-          "available": 792.67,
+          "max_limit": 340.0,
+          "available": 430.0,
           "payment_methods": [
-            "Twint",
-            "Bank Transfer"
+            "Twint"
           ],
-          "adv_no": "12903219218253856768",
-          "link": "https://c2c.binance.com/en/adv?code=12903219218253856768"
+          "adv_no": "12902649079477358592",
+          "link": "https://c2c.binance.com/en/adv?code=12902649079477358592"
         }
       }
     },
@@ -234,7 +230,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797933526.6349478,
+      "fetched_at": 1797933884.3259373,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
