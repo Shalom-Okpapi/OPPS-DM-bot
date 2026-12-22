@@ -47,19 +47,19 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797950627.3570287,
+      "fetched_at": 1797950995.7873585,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1468.0,
+          "price": 1470.0,
           "merchant_name": "ELON_MUSKKKK",
           "completion_rate": 0.99,
-          "order_count": 328,
+          "order_count": 333,
           "min_limit": 4500.0,
           "max_limit": 50000.0,
-          "available": 219.3172,
+          "available": 198.2124,
           "payment_methods": [],
           "adv_no": "2134919630999896064",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797950626.5080087,
+      "fetched_at": 1797950996.672103,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -249,7 +249,7 @@
           "order_count": 1468,
           "min_limit": 2.0,
           "max_limit": 10000.0,
-          "available": 20947.389,
+          "available": 20912.9063,
           "payment_methods": [],
           "adv_no": "2080967302742315008",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -272,7 +272,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 1,
+  "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": null,
   "market_cache": {
