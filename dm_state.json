@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797950379.7394586,
+      "fetched_at": 1797950627.3570287,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,10 +56,10 @@
           "price": 1468.0,
           "merchant_name": "ELON_MUSKKKK",
           "completion_rate": 0.99,
-          "order_count": 324,
+          "order_count": 328,
           "min_limit": 4500.0,
           "max_limit": 50000.0,
-          "available": 245.5431,
+          "available": 219.3172,
           "payment_methods": [],
           "adv_no": "2134919630999896064",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -71,10 +71,10 @@
           "price": 1471.02,
           "merchant_name": "CHRISMIKEFARMS",
           "completion_rate": 0.98,
-          "order_count": 648,
+          "order_count": 650,
           "min_limit": 20000.0,
-          "max_limit": 128308.68,
-          "available": 87.2243,
+          "max_limit": 58308.73,
+          "available": 39.6383,
           "payment_methods": [],
           "adv_no": "2132471577494319104",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797950378.349159,
+      "fetched_at": 1797950626.5080087,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -261,7 +261,7 @@
           "price": 1.2,
           "merchant_name": "INSTANT~PAYMENT",
           "completion_rate": 1.0,
-          "order_count": 174,
+          "order_count": 176,
           "min_limit": 10.0,
           "max_limit": 47593.665,
           "available": 39661.3879,
@@ -272,7 +272,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 0,
+  "consecutive_poll_failures": 1,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": null,
   "market_cache": {
