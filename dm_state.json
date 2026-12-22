@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797962631.3111687,
+      "fetched_at": 1797962979.839111,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
           "price": 1471.0,
-          "merchant_name": "Barbietrader.",
+          "merchant_name": "AxGold",
           "completion_rate": 1.0,
-          "order_count": 156,
+          "order_count": 626,
           "min_limit": 50000.0,
-          "max_limit": 500000.0,
-          "available": 339.9049,
+          "max_limit": 70000.0,
+          "available": 140.0355,
           "payment_methods": [],
-          "adv_no": "2093237938064760832",
+          "adv_no": "2131160674838102016",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1471.01,
           "merchant_name": "CHRISMIKEFARMS",
           "completion_rate": 0.98,
-          "order_count": 659,
+          "order_count": 663,
           "min_limit": 20000.0,
-          "max_limit": 326779.28,
-          "available": 222.1462,
+          "max_limit": 98089.74,
+          "available": 66.6819,
           "payment_methods": [],
           "adv_no": "2132471577494319104",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -156,24 +156,25 @@
       }
     },
     "CHF": {
-      "fetched_at": 1797959305.8781562,
+      "fetched_at": 1797962980.6411912,
       "snapshot": {
         "buy": {
           "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "CHF",
-          "price": 0.99,
-          "merchant_name": "Shange-SUI",
-          "completion_rate": 0.963,
-          "order_count": 78,
+          "price": 0.975,
+          "merchant_name": "User-63027",
+          "completion_rate": 1.0,
+          "order_count": 26,
           "min_limit": 50.0,
-          "max_limit": 100.0,
-          "available": 52.5,
+          "max_limit": 1116.0,
+          "available": 1144.73,
           "payment_methods": [
-            "Twint"
+            "Bank Transfer",
+            "Instant Transfer"
           ],
-          "adv_no": "12967162887768907776",
-          "link": "https://c2c.binance.com/en/adv?code=12967162887768907776"
+          "adv_no": "12963629038834130944",
+          "link": "https://c2c.binance.com/en/adv?code=12963629038834130944"
         },
         "sell": {
           "platform": "Binance",
@@ -182,10 +183,10 @@
           "price": 0.862,
           "merchant_name": "AS_Exchange_CH",
           "completion_rate": 1.0,
-          "order_count": 23,
+          "order_count": 25,
           "min_limit": 50.0,
           "max_limit": 2000.0,
-          "available": 49330.08,
+          "available": 49260.16,
           "payment_methods": [
             "Twint",
             "Instant Transfer",
@@ -234,7 +235,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797962630.1288397,
+      "fetched_at": 1797962979.1137855,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
