@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797960590.1542282,
+      "fetched_at": 1797960833.376941,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -82,7 +82,7 @@
       }
     },
     "EUR": {
-      "fetched_at": 1797957074.2415488,
+      "fetched_at": 1797960675.0915167,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -91,10 +91,10 @@
           "price": 0.935,
           "merchant_name": "alvik",
           "completion_rate": 1.0,
-          "order_count": 5797,
+          "order_count": 5808,
           "min_limit": 35.0,
-          "max_limit": 37848.607,
-          "available": 40479.7942,
+          "max_limit": 34268.757,
+          "available": 36651.078,
           "payment_methods": [],
           "adv_no": "2015767511592116224",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -103,13 +103,13 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "EUR",
-          "price": 1.12,
+          "price": 1.122,
           "merchant_name": "harrisgith",
           "completion_rate": 0.97,
           "order_count": 33,
           "min_limit": 20.0,
           "max_limit": 300.0,
-          "available": 18379.1914,
+          "available": 18607.4064,
           "payment_methods": [],
           "adv_no": "2133847983861514240",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -117,22 +117,24 @@
       }
     },
     "JPY": {
-      "fetched_at": 1797957071.0679424,
+      "fetched_at": 1797960672.596981,
       "snapshot": {
         "buy": {
-          "platform": "Bybit",
+          "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "JPY",
-          "price": 184.99,
-          "merchant_name": "NCL_VN",
+          "price": 190.0,
+          "merchant_name": "DGxPr0",
           "completion_rate": 1.0,
-          "order_count": 283,
+          "order_count": 62,
           "min_limit": 1000.0,
-          "max_limit": 122080.21,
-          "available": 659.9287,
-          "payment_methods": [],
-          "adv_no": "1963210293787992064",
-          "link": "https://www.bybit.com/fiat/trade/otc"
+          "max_limit": 346000.0,
+          "available": 117.15,
+          "payment_methods": [
+            "Kyash Money"
+          ],
+          "adv_no": "12897662620543614976",
+          "link": "https://c2c.binance.com/en/adv?code=12897662620543614976"
         },
         "sell": {
           "platform": "Binance",
@@ -195,7 +197,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1797957072.2364578,
+      "fetched_at": 1797960674.031248,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -232,7 +234,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797960589.2076375,
+      "fetched_at": 1797960834.9789271,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
