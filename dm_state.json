@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797979780.1228645,
+      "fetched_at": 1797980027.7805972,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -58,8 +58,8 @@
           "completion_rate": 1.0,
           "order_count": 235,
           "min_limit": 50000.0,
-          "max_limit": 3099095.5,
-          "available": 2099.6582,
+          "max_limit": 1482875.5,
+          "available": 1004.6582,
           "payment_methods": [],
           "adv_no": "1979121959575638016",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -68,15 +68,15 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1472.78,
-          "merchant_name": "MARK EXCHANGE",
-          "completion_rate": 0.99,
-          "order_count": 1541,
-          "min_limit": 50000.0,
-          "max_limit": 90917.06,
-          "available": 61.7316,
+          "price": 1472.46,
+          "merchant_name": "Next Resources ",
+          "completion_rate": 1.0,
+          "order_count": 21,
+          "min_limit": 20000.0,
+          "max_limit": 29422695.72,
+          "available": 19982.0,
           "payment_methods": [],
-          "adv_no": "1838299217289146368",
+          "adv_no": "2135484163404673024",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -233,24 +233,22 @@
       }
     },
     "USD": {
-      "fetched_at": 1797979778.508217,
+      "fetched_at": 1797980026.8351488,
       "snapshot": {
         "buy": {
-          "platform": "Binance",
+          "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "USD",
-          "price": 0.998,
-          "merchant_name": "jhonscg",
+          "price": 0.999,
+          "merchant_name": "alvik",
           "completion_rate": 1.0,
-          "order_count": 41,
-          "min_limit": 15.0,
-          "max_limit": 80.0,
-          "available": 81.01,
-          "payment_methods": [
-            "Banco de Credito"
-          ],
-          "adv_no": "12968688715952308224",
-          "link": "https://c2c.binance.com/en/adv?code=12968688715952308224"
+          "order_count": 5897,
+          "min_limit": 50.0,
+          "max_limit": 23294.42,
+          "available": 23317.7384,
+          "payment_methods": [],
+          "adv_no": "1807122607564685312",
+          "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
