@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798019925.6665857,
+      "fetched_at": 1798020205.0389767,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1468.99,
-          "merchant_name": "BARON__",
-          "completion_rate": 1.0,
-          "order_count": 370,
-          "min_limit": 10000.0,
-          "max_limit": 50000.0,
-          "available": 91.6001,
+          "price": 1472.0,
+          "merchant_name": "fast(S)trade",
+          "completion_rate": 0.99,
+          "order_count": 680,
+          "min_limit": 50000.0,
+          "max_limit": 150000.0,
+          "available": 193.0141,
           "payment_methods": [],
-          "adv_no": "2133864301540986880",
+          "adv_no": "2020797855124865024",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -72,9 +72,9 @@
           "merchant_name": "Next Resources ",
           "completion_rate": 1.0,
           "order_count": 34,
-          "min_limit": 30000.0,
-          "max_limit": 28634547.13,
-          "available": 19505.8223,
+          "min_limit": 4500.0,
+          "max_limit": 28576981.57,
+          "available": 19466.6087,
           "payment_methods": [],
           "adv_no": "2135518818000990208",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -232,7 +232,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798019924.5119038,
+      "fetched_at": 1798020206.2251463,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -267,7 +267,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 1,
+  "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": null,
   "market_cache": {
