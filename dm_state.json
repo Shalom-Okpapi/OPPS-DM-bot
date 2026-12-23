@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1797989629.4650173,
+      "fetched_at": 1797989980.8157501,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -74,7 +74,7 @@
           "order_count": 704,
           "min_limit": 50000.0,
           "max_limit": 137000000.0,
-          "available": 95465.7969,
+          "available": 95367.7765,
           "payment_methods": [],
           "adv_no": "2124408438022275072",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -82,48 +82,44 @@
       }
     },
     "EUR": {
-      "fetched_at": 1797986327.6392314,
+      "fetched_at": 1797989984.8576694,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "EUR",
           "price": 0.934,
-          "merchant_name": "alvik",
-          "completion_rate": 1.0,
-          "order_count": 5812,
-          "min_limit": 35.0,
-          "max_limit": 40658.656,
-          "available": 43531.7525,
+          "merchant_name": "FastSwapEU",
+          "completion_rate": 0.99,
+          "order_count": 262,
+          "min_limit": 30.0,
+          "max_limit": 8198.217,
+          "available": 8777.535,
           "payment_methods": [],
-          "adv_no": "2015119116726616064",
+          "adv_no": "1917951387092430848",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "EUR",
-          "price": 0.981,
-          "merchant_name": "Fast_trd3r",
-          "completion_rate": 0.967,
+          "price": 0.939,
+          "merchant_name": "lousse",
+          "completion_rate": 1.0,
           "order_count": 86,
-          "min_limit": 49.0,
-          "max_limit": 50.0,
-          "available": 100.16,
+          "min_limit": 50.0,
+          "max_limit": 1481.0,
+          "available": 1578.0,
           "payment_methods": [
-            "N26",
-            "CaixaBank (Spain)",
-            "Bunq",
-            "Banco Santander (Spain)",
-            "BBVA"
+            "Dukascopy Bank"
           ],
-          "adv_no": "12960812188085579776",
-          "link": "https://c2c.binance.com/en/adv?code=12960812188085579776"
+          "adv_no": "12952776830406082560",
+          "link": "https://c2c.binance.com/en/adv?code=12952776830406082560"
         }
       }
     },
     "JPY": {
-      "fetched_at": 1797986324.8951125,
+      "fetched_at": 1797989982.032498,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -132,10 +128,10 @@
           "price": 168.0,
           "merchant_name": "WUN-USDT-STORE",
           "completion_rate": 1.0,
-          "order_count": 260,
+          "order_count": 251,
           "min_limit": 1000.0,
-          "max_limit": 184435.1,
-          "available": 1097.828,
+          "max_limit": 183435.11,
+          "available": 1091.8757,
           "payment_methods": [],
           "adv_no": "1568966526221668352",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -205,24 +201,24 @@
       }
     },
     "GBP": {
-      "fetched_at": 1797986326.5389872,
+      "fetched_at": 1797989983.2311761,
       "snapshot": {
         "buy": {
           "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "GBP",
-          "price": 0.799,
-          "merchant_name": "Angel1288",
-          "completion_rate": 0.998,
-          "order_count": 343,
+          "price": 0.792,
+          "merchant_name": "VENOMBLCK",
+          "completion_rate": 0.966,
+          "order_count": 1055,
           "min_limit": 3.0,
-          "max_limit": 1300.0,
-          "available": 1000.0,
+          "max_limit": 1000.0,
+          "available": 100.0,
           "payment_methods": [
             "Alipay"
           ],
-          "adv_no": "13918333397996154880",
-          "link": "https://c2c.binance.com/en/adv?code=13918333397996154880"
+          "adv_no": "12968865900152287232",
+          "link": "https://c2c.binance.com/en/adv?code=12968865900152287232"
         },
         "sell": {
           "platform": "Bybit",
@@ -242,7 +238,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1797989628.4103527,
+      "fetched_at": 1797989979.6399996,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -251,10 +247,10 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 0.99,
-          "order_count": 1444,
+          "order_count": 1445,
           "min_limit": 2.0,
           "max_limit": 10000.0,
-          "available": 18843.1389,
+          "available": 18812.7145,
           "payment_methods": [],
           "adv_no": "2080967302742315008",
           "link": "https://www.bybit.com/fiat/trade/otc"
