@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798010994.7224295,
+      "fetched_at": 1798011230.608314,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1475.79,
-          "merchant_name": "Oscarxchange1",
+          "price": 1473.99,
+          "merchant_name": "BARON__",
           "completion_rate": 1.0,
-          "order_count": 171,
-          "min_limit": 30000.0,
-          "max_limit": 651434.07,
-          "available": 441.4138,
+          "order_count": 355,
+          "min_limit": 10000.0,
+          "max_limit": 50000.0,
+          "available": 200.0,
           "payment_methods": [],
-          "adv_no": "2123704356739547136",
+          "adv_no": "2133864301540986880",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -152,9 +152,25 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798007529.737472,
+      "fetched_at": 1798011152.0754488,
       "snapshot": {
-        "buy": null,
+        "buy": {
+          "platform": "Binance",
+          "trade_type": "BUY",
+          "fiat": "CHF",
+          "price": 0.991,
+          "merchant_name": "exchangeCH",
+          "completion_rate": 0.954,
+          "order_count": 62,
+          "min_limit": 50.0,
+          "max_limit": 479.0,
+          "available": 484.06,
+          "payment_methods": [
+            "Twint"
+          ],
+          "adv_no": "12967196287853826048",
+          "link": "https://c2c.binance.com/en/adv?code=12967196287853826048"
+        },
         "sell": {
           "platform": "Binance",
           "trade_type": "SELL",
@@ -212,7 +228,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798010995.9777553,
+      "fetched_at": 1798011229.5058665,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -234,14 +250,14 @@
           "trade_type": "SELL",
           "fiat": "USD",
           "price": 1.2,
-          "merchant_name": "ABnasReen\u2014Fx",
+          "merchant_name": "INSTANT~PAYMENT",
           "completion_rate": 1.0,
-          "order_count": 342,
-          "min_limit": 30.0,
-          "max_limit": 56245.852,
-          "available": 46871.5437,
+          "order_count": 174,
+          "min_limit": 10.0,
+          "max_limit": 47593.665,
+          "available": 39661.3879,
           "payment_methods": [],
-          "adv_no": "2029883488154591232",
+          "adv_no": "2010777414108569600",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
