@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798062526.8260431,
+      "fetched_at": 1798062882.0962656,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1468.0,
-          "merchant_name": "Ems Global ",
+          "price": 1469.0,
+          "merchant_name": "Landrine",
           "completion_rate": 1.0,
-          "order_count": 225,
-          "min_limit": 50000.0,
-          "max_limit": 5897052.88,
-          "available": 4017.066,
+          "order_count": 108,
+          "min_limit": 4500.0,
+          "max_limit": 1000000.0,
+          "available": 882.1447,
           "payment_methods": [],
-          "adv_no": "1979121959575638016",
+          "adv_no": "2135825794979360768",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1467.0,
           "merchant_name": "Landrine",
           "completion_rate": 1.0,
-          "order_count": 106,
+          "order_count": 108,
           "min_limit": 4500.0,
           "max_limit": 50000.0,
-          "available": 2893.2746,
+          "available": 2889.8663,
           "payment_methods": [],
           "adv_no": "2135827272700661760",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -215,7 +215,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798062525.5829182,
+      "fetched_at": 1798062880.8551757,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
