@@ -47,34 +47,34 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798035812.5598073,
+      "fetched_at": 1798036181.2260501,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
           "price": 1479.0,
-          "merchant_name": "Happyboifarms",
-          "completion_rate": 0.99,
-          "order_count": 762,
-          "min_limit": 4500.0,
-          "max_limit": 87233.63,
-          "available": 58.9815,
+          "merchant_name": "Zikconnect",
+          "completion_rate": 1.0,
+          "order_count": 367,
+          "min_limit": 30000.0,
+          "max_limit": 317290.31,
+          "available": 214.5303,
           "payment_methods": [],
-          "adv_no": "2134993684603584512",
+          "adv_no": "2031760777403531264",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1476.0,
+          "price": 1475.9,
           "merchant_name": "5STAR_GENERAL",
           "completion_rate": 1.0,
-          "order_count": 1208,
+          "order_count": 1209,
           "min_limit": 30000.0,
-          "max_limit": 556851.84,
-          "available": 377.2709,
+          "max_limit": 379501.11,
+          "available": 257.132,
           "payment_methods": [],
           "adv_no": "1828924729667497984",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -230,7 +230,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798035811.0155964,
+      "fetched_at": 1798036182.184715,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -265,7 +265,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 1,
+  "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": null,
   "market_cache": {
