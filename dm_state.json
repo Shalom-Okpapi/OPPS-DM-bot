@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798059828.8740413,
+      "fetched_at": 1798060123.1748774,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,10 +56,10 @@
           "price": 1468.85,
           "merchant_name": "GEEBENZ01",
           "completion_rate": 0.99,
-          "order_count": 190,
+          "order_count": 191,
           "min_limit": 20000.0,
-          "max_limit": 687730.84,
-          "available": 468.2104,
+          "max_limit": 149730.89,
+          "available": 101.9375,
           "payment_methods": [],
           "adv_no": "2049247830517608448",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -71,10 +71,10 @@
           "price": 1467.0,
           "merchant_name": "Landrine",
           "completion_rate": 1.0,
-          "order_count": 91,
+          "order_count": 94,
           "min_limit": 4500.0,
           "max_limit": 50000.0,
-          "available": 2940.1094,
+          "available": 2936.7011,
           "payment_methods": [],
           "adv_no": "2135827272700661760",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -216,7 +216,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798059830.1435502,
+      "fetched_at": 1798060124.7668772,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -251,7 +251,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 1,
+  "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": null,
   "market_cache": {
