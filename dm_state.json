@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798069425.554192,
+      "fetched_at": 1798069785.014585,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1466.5,
-          "merchant_name": "Sirseuzy",
-          "completion_rate": 0.98,
-          "order_count": 184,
-          "min_limit": 50000.0,
-          "max_limit": 95660.52,
-          "available": 65.2305,
+          "price": 1465.5,
+          "merchant_name": "Kryptogenix",
+          "completion_rate": 1.0,
+          "order_count": 82,
+          "min_limit": 20000.0,
+          "max_limit": 2607109.69,
+          "available": 1778.9899,
           "payment_methods": [],
-          "adv_no": "2015758848032436224",
+          "adv_no": "1785203880432259072",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -152,7 +152,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798066099.845636,
+      "fetched_at": 1798069706.5226176,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -176,18 +176,22 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.843,
-          "merchant_name": "Shange-SUI",
-          "completion_rate": 0.975,
-          "order_count": 76,
-          "min_limit": 50.0,
-          "max_limit": 430.0,
-          "available": 540.0,
+          "price": 0.811,
+          "merchant_name": "Best_Twint_Exchange",
+          "completion_rate": 0.992,
+          "order_count": 232,
+          "min_limit": 5.0,
+          "max_limit": 100000.0,
+          "available": 1917953.84,
           "payment_methods": [
-            "Twint"
+            "Twint",
+            "Instant Transfer",
+            "Bank Transfer",
+            "Cash Deposit to Bank",
+            "ZEN"
           ],
-          "adv_no": "12902649079477358592",
-          "link": "https://c2c.binance.com/en/adv?code=12902649079477358592"
+          "adv_no": "12883507269642735616",
+          "link": "https://c2c.binance.com/en/adv?code=12883507269642735616"
         }
       }
     },
@@ -229,7 +233,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798069426.9836535,
+      "fetched_at": 1798069783.7782695,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
