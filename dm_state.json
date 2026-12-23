@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798061377.7133565,
+      "fetched_at": 1798061679.134235,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1469.0,
-          "merchant_name": "Landrine",
-          "completion_rate": 1.0,
-          "order_count": 99,
-          "min_limit": 4500.0,
-          "max_limit": 1000000.0,
-          "available": 916.8621,
+          "price": 1467.0,
+          "merchant_name": "PipMaster",
+          "completion_rate": 0.99,
+          "order_count": 316,
+          "min_limit": 40000.0,
+          "max_limit": 225903.47,
+          "available": 153.9901,
           "payment_methods": [],
-          "adv_no": "2135825794979360768",
+          "adv_no": "2130930691456020480",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1467.0,
           "merchant_name": "Landrine",
           "completion_rate": 1.0,
-          "order_count": 99,
+          "order_count": 103,
           "min_limit": 4500.0,
           "max_limit": 50000.0,
           "available": 2908.3631,
@@ -216,7 +216,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798061378.8662012,
+      "fetched_at": 1798061678.2165968,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
