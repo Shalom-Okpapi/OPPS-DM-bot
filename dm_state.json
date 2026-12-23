@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798003729.7271733,
+      "fetched_at": 1798004028.6734474,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -71,10 +71,10 @@
           "price": 1471.5,
           "merchant_name": "ROBOT-PAY",
           "completion_rate": 1.0,
-          "order_count": 9487,
+          "order_count": 9493,
           "min_limit": 50000.0,
-          "max_limit": 8268978.59,
-          "available": 5619.4214,
+          "max_limit": 7071144.77,
+          "available": 4805.3991,
           "payment_methods": [],
           "adv_no": "2131575917127561216",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -154,10 +154,26 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798003730.536913,
+      "fetched_at": 1798003871.0157804,
       "snapshot": {
         "buy": null,
-        "sell": null
+        "sell": {
+          "platform": "Binance",
+          "trade_type": "SELL",
+          "fiat": "CHF",
+          "price": 0.79,
+          "merchant_name": "Shange-SUI",
+          "completion_rate": 0.975,
+          "order_count": 76,
+          "min_limit": 50.0,
+          "max_limit": 430.0,
+          "available": 540.0,
+          "payment_methods": [
+            "Twint"
+          ],
+          "adv_no": "12902649079477358592",
+          "link": "https://c2c.binance.com/en/adv?code=12902649079477358592"
+        }
       }
     },
     "GBP": {
@@ -198,7 +214,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798003728.9557624,
+      "fetched_at": 1798004027.62688,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
