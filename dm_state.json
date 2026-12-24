@@ -47,19 +47,19 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798144176.5040271,
+      "fetched_at": 1798144428.882378,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1471.99,
+          "price": 1471.9,
           "merchant_name": "fast(S)trade",
           "completion_rate": 0.99,
-          "order_count": 731,
+          "order_count": 732,
           "min_limit": 50000.0,
           "max_limit": 150000.0,
-          "available": 243.4167,
+          "available": 500.5533,
           "payment_methods": [],
           "adv_no": "2020797855124865024",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -233,26 +233,28 @@
       }
     },
     "USD": {
-      "fetched_at": 1798144177.5650687,
+      "fetched_at": 1798144427.932292,
       "snapshot": {
         "buy": {
           "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "USD",
-          "price": 1.005,
-          "merchant_name": "MissNayely",
-          "completion_rate": 0.96,
-          "order_count": 214,
-          "min_limit": 30.0,
-          "max_limit": 300.0,
-          "available": 566.08,
+          "price": 1.008,
+          "merchant_name": "Fast Trade Pro",
+          "completion_rate": 0.962,
+          "order_count": 657,
+          "min_limit": 10.0,
+          "max_limit": 15000.0,
+          "available": 89.66,
           "payment_methods": [
-            "Interbank",
-            "Banco de Credito",
-            "Credit Bank of Peru"
+            "ABA",
+            "KHQR",
+            "Wing Money",
+            "ACLEDA Bank",
+            "True Money (Cambodia)"
           ],
-          "adv_no": "13811663631806009344",
-          "link": "https://c2c.binance.com/en/adv?code=13811663631806009344"
+          "adv_no": "13832792858951704576",
+          "link": "https://c2c.binance.com/en/adv?code=13832792858951704576"
         },
         "sell": {
           "platform": "Bybit",
