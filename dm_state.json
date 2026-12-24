@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798105911.4731786,
+      "fetched_at": 1798106465.6754541,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,10 +56,10 @@
           "price": 1460.0,
           "merchant_name": "Sultan01",
           "completion_rate": 1.0,
-          "order_count": 862,
+          "order_count": 864,
           "min_limit": 10000.0,
           "max_limit": 50000.0,
-          "available": 244.0647,
+          "available": 921.018,
           "payment_methods": [],
           "adv_no": "2121150057346560000",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -69,14 +69,14 @@
           "trade_type": "SELL",
           "fiat": "NGN",
           "price": 1459.0,
-          "merchant_name": "BetaOFFER",
-          "completion_rate": 1.0,
-          "order_count": 1155,
+          "merchant_name": "Wealth_Mode",
+          "completion_rate": 0.99,
+          "order_count": 654,
           "min_limit": 50000.0,
-          "max_limit": 200000.0,
-          "available": 473.7629,
+          "max_limit": 100000.0,
+          "available": 100.8663,
           "payment_methods": [],
-          "adv_no": "2132930863890591744",
+          "adv_no": "2094080244443090944",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798102798.3404799,
+      "fetched_at": 1798106468.2772245,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -179,18 +179,20 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.79,
-          "merchant_name": "Shange-SUI",
-          "completion_rate": 0.974,
-          "order_count": 74,
+          "price": 0.842,
+          "merchant_name": "AS_Exchange_CH",
+          "completion_rate": 1.0,
+          "order_count": 44,
           "min_limit": 50.0,
-          "max_limit": 430.0,
-          "available": 540.0,
+          "max_limit": 2000.0,
+          "available": 47533.6,
           "payment_methods": [
-            "Twint"
+            "Twint",
+            "Instant Transfer",
+            "Bank Transfer"
           ],
-          "adv_no": "12902649079477358592",
-          "link": "https://c2c.binance.com/en/adv?code=12902649079477358592"
+          "adv_no": "12968710454231937024",
+          "link": "https://c2c.binance.com/en/adv?code=12968710454231937024"
         }
       }
     },
@@ -232,7 +234,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798105910.4129286,
+      "fetched_at": 1798106466.9486809,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -241,7 +243,7 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 0.99,
-          "order_count": 1463,
+          "order_count": 1464,
           "min_limit": 2.0,
           "max_limit": 10000.0,
           "available": 16191.9722,
