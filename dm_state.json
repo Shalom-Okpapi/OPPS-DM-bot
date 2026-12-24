@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798146498.7962618,
+      "fetched_at": 1798146878.4641364,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1471.49,
-          "merchant_name": "GEEBENZ01",
-          "completion_rate": 0.99,
-          "order_count": 194,
-          "min_limit": 20000.0,
-          "max_limit": 3062902.16,
-          "available": 2081.4971,
+          "price": 1470.5,
+          "merchant_name": "MAINAEXG",
+          "completion_rate": 1.0,
+          "order_count": 679,
+          "min_limit": 4500.0,
+          "max_limit": 278140.36,
+          "available": 189.1468,
           "payment_methods": [],
-          "adv_no": "2049247830517608448",
+          "adv_no": "2115798888308924416",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1469.0,
           "merchant_name": "Landrine",
           "completion_rate": 1.0,
-          "order_count": 203,
+          "order_count": 205,
           "min_limit": 4500.0,
           "max_limit": 50000.0,
-          "available": 4053.8867,
+          "available": 4040.272,
           "payment_methods": [],
           "adv_no": "2136131765968121856",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -156,7 +156,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798143046.2617233,
+      "fetched_at": 1798146723.0430846,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -183,10 +183,10 @@
           "price": 0.873,
           "merchant_name": "FasstChangee",
           "completion_rate": 0.97,
-          "order_count": 63,
+          "order_count": 64,
           "min_limit": 50.0,
           "max_limit": 4000.0,
-          "available": 4349.3,
+          "available": 4291.38,
           "payment_methods": [
             "Twint"
           ],
@@ -233,7 +233,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798146499.880628,
+      "fetched_at": 1798146879.5205328,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
