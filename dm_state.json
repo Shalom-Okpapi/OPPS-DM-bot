@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798117177.3093345,
+      "fetched_at": 1798117434.305928,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1468.0,
-          "merchant_name": "Sultan01",
-          "completion_rate": 1.0,
-          "order_count": 891,
+          "price": 1467.0,
+          "merchant_name": "Nelbit",
+          "completion_rate": 0.99,
+          "order_count": 284,
           "min_limit": 10000.0,
-          "max_limit": 50000.0,
-          "available": 362.2317,
+          "max_limit": 84543.35,
+          "available": 57.6301,
           "payment_methods": [],
-          "adv_no": "2121150057346560000",
+          "adv_no": "2136085054898884608",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -155,42 +155,43 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798113730.3923664,
+      "fetched_at": 1798117355.6481678,
       "snapshot": {
         "buy": {
           "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "CHF",
-          "price": 0.975,
-          "merchant_name": "User-63027",
+          "price": 0.988,
+          "merchant_name": "AS_Exchange_CH",
           "completion_rate": 1.0,
-          "order_count": 26,
-          "min_limit": 50.0,
-          "max_limit": 1116.0,
-          "available": 1144.73,
+          "order_count": 49,
+          "min_limit": 10.0,
+          "max_limit": 10000.0,
+          "available": 908.52,
           "payment_methods": [
-            "Bank Transfer",
-            "Instant Transfer"
+            "Twint"
           ],
-          "adv_no": "12963629038834130944",
-          "link": "https://c2c.binance.com/en/adv?code=12963629038834130944"
+          "adv_no": "12968710148880658432",
+          "link": "https://c2c.binance.com/en/adv?code=12968710148880658432"
         },
         "sell": {
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.859,
-          "merchant_name": "Shange-SUI",
-          "completion_rate": 0.974,
-          "order_count": 74,
+          "price": 0.861,
+          "merchant_name": "AS_Exchange_CH",
+          "completion_rate": 1.0,
+          "order_count": 49,
           "min_limit": 50.0,
-          "max_limit": 500.0,
-          "available": 120.0,
+          "max_limit": 2000.0,
+          "available": 47533.6,
           "payment_methods": [
-            "Twint"
+            "Twint",
+            "Instant Transfer",
+            "Bank Transfer"
           ],
-          "adv_no": "12902649079477358592",
-          "link": "https://c2c.binance.com/en/adv?code=12902649079477358592"
+          "adv_no": "12968710454231937024",
+          "link": "https://c2c.binance.com/en/adv?code=12968710454231937024"
         }
       }
     },
@@ -232,7 +233,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798117178.5363662,
+      "fetched_at": 1798117433.09052,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
