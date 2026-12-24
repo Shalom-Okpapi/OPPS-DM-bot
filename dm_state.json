@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798124686.2881384,
+      "fetched_at": 1798124988.1327143,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1469.0,
-          "merchant_name": "YAKUBUKORE",
-          "completion_rate": 1.0,
-          "order_count": 20,
-          "min_limit": 50000.0,
-          "max_limit": 58760.0,
-          "available": 40.0,
+          "price": 1468.7,
+          "merchant_name": "XprexxPay",
+          "completion_rate": 0.99,
+          "order_count": 457,
+          "min_limit": 4500.0,
+          "max_limit": 498123.85,
+          "available": 339.1597,
           "payment_methods": [],
-          "adv_no": "2132251432101986304",
+          "adv_no": "2132227369820209152",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -69,14 +69,14 @@
           "trade_type": "SELL",
           "fiat": "NGN",
           "price": 1464.6,
-          "merchant_name": "FakaFakaBereau",
-          "completion_rate": 0.97,
-          "order_count": 100,
+          "merchant_name": "ChiSwiftPay",
+          "completion_rate": 1.0,
+          "order_count": 253,
           "min_limit": 10000.0,
-          "max_limit": 542750.0,
-          "available": 370.579,
+          "max_limit": 691450.54,
+          "available": 472.1088,
           "payment_methods": [],
-          "adv_no": "2135870013363064832",
+          "adv_no": "2133846170142404608",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -230,7 +230,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798124685.4901924,
+      "fetched_at": 1798124989.3534796,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
