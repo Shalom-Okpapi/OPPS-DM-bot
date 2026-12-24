@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798156491.6575098,
+      "fetched_at": 1798156724.6352832,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1469.0,
-          "merchant_name": "Bujazzy",
-          "completion_rate": 0.96,
-          "order_count": 28,
+          "price": 1469.97,
+          "merchant_name": "Hopetrade",
+          "completion_rate": 0.99,
+          "order_count": 794,
           "min_limit": 5000.0,
-          "max_limit": 200000.0,
-          "available": 194.096,
+          "max_limit": 100000.0,
+          "available": 115.3947,
           "payment_methods": [],
-          "adv_no": "2136249105260007424",
+          "adv_no": "2081075349460168704",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1464.01,
           "merchant_name": "5STAR_GENERAL",
           "completion_rate": 1.0,
-          "order_count": 1279,
+          "order_count": 1280,
           "min_limit": 30000.0,
-          "max_limit": 2404277.01,
-          "available": 1642.2545,
+          "max_limit": 2360356.71,
+          "available": 1612.2545,
           "payment_methods": [],
           "adv_no": "1828924729667497984",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -232,7 +232,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798156492.6420972,
+      "fetched_at": 1798156723.7161334,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
