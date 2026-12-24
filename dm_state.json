@@ -47,34 +47,34 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798121388.9236987,
+      "fetched_at": 1798121699.854298,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1469.0,
-          "merchant_name": "Jaysouthey",
-          "completion_rate": 0.96,
-          "order_count": 120,
-          "min_limit": 30000.0,
-          "max_limit": 110175.0,
-          "available": 75.0,
+          "price": 1468.0,
+          "merchant_name": "Ahmed5G",
+          "completion_rate": 0.99,
+          "order_count": 1250,
+          "min_limit": 4500.0,
+          "max_limit": 500000.0,
+          "available": 2545.9462,
           "payment_methods": [],
-          "adv_no": "2047409669741379584",
+          "adv_no": "2058498147832987648",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1465.8,
+          "price": 1465.3,
           "merchant_name": "5STAR_GENERAL",
           "completion_rate": 1.0,
-          "order_count": 1237,
+          "order_count": 1239,
           "min_limit": 30000.0,
-          "max_limit": 2998550.12,
-          "available": 2045.6748,
+          "max_limit": 1706671.24,
+          "available": 1164.7248,
           "payment_methods": [],
           "adv_no": "1828924729667497984",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -82,7 +82,7 @@
       }
     },
     "EUR": {
-      "fetched_at": 1798117847.079686,
+      "fetched_at": 1798121466.0764112,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -91,10 +91,10 @@
           "price": 0.935,
           "merchant_name": "alvik",
           "completion_rate": 1.0,
-          "order_count": 6046,
+          "order_count": 6065,
           "min_limit": 50.0,
           "max_limit": 300.0,
-          "available": 20608.295,
+          "available": 17861.5255,
           "payment_methods": [],
           "adv_no": "2038225274208436224",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -117,7 +117,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1798117844.1276855,
+      "fetched_at": 1798121464.418327,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -138,19 +138,18 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 160.01,
-          "merchant_name": "Dbitcoin",
-          "completion_rate": 0.973,
-          "order_count": 890,
-          "min_limit": 2000.0,
-          "max_limit": 98200.0,
-          "available": 100.0,
+          "price": 158.0,
+          "merchant_name": "paypay-money-only",
+          "completion_rate": 1.0,
+          "order_count": 387,
+          "min_limit": 3000.0,
+          "max_limit": 19000.0,
+          "available": 120.0,
           "payment_methods": [
-            "Transfers with specific bank",
-            "Bank Transfer"
+            "PayPay Money"
           ],
-          "adv_no": "12959568611606069248",
-          "link": "https://c2c.binance.com/en/adv?code=12959568611606069248"
+          "adv_no": "12969406231677100032",
+          "link": "https://c2c.binance.com/en/adv?code=12969406231677100032"
         }
       }
     },
@@ -196,7 +195,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1798117845.9376779,
+      "fetched_at": 1798121465.286888,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -233,7 +232,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798121387.9601178,
+      "fetched_at": 1798121700.9210377,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -245,7 +244,7 @@
           "order_count": 1476,
           "min_limit": 2.0,
           "max_limit": 10000.0,
-          "available": 20204.594,
+          "available": 19459.6834,
           "payment_methods": [],
           "adv_no": "2080967302742315008",
           "link": "https://www.bybit.com/fiat/trade/otc"
