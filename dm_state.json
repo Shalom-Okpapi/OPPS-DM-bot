@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798145380.5529652,
+      "fetched_at": 1798145626.0273826,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1471.5,
-          "merchant_name": "Primmybtc",
-          "completion_rate": 1.0,
-          "order_count": 49,
-          "min_limit": 10000.0,
-          "max_limit": 148621.5,
-          "available": 101.0,
+          "price": 1471.9,
+          "merchant_name": "fast(S)trade",
+          "completion_rate": 0.99,
+          "order_count": 732,
+          "min_limit": 50000.0,
+          "max_limit": 150000.0,
+          "available": 466.5837,
           "payment_methods": [],
-          "adv_no": "1788500810856390656",
+          "adv_no": "2020797855124865024",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1469.0,
           "merchant_name": "Landrine",
           "completion_rate": 1.0,
-          "order_count": 202,
+          "order_count": 203,
           "min_limit": 4500.0,
           "max_limit": 50000.0,
           "available": 4086.4667,
@@ -233,28 +233,22 @@
       }
     },
     "USD": {
-      "fetched_at": 1798145381.7844296,
+      "fetched_at": 1798145624.5730073,
       "snapshot": {
         "buy": {
-          "platform": "Binance",
+          "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "USD",
-          "price": 1.008,
-          "merchant_name": "_FAST_RELEASE_Admin",
-          "completion_rate": 1.0,
-          "order_count": 8222,
-          "min_limit": 10.0,
-          "max_limit": 500.0,
-          "available": 5339.42,
-          "payment_methods": [
-            "ABA",
-            "ACLEDA Bank",
-            "Wing Money",
-            "KHQR",
-            "Bank Transfer (Cambodia)"
-          ],
-          "adv_no": "13801253115894480896",
-          "link": "https://c2c.binance.com/en/adv?code=13801253115894480896"
+          "price": 0.8,
+          "merchant_name": "DagestanDentist",
+          "completion_rate": 0.99,
+          "order_count": 235,
+          "min_limit": 50.0,
+          "max_limit": 782.0,
+          "available": 977.5,
+          "payment_methods": [],
+          "adv_no": "1768869022963105792",
+          "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
