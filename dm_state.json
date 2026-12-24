@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798103087.0675118,
+      "fetched_at": 1798103387.8220441,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -71,7 +71,7 @@
           "price": 1457.0,
           "merchant_name": "Wealth_Mode",
           "completion_rate": 0.99,
-          "order_count": 644,
+          "order_count": 645,
           "min_limit": 50000.0,
           "max_limit": 100000.0,
           "available": 125.3369,
@@ -82,28 +82,28 @@
       }
     },
     "EUR": {
-      "fetched_at": 1798099565.7315102,
+      "fetched_at": 1798103233.2785978,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "EUR",
-          "price": 0.935,
-          "merchant_name": "SH911",
+          "price": 0.936,
+          "merchant_name": "alvik",
           "completion_rate": 1.0,
-          "order_count": 109,
-          "min_limit": 10.0,
-          "max_limit": 60.49,
-          "available": 64.696,
+          "order_count": 5988,
+          "min_limit": 50.0,
+          "max_limit": 300.0,
+          "available": 2464.1025,
           "payment_methods": [],
-          "adv_no": "2128412322943217664",
+          "adv_no": "2038225274208436224",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "EUR",
-          "price": 1.123,
+          "price": 1.124,
           "merchant_name": "GLC",
           "completion_rate": 1.0,
           "order_count": 28,
@@ -117,7 +117,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1798099564.1218855,
+      "fetched_at": 1798103231.3040447,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -138,18 +138,19 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 159.0,
-          "merchant_name": "DIZRO7899",
-          "completion_rate": 0.995,
-          "order_count": 335,
-          "min_limit": 500.0,
-          "max_limit": 9900.0,
-          "available": 57.0,
+          "price": 160.01,
+          "merchant_name": "Dbitcoin",
+          "completion_rate": 0.974,
+          "order_count": 884,
+          "min_limit": 2000.0,
+          "max_limit": 98200.0,
+          "available": 100.0,
           "payment_methods": [
-            "PayPay Money"
+            "Transfers with specific bank",
+            "Bank Transfer"
           ],
-          "adv_no": "12951512972230643712",
-          "link": "https://c2c.binance.com/en/adv?code=12951512972230643712"
+          "adv_no": "12959568611606069248",
+          "link": "https://c2c.binance.com/en/adv?code=12959568611606069248"
         }
       }
     },
@@ -194,7 +195,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1798099564.9337704,
+      "fetched_at": 1798103232.2935317,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -217,7 +218,7 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "GBP",
-          "price": 0.939,
+          "price": 0.94,
           "merchant_name": "GLC",
           "completion_rate": 1.0,
           "order_count": 28,
@@ -231,7 +232,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798103088.2022362,
+      "fetched_at": 1798103388.8166752,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
