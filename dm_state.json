@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798176280.106056,
+      "fetched_at": 1798176507.2691486,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -68,35 +68,35 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1463.66,
-          "merchant_name": "MARK EXCHANGE",
-          "completion_rate": 0.99,
-          "order_count": 1557,
-          "min_limit": 50000.0,
-          "max_limit": 512281.0,
-          "available": 350.0,
+          "price": 1466.8,
+          "merchant_name": "Kboy",
+          "completion_rate": 0.98,
+          "order_count": 61,
+          "min_limit": 9999.0,
+          "max_limit": 57012.16,
+          "available": 38.8684,
           "payment_methods": [],
-          "adv_no": "1838299217289146368",
+          "adv_no": "2136199299864489984",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
     },
     "EUR": {
-      "fetched_at": 1798172690.8173418,
+      "fetched_at": 1798176349.5333807,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "EUR",
           "price": 0.934,
-          "merchant_name": "FastSwapEU",
-          "completion_rate": 0.99,
-          "order_count": 307,
-          "min_limit": 30.0,
-          "max_limit": 2940.821,
-          "available": 3148.6315,
+          "merchant_name": "A-change",
+          "completion_rate": 1.0,
+          "order_count": 841,
+          "min_limit": 2.0,
+          "max_limit": 97.0,
+          "available": 104.8768,
           "payment_methods": [],
-          "adv_no": "1917951387092430848",
+          "adv_no": "2112999036143116288",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -117,7 +117,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1798172688.8012078,
+      "fetched_at": 1798176345.9481664,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -138,30 +138,31 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 158.0,
-          "merchant_name": "paypay-money-only",
-          "completion_rate": 1.0,
-          "order_count": 367,
-          "min_limit": 3000.0,
-          "max_limit": 15000.0,
-          "available": 100.0,
+          "price": 145.01,
+          "merchant_name": "Umi-chan-",
+          "completion_rate": 0.969,
+          "order_count": 216,
+          "min_limit": 1000.0,
+          "max_limit": 499000.0,
+          "available": 4226.72,
           "payment_methods": [
-            "PayPay Money"
+            "au PAY",
+            "Bank Transfer"
           ],
-          "adv_no": "12969406231677100032",
-          "link": "https://c2c.binance.com/en/adv?code=12969406231677100032"
+          "adv_no": "12744892257166848000",
+          "link": "https://c2c.binance.com/en/adv?code=12744892257166848000"
         }
       }
     },
     "CHF": {
-      "fetched_at": 1798176282.4208035,
+      "fetched_at": 1798176510.037483,
       "snapshot": {
         "buy": null,
         "sell": null
       }
     },
     "GBP": {
-      "fetched_at": 1798172689.729347,
+      "fetched_at": 1798176348.429384,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -170,7 +171,7 @@
           "price": 0.777,
           "merchant_name": "wm_kz",
           "completion_rate": 1.0,
-          "order_count": 32,
+          "order_count": 33,
           "min_limit": 4.0,
           "max_limit": 288.0,
           "available": 332.04,
@@ -198,7 +199,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798176281.258887,
+      "fetched_at": 1798176508.8767827,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
