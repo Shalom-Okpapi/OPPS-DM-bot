@@ -47,13 +47,13 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798172334.4206245,
+      "fetched_at": 1798172687.8219764,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1471.9,
+          "price": 1471.2,
           "merchant_name": "fast(S)trade",
           "completion_rate": 0.99,
           "order_count": 726,
@@ -82,7 +82,7 @@
       }
     },
     "EUR": {
-      "fetched_at": 1798169080.870596,
+      "fetched_at": 1798172690.8173418,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -91,10 +91,10 @@
           "price": 0.934,
           "merchant_name": "FastSwapEU",
           "completion_rate": 0.99,
-          "order_count": 305,
+          "order_count": 307,
           "min_limit": 30.0,
-          "max_limit": 3342.105,
-          "available": 3578.2717,
+          "max_limit": 2940.821,
+          "available": 3148.6315,
           "payment_methods": [],
           "adv_no": "1917951387092430848",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -117,7 +117,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1798169078.78518,
+      "fetched_at": 1798172688.8012078,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -126,10 +126,10 @@
           "price": 168.0,
           "merchant_name": "WUN-USDT-STORE",
           "completion_rate": 1.0,
-          "order_count": 253,
+          "order_count": 254,
           "min_limit": 1000.0,
-          "max_limit": 245010.86,
-          "available": 1458.398,
+          "max_limit": 243010.87,
+          "available": 1446.4933,
           "payment_methods": [],
           "adv_no": "1568966526221668352",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -200,24 +200,24 @@
       }
     },
     "GBP": {
-      "fetched_at": 1798169079.8995564,
+      "fetched_at": 1798172689.729347,
       "snapshot": {
         "buy": {
           "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "GBP",
-          "price": 0.787,
-          "merchant_name": "FastEchangeTrading",
+          "price": 0.777,
+          "merchant_name": "wm_kz",
           "completion_rate": 1.0,
-          "order_count": 21,
-          "min_limit": 10.0,
-          "max_limit": 1000.0,
-          "available": 6906.56,
+          "order_count": 32,
+          "min_limit": 4.0,
+          "max_limit": 288.0,
+          "available": 332.04,
           "payment_methods": [
             "Alipay"
           ],
-          "adv_no": "12966454612391567360",
-          "link": "https://c2c.binance.com/en/adv?code=12966454612391567360"
+          "adv_no": "12899318567321260032",
+          "link": "https://c2c.binance.com/en/adv?code=12899318567321260032"
         },
         "sell": {
           "platform": "Bybit",
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798172333.1870875,
+      "fetched_at": 1798172686.8275797,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
