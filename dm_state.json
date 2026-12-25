@@ -47,28 +47,28 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798218281.8624108,
+      "fetched_at": 1798218504.9411917,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1470.99,
-          "merchant_name": "Phemix",
+          "price": 1472.0,
+          "merchant_name": "pellucid",
           "completion_rate": 1.0,
-          "order_count": 101,
-          "min_limit": 50000.0,
-          "max_limit": 103187.59,
-          "available": 70.1484,
+          "order_count": 50,
+          "min_limit": 4500.0,
+          "max_limit": 368000.0,
+          "available": 250.0,
           "payment_methods": [],
-          "adv_no": "1976305324006141952",
+          "adv_no": "2136039921752502272",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1468.3,
+          "price": 1468.8,
           "merchant_name": "5STAR_GENERAL",
           "completion_rate": 1.0,
           "order_count": 1300,
@@ -217,7 +217,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798218280.4143834,
+      "fetched_at": 1798218503.4020987,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
