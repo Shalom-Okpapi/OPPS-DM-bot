@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798168477.7530339,
+      "fetched_at": 1798168779.4368958,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -71,7 +71,7 @@
           "price": 1463.6,
           "merchant_name": "SHARP~SHARP~FX",
           "completion_rate": 0.99,
-          "order_count": 862,
+          "order_count": 863,
           "min_limit": 50000.0,
           "max_limit": 72884129.6,
           "available": 49797.8475,
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798164905.6783245,
+      "fetched_at": 1798168546.169592,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -181,18 +181,22 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.859,
-          "merchant_name": "FasstChangee",
-          "completion_rate": 0.956,
-          "order_count": 64,
-          "min_limit": 50.0,
-          "max_limit": 4000.0,
-          "available": 281.72,
+          "price": 0.811,
+          "merchant_name": "Best_Twint_Exchange",
+          "completion_rate": 0.992,
+          "order_count": 232,
+          "min_limit": 5.0,
+          "max_limit": 100000.0,
+          "available": 1917354.44,
           "payment_methods": [
-            "Twint"
+            "Twint",
+            "Instant Transfer",
+            "Bank Transfer",
+            "Cash Deposit to Bank",
+            "ZEN"
           ],
-          "adv_no": "12966273552539803648",
-          "link": "https://c2c.binance.com/en/adv?code=12966273552539803648"
+          "adv_no": "12883507269642735616",
+          "link": "https://c2c.binance.com/en/adv?code=12883507269642735616"
         }
       }
     },
@@ -234,7 +238,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798168478.6597266,
+      "fetched_at": 1798168780.5846236,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
