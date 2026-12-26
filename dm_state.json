@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798302229.1029344,
+      "fetched_at": 1798302591.2248843,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
           "price": 1474.0,
-          "merchant_name": "AGENCY",
-          "completion_rate": 0.99,
-          "order_count": 334,
-          "min_limit": 50000.0,
-          "max_limit": 88869.37,
-          "available": 60.2913,
+          "merchant_name": "Kryptogenix",
+          "completion_rate": 1.0,
+          "order_count": 84,
+          "min_limit": 20000.0,
+          "max_limit": 208825.11,
+          "available": 141.6724,
           "payment_methods": [],
-          "adv_no": "2130771787960102912",
+          "adv_no": "1785203880432259072",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1472.1,
           "merchant_name": "AUROVIA",
           "completion_rate": 0.99,
-          "order_count": 729,
+          "order_count": 731,
           "min_limit": 50000.0,
-          "max_limit": 85703417.78,
-          "available": 58218.4755,
+          "max_limit": 85464816.28,
+          "available": 58056.3931,
           "payment_methods": [],
           "adv_no": "2088409002484613120",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -235,7 +235,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798302227.620686,
+      "fetched_at": 1798302590.2216947,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
