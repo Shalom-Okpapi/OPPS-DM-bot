@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798309481.1770358,
+      "fetched_at": 1798309785.2455857,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1473.0,
-          "merchant_name": "DON-BABA",
+          "price": 1473.99,
+          "merchant_name": "fast(S)trade",
           "completion_rate": 0.99,
-          "order_count": 256,
-          "min_limit": 5000.0,
-          "max_limit": 83007.08,
-          "available": 56.3524,
+          "order_count": 765,
+          "min_limit": 50000.0,
+          "max_limit": 150000.0,
+          "available": 500.5533,
           "payment_methods": [],
-          "adv_no": "1908403293708460032",
+          "adv_no": "2020797855124865024",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1471.65,
           "merchant_name": "5STAR_GENERAL",
           "completion_rate": 1.0,
-          "order_count": 1314,
+          "order_count": 1315,
           "min_limit": 30000.0,
-          "max_limit": 1165339.29,
-          "available": 791.859,
+          "max_limit": 1115339.39,
+          "available": 757.8836,
           "payment_methods": [],
           "adv_no": "1828924729667497984",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -235,7 +235,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798309480.4284148,
+      "fetched_at": 1798309784.3707354,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
