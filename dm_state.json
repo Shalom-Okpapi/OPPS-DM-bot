@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798260227.9339044,
+      "fetched_at": 1798260532.0585344,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -82,21 +82,21 @@
       }
     },
     "EUR": {
-      "fetched_at": 1798256853.5112476,
+      "fetched_at": 1798260453.9727423,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "EUR",
           "price": 0.934,
-          "merchant_name": "FastSwapEU",
-          "completion_rate": 0.99,
-          "order_count": 330,
-          "min_limit": 30.0,
-          "max_limit": 7894.317,
-          "available": 8452.1598,
+          "merchant_name": "bestchange.kh",
+          "completion_rate": 1.0,
+          "order_count": 1660,
+          "min_limit": 25.0,
+          "max_limit": 355.329,
+          "available": 380.4386,
           "payment_methods": [],
-          "adv_no": "1917951387092430848",
+          "adv_no": "1944632819764613120",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -119,7 +119,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1798256850.389797,
+      "fetched_at": 1798260451.3533752,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -128,10 +128,10 @@
           "price": 168.0,
           "merchant_name": "WUN-USDT-STORE",
           "completion_rate": 1.0,
-          "order_count": 248,
+          "order_count": 249,
           "min_limit": 1000.0,
-          "max_limit": 247925.26,
-          "available": 1475.7456,
+          "max_limit": 242925.26,
+          "available": 1445.9837,
           "payment_methods": [],
           "adv_no": "1568966526221668352",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -140,24 +140,23 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 165.01,
-          "merchant_name": "Dbitcoin",
-          "completion_rate": 0.975,
-          "order_count": 904,
-          "min_limit": 2000.0,
-          "max_limit": 98200.0,
-          "available": 150.0,
+          "price": 160.01,
+          "merchant_name": "DIZRO7899",
+          "completion_rate": 0.981,
+          "order_count": 308,
+          "min_limit": 500.0,
+          "max_limit": 22200.0,
+          "available": 140.0,
           "payment_methods": [
-            "Bank Transfer",
-            "Transfers with specific bank"
+            "PayPay Money"
           ],
-          "adv_no": "12959568611606069248",
-          "link": "https://c2c.binance.com/en/adv?code=12959568611606069248"
+          "adv_no": "12951512972230643712",
+          "link": "https://c2c.binance.com/en/adv?code=12951512972230643712"
         }
       }
     },
     "CHF": {
-      "fetched_at": 1798256851.3914146,
+      "fetched_at": 1798260452.2246363,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -176,31 +175,11 @@
           "adv_no": "12969781173761679360",
           "link": "https://c2c.binance.com/en/adv?code=12969781173761679360"
         },
-        "sell": {
-          "platform": "Binance",
-          "trade_type": "SELL",
-          "fiat": "CHF",
-          "price": 0.811,
-          "merchant_name": "Best_Twint_Exchange",
-          "completion_rate": 0.996,
-          "order_count": 227,
-          "min_limit": 5.0,
-          "max_limit": 100000.0,
-          "available": 1916754.04,
-          "payment_methods": [
-            "Twint",
-            "Instant Transfer",
-            "Bank Transfer",
-            "Cash Deposit to Bank",
-            "ZEN"
-          ],
-          "adv_no": "12883507269642735616",
-          "link": "https://c2c.binance.com/en/adv?code=12883507269642735616"
-        }
+        "sell": null
       }
     },
     "GBP": {
-      "fetched_at": 1798256852.433621,
+      "fetched_at": 1798260453.1018205,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -237,7 +216,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798260226.860422,
+      "fetched_at": 1798260531.1737347,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
