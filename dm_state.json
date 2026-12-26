@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798271638.643678,
+      "fetched_at": 1798271921.7076957,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1472.99,
-          "merchant_name": "_\u4e97_",
-          "completion_rate": 1.0,
-          "order_count": 621,
+          "price": 1473.09,
+          "merchant_name": "Unstopable",
+          "completion_rate": 0.99,
+          "order_count": 384,
           "min_limit": 4500.0,
-          "max_limit": 83495.84,
-          "available": 56.6846,
+          "max_limit": 50000.0,
+          "available": 58.8162,
           "payment_methods": [],
-          "adv_no": "2132176862481334272",
+          "adv_no": "2050112831149473792",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1472.0,
           "merchant_name": "JetPAY1",
           "completion_rate": 1.0,
-          "order_count": 110,
+          "order_count": 111,
           "min_limit": 4500.0,
           "max_limit": 50000.0,
           "available": 2832.0613,
@@ -215,7 +215,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798271637.752693,
+      "fetched_at": 1798271922.7253578,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
