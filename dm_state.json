@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798291729.5593605,
+      "fetched_at": 1798292030.813721,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
           "price": 1476.0,
-          "merchant_name": "ONYX4EVER",
-          "completion_rate": 0.98,
-          "order_count": 2208,
-          "min_limit": 4500.0,
-          "max_limit": 2428330.99,
-          "available": 1645.2107,
+          "merchant_name": "FASTPAY",
+          "completion_rate": 1.0,
+          "order_count": 66,
+          "min_limit": 20000.0,
+          "max_limit": 80000.0,
+          "available": 98.4099,
           "payment_methods": [],
-          "adv_no": "2022252193348513792",
+          "adv_no": "2135314760864182272",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1475.0,
           "merchant_name": "JetPAY1",
           "completion_rate": 0.97,
-          "order_count": 138,
+          "order_count": 139,
           "min_limit": 4500.0,
           "max_limit": 50000.0,
           "available": 2495.5463,
@@ -232,7 +232,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798291728.2612143,
+      "fetched_at": 1798292028.9841502,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
