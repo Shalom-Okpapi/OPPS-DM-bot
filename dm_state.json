@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798246485.4065354,
+      "fetched_at": 1798247036.246207,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -68,15 +68,15 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1469.0,
-          "merchant_name": "dammy exchange ",
-          "completion_rate": 0.95,
-          "order_count": 755,
+          "price": 1469.79,
+          "merchant_name": "MARK EXCHANGE",
+          "completion_rate": 0.99,
+          "order_count": 1622,
           "min_limit": 50000.0,
-          "max_limit": 131454171.58,
-          "available": 89485.481,
+          "max_limit": 587916.0,
+          "available": 400.0,
           "payment_methods": [],
-          "adv_no": "2124408438022275072",
+          "adv_no": "1838299217289146368",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -238,21 +238,21 @@
       }
     },
     "USD": {
-      "fetched_at": 1798246484.437137,
+      "fetched_at": 1798247035.2769911,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "USD",
-          "price": 0.999,
-          "merchant_name": "TheSafeBridge",
-          "completion_rate": 1.0,
-          "order_count": 775,
-          "min_limit": 50.0,
-          "max_limit": 5500.0,
-          "available": 15612.4952,
+          "price": 0.8,
+          "merchant_name": "JackyChee",
+          "completion_rate": 0.99,
+          "order_count": 1478,
+          "min_limit": 2.0,
+          "max_limit": 10000.0,
+          "available": 17460.5777,
           "payment_methods": [],
-          "adv_no": "2123205334645014528",
+          "adv_no": "2080967302742315008",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
