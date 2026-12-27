@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798358664.8856573,
+      "fetched_at": 1798359157.3943312,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1478.9,
-          "merchant_name": "Asap-001",
-          "completion_rate": 0.99,
-          "order_count": 943,
+          "price": 1480.0,
+          "merchant_name": "universalX",
+          "completion_rate": 1.0,
+          "order_count": 79,
           "min_limit": 4500.0,
-          "max_limit": 131178.43,
-          "available": 88.7,
+          "max_limit": 50000.0,
+          "available": 466.1018,
           "payment_methods": [],
-          "adv_no": "2125256505796554752",
+          "adv_no": "2131728111761473536",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1478.0,
           "merchant_name": "AUROVIA",
           "completion_rate": 0.99,
-          "order_count": 902,
+          "order_count": 903,
           "min_limit": 50000.0,
-          "max_limit": 58519801.49,
-          "available": 39593.9117,
+          "max_limit": 57954801.55,
+          "available": 39211.6384,
           "payment_methods": [],
           "adv_no": "2088409002484613120",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -82,7 +82,7 @@
       }
     },
     "EUR": {
-      "fetched_at": 1798355527.8844628,
+      "fetched_at": 1798359164.5414746,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -91,7 +91,7 @@
           "price": 0.934,
           "merchant_name": "Mercury.Mercy",
           "completion_rate": 1.0,
-          "order_count": 284,
+          "order_count": 287,
           "min_limit": 15.0,
           "max_limit": 100.0,
           "available": 107.0664,
@@ -104,20 +104,20 @@
           "trade_type": "SELL",
           "fiat": "EUR",
           "price": 1.12,
-          "merchant_name": "Topherchris",
+          "merchant_name": "Carlsally",
           "completion_rate": 1.0,
-          "order_count": 23,
-          "min_limit": 50.0,
-          "max_limit": 1800.0,
-          "available": 19842.0074,
+          "order_count": 22,
+          "min_limit": 30.0,
+          "max_limit": 250.0,
+          "available": 19972.2967,
           "payment_methods": [],
-          "adv_no": "2131111292927004672",
+          "adv_no": "2135640016970084352",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
     },
     "JPY": {
-      "fetched_at": 1798355524.6246717,
+      "fetched_at": 1798359159.5713198,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -141,13 +141,13 @@
           "price": 165.01,
           "merchant_name": "Dbitcoin",
           "completion_rate": 0.976,
-          "order_count": 945,
+          "order_count": 948,
           "min_limit": 2000.0,
           "max_limit": 99000.0,
-          "available": 40.0,
+          "available": 60.0,
           "payment_methods": [
-            "Transfers with specific bank",
-            "Bank Transfer"
+            "Bank Transfer",
+            "Transfers with specific bank"
           ],
           "adv_no": "12959568611606069248",
           "link": "https://c2c.binance.com/en/adv?code=12959568611606069248"
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798355525.7129319,
+      "fetched_at": 1798359161.6849287,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -179,24 +179,24 @@
       }
     },
     "GBP": {
-      "fetched_at": 1798355526.8457506,
+      "fetched_at": 1798359163.0255773,
       "snapshot": {
         "buy": {
           "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "GBP",
-          "price": 0.787,
-          "merchant_name": "FastEchangeTrading",
+          "price": 0.777,
+          "merchant_name": "wm_kz",
           "completion_rate": 1.0,
-          "order_count": 22,
-          "min_limit": 10.0,
-          "max_limit": 1000.0,
-          "available": 6836.48,
+          "order_count": 34,
+          "min_limit": 4.0,
+          "max_limit": 288.0,
+          "available": 325.96,
           "payment_methods": [
             "Alipay"
           ],
-          "adv_no": "12969770782722265088",
-          "link": "https://c2c.binance.com/en/adv?code=12969770782722265088"
+          "adv_no": "12899318567321260032",
+          "link": "https://c2c.binance.com/en/adv?code=12899318567321260032"
         },
         "sell": {
           "platform": "Bybit",
@@ -216,7 +216,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798358665.8726912,
+      "fetched_at": 1798359158.5728211,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
