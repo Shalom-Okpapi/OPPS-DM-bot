@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798372479.238331,
+      "fetched_at": 1798372777.2480757,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1478.85,
-          "merchant_name": "fast(S)trade",
+          "price": 1478.5,
+          "merchant_name": "XprexxPay",
           "completion_rate": 0.99,
-          "order_count": 776,
-          "min_limit": 50000.0,
-          "max_limit": 150000.0,
-          "available": 399.7846,
+          "order_count": 625,
+          "min_limit": 4500.0,
+          "max_limit": 803430.65,
+          "available": 543.4093,
           "payment_methods": [],
-          "adv_no": "2020797855124865024",
+          "adv_no": "2130756018612879360",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 1.0,
           "order_count": 1329,
           "min_limit": 30000.0,
-          "max_limit": 1406792.1,
-          "available": 953.0337,
+          "max_limit": 2899941.06,
+          "available": 1964.57,
           "payment_methods": [],
           "adv_no": "1828924729667497984",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -234,7 +234,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798372480.2748241,
+      "fetched_at": 1798372776.2077012,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
