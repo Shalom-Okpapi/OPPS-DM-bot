@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798387777.933569,
+      "fetched_at": 1798388026.9173334,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1476.9,
-          "merchant_name": "Asap-001",
+          "price": 1476.8,
+          "merchant_name": "LEGEND_001",
           "completion_rate": 0.99,
-          "order_count": 947,
+          "order_count": 660,
           "min_limit": 4500.0,
-          "max_limit": 106912.79,
-          "available": 72.39,
+          "max_limit": 50000.0,
+          "available": 363.0301,
           "payment_methods": [],
-          "adv_no": "2125256505796554752",
+          "adv_no": "2081123799721066496",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1476.0,
           "merchant_name": "5STAR_GENERAL",
           "completion_rate": 1.0,
-          "order_count": 1346,
+          "order_count": 1347,
           "min_limit": 30000.0,
-          "max_limit": 2690917.44,
-          "available": 1823.1148,
+          "max_limit": 2640917.5,
+          "available": 1789.2395,
           "payment_methods": [],
           "adv_no": "1828924729667497984",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -235,7 +235,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798387776.5217416,
+      "fetched_at": 1798388029.1302798,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
