@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798461227.6327212,
+      "fetched_at": 1798461577.5829363,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1486.89,
-          "merchant_name": "SwiftSettle_NG",
-          "completion_rate": 1.0,
-          "order_count": 3620,
+          "price": 1487.0,
+          "merchant_name": "fast(S)trade",
+          "completion_rate": 0.99,
+          "order_count": 825,
           "min_limit": 50000.0,
-          "max_limit": 768156.96,
-          "available": 516.6199,
+          "max_limit": 150000.0,
+          "available": 500.3333,
           "payment_methods": [],
-          "adv_no": "2010256011308171264",
+          "adv_no": "2020797855124865024",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1485.0,
           "merchant_name": "GozMilli",
           "completion_rate": 1.0,
-          "order_count": 219,
+          "order_count": 220,
           "min_limit": 4500.0,
-          "max_limit": 1567726.08,
-          "available": 1055.7078,
+          "max_limit": 1560301.08,
+          "available": 1050.7078,
           "payment_methods": [],
           "adv_no": "2137491798696423424",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -236,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798461228.834476,
+      "fetched_at": 1798461578.4550807,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
