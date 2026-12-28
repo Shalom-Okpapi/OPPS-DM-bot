@@ -47,33 +47,33 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798448988.464751,
+      "fetched_at": 1798449237.5703096,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1483.0,
-          "merchant_name": "KLASSIC_002",
+          "price": 1483.99,
+          "merchant_name": "fast(S)trade",
           "completion_rate": 0.99,
-          "order_count": 763,
+          "order_count": 810,
           "min_limit": 50000.0,
-          "max_limit": 98613.71,
-          "available": 66.4961,
+          "max_limit": 150000.0,
+          "available": 300.5533,
           "payment_methods": [],
-          "adv_no": "2136798831613104128",
+          "adv_no": "2020797855124865024",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1483.2,
+          "price": 1483.5,
           "merchant_name": "5STAR_GENERAL",
           "completion_rate": 1.0,
           "order_count": 1355,
           "min_limit": 30000.0,
-          "max_limit": 1832026.54,
+          "max_limit": 1832397.09,
           "available": 1235.1851,
           "payment_methods": [],
           "adv_no": "1828924729667497984",
@@ -235,7 +235,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798448989.4717567,
+      "fetched_at": 1798449236.6680841,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
