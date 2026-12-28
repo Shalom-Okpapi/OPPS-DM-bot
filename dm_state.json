@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798448078.62932,
+      "fetched_at": 1798448325.5737007,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,7 +56,7 @@
           "price": 1480.5,
           "merchant_name": "universalX",
           "completion_rate": 1.0,
-          "order_count": 84,
+          "order_count": 85,
           "min_limit": 4500.0,
           "max_limit": 50000.0,
           "available": 260.4296,
@@ -68,12 +68,12 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1482.0,
+          "price": 1482.5,
           "merchant_name": "5STAR_GENERAL",
           "completion_rate": 1.0,
           "order_count": 1354,
           "min_limit": 30000.0,
-          "max_limit": 1830544.31,
+          "max_limit": 1831161.91,
           "available": 1235.1851,
           "payment_methods": [],
           "adv_no": "1828924729667497984",
@@ -235,7 +235,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798448079.6843812,
+      "fetched_at": 1798448324.486059,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -270,7 +270,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 0,
+  "consecutive_poll_failures": 1,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": null,
   "market_cache": {
