@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798461831.310318,
+      "fetched_at": 1798462138.0957916,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1487.0,
-          "merchant_name": "AAACCESSORIES",
-          "completion_rate": 1.0,
-          "order_count": 328,
-          "min_limit": 10000.0,
-          "max_limit": 58076.27,
-          "available": 39.056,
+          "price": 1485.5,
+          "merchant_name": "fast(S)trade",
+          "completion_rate": 0.99,
+          "order_count": 825,
+          "min_limit": 50000.0,
+          "max_limit": 150000.0,
+          "available": 500.3333,
           "payment_methods": [],
-          "adv_no": "2063974971959504896",
+          "adv_no": "2020797855124865024",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1485.0,
           "merchant_name": "GozMilli",
           "completion_rate": 1.0,
-          "order_count": 222,
+          "order_count": 223,
           "min_limit": 4500.0,
-          "max_limit": 1307851.08,
-          "available": 880.7078,
+          "max_limit": 1302851.08,
+          "available": 877.3408,
           "payment_methods": [],
           "adv_no": "2137491798696423424",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -236,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798461832.8925643,
+      "fetched_at": 1798462136.9281945,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
