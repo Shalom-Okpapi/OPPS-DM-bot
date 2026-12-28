@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798500833.325872,
+      "fetched_at": 1798501103.6349692,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -71,10 +71,10 @@
           "price": 1475.65,
           "merchant_name": "Legit_Exchanger",
           "completion_rate": 0.99,
-          "order_count": 16543,
+          "order_count": 16552,
           "min_limit": 50000.0,
           "max_limit": 137000000.0,
-          "available": 96379.3817,
+          "available": 96021.6637,
           "payment_methods": [],
           "adv_no": "1952099511307350016",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -236,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798500834.5179772,
+      "fetched_at": 1798501102.2969854,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -271,7 +271,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 0,
+  "consecutive_poll_failures": 1,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": null,
   "market_cache": {
