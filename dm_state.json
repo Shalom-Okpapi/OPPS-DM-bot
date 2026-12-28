@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798460685.793746,
+      "fetched_at": 1798460927.994011,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1488.47,
-          "merchant_name": "SwiftSettle_NG",
-          "completion_rate": 1.0,
-          "order_count": 3617,
-          "min_limit": 50000.0,
-          "max_limit": 1351145.24,
-          "available": 907.741,
+          "price": 1488.45,
+          "merchant_name": "Mirasanders",
+          "completion_rate": 0.97,
+          "order_count": 1219,
+          "min_limit": 4500.0,
+          "max_limit": 300000.0,
+          "available": 250.0,
           "payment_methods": [],
-          "adv_no": "2010256011308171264",
+          "adv_no": "2123408864759578624",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 1.0,
           "order_count": 218,
           "min_limit": 4500.0,
-          "max_limit": 2108780.93,
-          "available": 1420.0545,
+          "max_limit": 1637726.01,
+          "available": 1102.8458,
           "payment_methods": [],
           "adv_no": "2137491798696423424",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -233,7 +233,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798460684.9320285,
+      "fetched_at": 1798460929.111058,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
