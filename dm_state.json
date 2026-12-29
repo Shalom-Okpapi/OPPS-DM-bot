@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798582782.2538862,
+      "fetched_at": 1798583028.3410137,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1484.5,
-          "merchant_name": "Xentino",
+          "price": 1484.9,
+          "merchant_name": "Zikconnect",
           "completion_rate": 1.0,
-          "order_count": 86,
-          "min_limit": 4500.0,
-          "max_limit": 71845.34,
-          "available": 48.397,
+          "order_count": 390,
+          "min_limit": 30000.0,
+          "max_limit": 154207.01,
+          "available": 103.8501,
           "payment_methods": [],
-          "adv_no": "1978219357532925952",
+          "adv_no": "2031760777403531264",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -159,7 +159,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798579247.636587,
+      "fetched_at": 1798582871.5975122,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -168,10 +168,10 @@
           "price": 0.968,
           "merchant_name": "AS_Exchange_CH",
           "completion_rate": 0.972,
-          "order_count": 135,
+          "order_count": 136,
           "min_limit": 40.0,
           "max_limit": 5000.0,
-          "available": 2121.86,
+          "available": 2018.56,
           "payment_methods": [
             "Twint"
           ],
@@ -185,7 +185,7 @@
           "price": 0.851,
           "merchant_name": "AS_Exchange_CH",
           "completion_rate": 0.972,
-          "order_count": 135,
+          "order_count": 136,
           "min_limit": 50.0,
           "max_limit": 2000.0,
           "available": 40873.11,
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798582781.1499732,
+      "fetched_at": 1798583027.263755,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
