@@ -47,36 +47,36 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798564203.701031,
+      "fetched_at": 1798564789.9043589,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1483.4,
-          "merchant_name": "BJUWA",
-          "completion_rate": 0.99,
-          "order_count": 141,
-          "min_limit": 4500.0,
+          "price": 1483.5,
+          "merchant_name": "HARLY-BABA",
+          "completion_rate": 1.0,
+          "order_count": 541,
+          "min_limit": 5000.0,
           "max_limit": 50000.0,
-          "available": 43.5549,
+          "available": 669.8002,
           "payment_methods": [],
-          "adv_no": "2134754512726900736",
+          "adv_no": "2137957964830814208",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1480.5,
-          "merchant_name": "Wealth_Mode",
-          "completion_rate": 0.99,
-          "order_count": 759,
-          "min_limit": 50000.0,
-          "max_limit": 93912.4,
-          "available": 63.4329,
+          "price": 1480.0,
+          "merchant_name": "Mejoo_paymant",
+          "completion_rate": 1.0,
+          "order_count": 113,
+          "min_limit": 10000.0,
+          "max_limit": 940966.38,
+          "available": 635.7881,
           "payment_methods": [],
-          "adv_no": "2094080244443090944",
+          "adv_no": "2135496637661605888",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -159,7 +159,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798560969.9099236,
+      "fetched_at": 1798564633.1233776,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -167,11 +167,11 @@
           "fiat": "CHF",
           "price": 0.968,
           "merchant_name": "AS_Exchange_CH",
-          "completion_rate": 0.97,
-          "order_count": 129,
+          "completion_rate": 0.971,
+          "order_count": 131,
           "min_limit": 40.0,
           "max_limit": 10000.0,
-          "available": 1041.52,
+          "available": 782.24,
           "payment_methods": [
             "Twint"
           ],
@@ -182,12 +182,12 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.843,
+          "price": 0.851,
           "merchant_name": "AS_Exchange_CH",
-          "completion_rate": 0.97,
-          "order_count": 129,
+          "completion_rate": 0.971,
+          "order_count": 131,
           "min_limit": 50.0,
-          "max_limit": 5000.0,
+          "max_limit": 2000.0,
           "available": 42173.03,
           "payment_methods": [
             "Twint",
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798564204.7626352,
+      "fetched_at": 1798564791.1908317,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
