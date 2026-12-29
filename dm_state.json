@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798531315.9203873,
+      "fetched_at": 1798531871.084232,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -55,11 +55,11 @@
           "fiat": "NGN",
           "price": 1481.0,
           "merchant_name": "JetPAY1",
-          "completion_rate": 0.96,
-          "order_count": 154,
+          "completion_rate": 0.97,
+          "order_count": 164,
           "min_limit": 4500.0,
           "max_limit": 500000.0,
-          "available": 3607.2081,
+          "available": 368.1809,
           "payment_methods": [],
           "adv_no": "2137816160491147264",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -68,15 +68,15 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1478.2,
-          "merchant_name": "5STAR_GENERAL",
-          "completion_rate": 1.0,
-          "order_count": 1360,
-          "min_limit": 50000.0,
-          "max_limit": 1595110.83,
-          "available": 1079.09,
+          "price": 1478.0,
+          "merchant_name": "Warley12",
+          "completion_rate": 0.99,
+          "order_count": 23000,
+          "min_limit": 4500.0,
+          "max_limit": 413840.0,
+          "available": 280.0,
           "payment_methods": [],
-          "adv_no": "1828924729667497984",
+          "adv_no": "1887919426131365888",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -154,9 +154,26 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798531317.17492,
+      "fetched_at": 1798531715.6850958,
       "snapshot": {
-        "buy": null,
+        "buy": {
+          "platform": "Binance",
+          "trade_type": "BUY",
+          "fiat": "CHF",
+          "price": 0.975,
+          "merchant_name": "User-63027",
+          "completion_rate": 1.0,
+          "order_count": 31,
+          "min_limit": 50.0,
+          "max_limit": 1116.0,
+          "available": 129.37,
+          "payment_methods": [
+            "Bank Transfer",
+            "Instant Transfer"
+          ],
+          "adv_no": "12963629038834130944",
+          "link": "https://c2c.binance.com/en/adv?code=12963629038834130944"
+        },
         "sell": null
       }
     },
@@ -198,7 +215,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798531314.8689346,
+      "fetched_at": 1798531872.157196,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
