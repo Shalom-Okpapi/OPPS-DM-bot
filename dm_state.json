@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798541674.6817763,
+      "fetched_at": 1798542268.0355906,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1480.0,
-          "merchant_name": "MILLIONZAR",
-          "completion_rate": 0.96,
-          "order_count": 83,
-          "min_limit": 4500.0,
-          "max_limit": 772525.22,
-          "available": 521.9765,
+          "price": 1483.7,
+          "merchant_name": "5STAR_GENERAL",
+          "completion_rate": 1.0,
+          "order_count": 1364,
+          "min_limit": 50000.0,
+          "max_limit": 340000.0,
+          "available": 2993.9683,
           "payment_methods": [],
-          "adv_no": "2134239499896123392",
+          "adv_no": "1802679749538504704",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1481.1,
           "merchant_name": "5STAR_GENERAL",
           "completion_rate": 1.0,
-          "order_count": 1363,
+          "order_count": 1364,
           "min_limit": 50000.0,
           "max_limit": 664026.89,
           "available": 448.3336,
@@ -82,21 +82,21 @@
       }
     },
     "EUR": {
-      "fetched_at": 1798538170.3320568,
+      "fetched_at": 1798542098.5561888,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "EUR",
           "price": 0.937,
-          "merchant_name": "GEO_PAPA",
+          "merchant_name": "alvik",
           "completion_rate": 1.0,
-          "order_count": 2642,
-          "min_limit": 20.0,
-          "max_limit": 1000.0,
-          "available": 21798.4106,
+          "order_count": 6055,
+          "min_limit": 35.0,
+          "max_limit": 36895.088,
+          "available": 39375.7615,
           "payment_methods": [],
-          "adv_no": "1626541482172276736",
+          "adv_no": "2015119116726616064",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -117,7 +117,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1798538168.4512353,
+      "fetched_at": 1798542096.2573104,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -138,18 +138,19 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 161.01,
-          "merchant_name": "DIZRO7899",
-          "completion_rate": 0.97,
-          "order_count": 316,
-          "min_limit": 500.0,
-          "max_limit": 13500.0,
-          "available": 68.86,
+          "price": 164.01,
+          "merchant_name": "Dbitcoin",
+          "completion_rate": 0.973,
+          "order_count": 933,
+          "min_limit": 2000.0,
+          "max_limit": 99000.0,
+          "available": 100.0,
           "payment_methods": [
-            "PayPay Money"
+            "Transfers with specific bank",
+            "Bank Transfer"
           ],
-          "adv_no": "12951512972230643712",
-          "link": "https://c2c.binance.com/en/adv?code=12951512972230643712"
+          "adv_no": "12959568611606069248",
+          "link": "https://c2c.binance.com/en/adv?code=12959568611606069248"
         }
       }
     },
@@ -196,7 +197,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1798538169.3227632,
+      "fetched_at": 1798542097.3696892,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -233,7 +234,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798541675.7201884,
+      "fetched_at": 1798542269.596029,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -242,7 +243,7 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 1.0,
-          "order_count": 1438,
+          "order_count": 1439,
           "min_limit": 2.0,
           "max_limit": 10000.0,
           "available": 18810.844,
@@ -257,7 +258,7 @@
           "price": 1.2,
           "merchant_name": "INSTANT~PAYMENT",
           "completion_rate": 1.0,
-          "order_count": 204,
+          "order_count": 205,
           "min_limit": 10.0,
           "max_limit": 47184.465,
           "available": 39320.3879,
