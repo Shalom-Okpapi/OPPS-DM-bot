@@ -47,33 +47,33 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798560824.7706897,
+      "fetched_at": 1798561125.8662155,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1484.0,
-          "merchant_name": "ABK-VERIFIED",
-          "completion_rate": 1.0,
-          "order_count": 36,
-          "min_limit": 5000.0,
-          "max_limit": 79405.13,
-          "available": 53.5075,
+          "price": 1484.29,
+          "merchant_name": "Next Resources ",
+          "completion_rate": 0.97,
+          "order_count": 447,
+          "min_limit": 10000.0,
+          "max_limit": 62315.98,
+          "available": 41.9837,
           "payment_methods": [],
-          "adv_no": "2137681258739273728",
+          "adv_no": "2135601791971758080",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1482.0,
+          "price": 1481.96,
           "merchant_name": "Next Resources ",
           "completion_rate": 0.97,
-          "order_count": 446,
+          "order_count": 447,
           "min_limit": 50000.0,
-          "max_limit": 651844.51,
+          "max_limit": 651826.91,
           "available": 439.8411,
           "payment_methods": [],
           "adv_no": "2135518818000990208",
@@ -160,16 +160,16 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798557283.5340104,
+      "fetched_at": 1798560969.9099236,
       "snapshot": {
         "buy": {
           "platform": "Binance",
           "trade_type": "BUY",
           "fiat": "CHF",
-          "price": 0.973,
+          "price": 0.968,
           "merchant_name": "AS_Exchange_CH",
           "completion_rate": 0.97,
-          "order_count": 127,
+          "order_count": 129,
           "min_limit": 40.0,
           "max_limit": 10000.0,
           "available": 1041.52,
@@ -186,7 +186,7 @@
           "price": 0.843,
           "merchant_name": "AS_Exchange_CH",
           "completion_rate": 0.97,
-          "order_count": 127,
+          "order_count": 129,
           "min_limit": 50.0,
           "max_limit": 5000.0,
           "available": 42173.03,
@@ -238,7 +238,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798560826.0062277,
+      "fetched_at": 1798561127.079265,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
