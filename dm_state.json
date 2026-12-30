@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798626579.919537,
+      "fetched_at": 1798626864.776603,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1484.0,
-          "merchant_name": "Landrine",
-          "completion_rate": 1.0,
-          "order_count": 417,
-          "min_limit": 4500.0,
-          "max_limit": 500000.0,
-          "available": 3957.5644,
+          "price": 1483.0,
+          "merchant_name": "VIA-EXCHANGE",
+          "completion_rate": 0.95,
+          "order_count": 43,
+          "min_limit": 50000.0,
+          "max_limit": 59591.83,
+          "available": 40.1833,
           "payment_methods": [],
-          "adv_no": "2138216206335504384",
+          "adv_no": "2079643421206605824",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1482.55,
           "merchant_name": "CleanFunds247",
           "completion_rate": 1.0,
-          "order_count": 474,
+          "order_count": 475,
           "min_limit": 50000.0,
           "max_limit": 29355432.45,
           "available": 19800.6357,
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798623049.6446464,
+      "fetched_at": 1798626706.9241745,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -179,18 +179,20 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.83,
-          "merchant_name": "Shange-SUI",
-          "completion_rate": 0.987,
-          "order_count": 71,
+          "price": 0.827,
+          "merchant_name": "AS_Exchange_CH",
+          "completion_rate": 0.972,
+          "order_count": 136,
           "min_limit": 50.0,
-          "max_limit": 400.0,
-          "available": 487.0,
+          "max_limit": 2000.0,
+          "available": 40873.11,
           "payment_methods": [
-            "Twint"
+            "Twint",
+            "Instant Transfer",
+            "Bank Transfer"
           ],
-          "adv_no": "12902649079477358592",
-          "link": "https://c2c.binance.com/en/adv?code=12902649079477358592"
+          "adv_no": "12968710454231937024",
+          "link": "https://c2c.binance.com/en/adv?code=12968710454231937024"
         }
       }
     },
@@ -232,7 +234,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798626578.7699428,
+      "fetched_at": 1798626863.9284036,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
