@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798627701.781326,
+      "fetched_at": 1798628024.5292199,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -59,7 +59,7 @@
           "order_count": 1139,
           "min_limit": 4500.0,
           "max_limit": 300000.0,
-          "available": 400.0,
+          "available": 392.595,
           "payment_methods": [],
           "adv_no": "2123408864759578624",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -68,13 +68,13 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1483.35,
+          "price": 1483.55,
           "merchant_name": "CleanFunds247",
           "completion_rate": 1.0,
-          "order_count": 479,
+          "order_count": 481,
           "min_limit": 50000.0,
-          "max_limit": 29310996.0,
-          "available": 19760.0,
+          "max_limit": 29621000.06,
+          "available": 19966.2971,
           "payment_methods": [],
           "adv_no": "2137863713195372544",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -234,7 +234,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798627700.853462,
+      "fetched_at": 1798628023.348211,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -269,7 +269,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 1,
+  "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": null,
   "market_cache": {
