@@ -47,33 +47,33 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798637333.0228894,
+      "fetched_at": 1798637685.219145,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
           "price": 1487.0,
-          "merchant_name": "royaldiademther",
-          "completion_rate": 1.0,
-          "order_count": 55,
+          "merchant_name": "BJUWA",
+          "completion_rate": 0.99,
+          "order_count": 161,
           "min_limit": 4500.0,
-          "max_limit": 74350.14,
-          "available": 50.0001,
+          "max_limit": 50000.0,
+          "available": 42.3959,
           "payment_methods": [],
-          "adv_no": "1839651972897120256",
+          "adv_no": "2134754512726900736",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1484.1,
+          "price": 1483.7,
           "merchant_name": "5STAR_GENERAL",
           "completion_rate": 1.0,
-          "order_count": 1397,
+          "order_count": 1398,
           "min_limit": 50000.0,
-          "max_limit": 540460.24,
+          "max_limit": 540314.57,
           "available": 364.167,
           "payment_methods": [],
           "adv_no": "1828924729667497984",
@@ -154,7 +154,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798634006.575989,
+      "fetched_at": 1798637607.1811707,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -180,8 +180,8 @@
           "fiat": "CHF",
           "price": 0.844,
           "merchant_name": "AS_Exchange_CH",
-          "completion_rate": 0.972,
-          "order_count": 138,
+          "completion_rate": 0.973,
+          "order_count": 139,
           "min_limit": 50.0,
           "max_limit": 2000.0,
           "available": 40803.19,
@@ -233,7 +233,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798637331.7999754,
+      "fetched_at": 1798637684.4661946,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
