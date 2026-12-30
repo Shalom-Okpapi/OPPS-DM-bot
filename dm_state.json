@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798630105.2503629,
+      "fetched_at": 1798630500.2448995,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1484.89,
-          "merchant_name": "\u00cetz\u00c2bd\u00fbl2",
-          "completion_rate": 0.98,
-          "order_count": 177,
-          "min_limit": 6000.0,
-          "max_limit": 165556.62,
-          "available": 111.4942,
+          "price": 1484.9,
+          "merchant_name": "Presidomusli",
+          "completion_rate": 1.0,
+          "order_count": 199,
+          "min_limit": 4500.0,
+          "max_limit": 150000.0,
+          "available": 312.96,
           "payment_methods": [],
-          "adv_no": "2008124931198418944",
+          "adv_no": "2137246993774620672",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1483.06,
           "merchant_name": "5STAR_GENERAL",
           "completion_rate": 1.0,
-          "order_count": 1383,
+          "order_count": 1385,
           "min_limit": 50000.0,
-          "max_limit": 630771.37,
-          "available": 425.3175,
+          "max_limit": 174739.61,
+          "available": 117.8237,
           "payment_methods": [],
           "adv_no": "1828924729667497984",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798626706.9241745,
+      "fetched_at": 1798630342.190264,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -179,7 +179,7 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.827,
+          "price": 0.833,
           "merchant_name": "AS_Exchange_CH",
           "completion_rate": 0.972,
           "order_count": 136,
@@ -234,7 +234,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798630106.395242,
+      "fetched_at": 1798630501.0378842,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -243,7 +243,7 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 1.0,
-          "order_count": 1458,
+          "order_count": 1459,
           "min_limit": 2.0,
           "max_limit": 10000.0,
           "available": 18810.844,
