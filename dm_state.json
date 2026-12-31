@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798681492.4147384,
+      "fetched_at": 1798681796.5269604,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -82,21 +82,21 @@
       }
     },
     "EUR": {
-      "fetched_at": 1798678040.3439438,
+      "fetched_at": 1798681718.4829915,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "EUR",
           "price": 0.943,
-          "merchant_name": "alvik",
+          "merchant_name": "Inspirisity",
           "completion_rate": 1.0,
-          "order_count": 6161,
-          "min_limit": 35.0,
-          "max_limit": 45696.63,
-          "available": 48458.7812,
+          "order_count": 330,
+          "min_limit": 2.0,
+          "max_limit": 56.517,
+          "available": 59.9336,
           "payment_methods": [],
-          "adv_no": "2015119116726616064",
+          "adv_no": "2123772250426843136",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -117,7 +117,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1798678037.5030935,
+      "fetched_at": 1798681715.5788534,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -126,10 +126,10 @@
           "price": 168.0,
           "merchant_name": "WUN-USDT-STORE",
           "completion_rate": 1.0,
-          "order_count": 242,
+          "order_count": 243,
           "min_limit": 1000.0,
-          "max_limit": 249536.59,
-          "available": 1485.3369,
+          "max_limit": 214536.6,
+          "available": 1277.0036,
           "payment_methods": [],
           "adv_no": "1568966526221668352",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -138,16 +138,16 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "JPY",
-          "price": 161.08,
+          "price": 163.08,
           "merchant_name": "Dbitcoin",
           "completion_rate": 0.975,
-          "order_count": 914,
+          "order_count": 920,
           "min_limit": 2000.0,
           "max_limit": 99000.0,
-          "available": 80.0,
+          "available": 245.01,
           "payment_methods": [
-            "Transfers with specific bank",
-            "Bank Transfer"
+            "Bank Transfer",
+            "Transfers with specific bank"
           ],
           "adv_no": "12959568611606069248",
           "link": "https://c2c.binance.com/en/adv?code=12959568611606069248"
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798678038.5127127,
+      "fetched_at": 1798681716.5000174,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -201,7 +201,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1798678039.4430974,
+      "fetched_at": 1798681717.5162728,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -221,24 +221,26 @@
           "link": "https://c2c.binance.com/en/adv?code=13918333397996154880"
         },
         "sell": {
-          "platform": "Bybit",
+          "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "GBP",
-          "price": 0.91,
-          "merchant_name": "BlessedOg",
+          "price": 0.74,
+          "merchant_name": "Dinero-TRUST_YOURSAF",
           "completion_rate": 1.0,
-          "order_count": 23,
-          "min_limit": 30.0,
-          "max_limit": 600.0,
-          "available": 19743.8635,
-          "payment_methods": [],
-          "adv_no": "2075560691580059648",
-          "link": "https://www.bybit.com/fiat/trade/otc"
+          "order_count": 78,
+          "min_limit": 40.0,
+          "max_limit": 1000.0,
+          "available": 837.09,
+          "payment_methods": [
+            "Skrill"
+          ],
+          "adv_no": "12949154593022201856",
+          "link": "https://c2c.binance.com/en/adv?code=12949154593022201856"
         }
       }
     },
     "USD": {
-      "fetched_at": 1798681491.4152617,
+      "fetched_at": 1798681797.5020022,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
