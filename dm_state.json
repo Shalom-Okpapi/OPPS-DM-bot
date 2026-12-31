@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798682652.7281125,
+      "fetched_at": 1798683204.1443145,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1485.5,
-          "merchant_name": "Xentino",
+          "price": 1485.0,
+          "merchant_name": "EMOCLOUD INTL",
           "completion_rate": 1.0,
-          "order_count": 83,
-          "min_limit": 4500.0,
-          "max_limit": 99845.95,
-          "available": 67.2137,
+          "order_count": 41,
+          "min_limit": 50000.0,
+          "max_limit": 3017497.57,
+          "available": 2031.9849,
           "payment_methods": [],
-          "adv_no": "1978219357532925952",
+          "adv_no": "1792814857297674240",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 0.99,
           "order_count": 258,
           "min_limit": 5000.0,
-          "max_limit": 27487220.48,
-          "available": 18559.9058,
+          "max_limit": 27457585.67,
+          "available": 18539.8958,
           "payment_methods": [],
           "adv_no": "2118086045590777856",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -240,7 +240,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798682651.9060318,
+      "fetched_at": 1798683205.229074,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -249,7 +249,7 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 1.0,
-          "order_count": 1457,
+          "order_count": 1458,
           "min_limit": 2.0,
           "max_limit": 10000.0,
           "available": 18353.844,
