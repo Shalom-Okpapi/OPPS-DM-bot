@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798754977.9198167,
+      "fetched_at": 1798755222.522678,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1479.75,
-          "merchant_name": "GEEBENZ01",
+          "price": 1479.5,
+          "merchant_name": "fast(S)trade",
           "completion_rate": 0.99,
-          "order_count": 257,
-          "min_limit": 20000.0,
-          "max_limit": 2125877.95,
-          "available": 1436.6467,
+          "order_count": 924,
+          "min_limit": 50000.0,
+          "max_limit": 150000.0,
+          "available": 500.5533,
           "payment_methods": [],
-          "adv_no": "2049247830517608448",
+          "adv_no": "2020797855124865024",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1475.0,
           "merchant_name": "keengdavid",
           "completion_rate": 0.98,
-          "order_count": 6880,
+          "order_count": 6888,
           "min_limit": 40000.0,
-          "max_limit": 6728838.04,
-          "available": 4561.9241,
+          "max_limit": 5490676.58,
+          "available": 3722.4926,
           "payment_methods": [],
           "adv_no": "1967005452141383680",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -244,7 +244,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798754976.9244602,
+      "fetched_at": 1798755221.70761,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
