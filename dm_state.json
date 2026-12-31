@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798722509.6761274,
+      "fetched_at": 1798722881.668229,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1484.97,
-          "merchant_name": "MAINAEXG",
+          "price": 1484.0,
+          "merchant_name": "destman",
           "completion_rate": 1.0,
-          "order_count": 738,
-          "min_limit": 4500.0,
-          "max_limit": 50000.0,
-          "available": 344.5251,
+          "order_count": 33,
+          "min_limit": 5000.0,
+          "max_limit": 59360.0,
+          "available": 40.0,
           "payment_methods": [],
-          "adv_no": "2115798888308924416",
+          "adv_no": "2138620790286901248",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1481.9,
           "merchant_name": "5STAR_GENERAL",
           "completion_rate": 1.0,
-          "order_count": 1397,
+          "order_count": 1398,
           "min_limit": 50000.0,
-          "max_limit": 863241.72,
-          "available": 582.5236,
+          "max_limit": 813241.82,
+          "available": 548.7832,
           "payment_methods": [],
           "adv_no": "1828924729667497984",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -240,7 +240,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798722510.6594217,
+      "fetched_at": 1798722882.6298528,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
