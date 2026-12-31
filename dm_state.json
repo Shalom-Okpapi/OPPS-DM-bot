@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798712024.8522716,
+      "fetched_at": 1798712322.199044,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1482.0,
-          "merchant_name": "NURAHB",
-          "completion_rate": 0.99,
-          "order_count": 728,
-          "min_limit": 50000.0,
-          "max_limit": 150000.0,
-          "available": 182.9967,
+          "price": 1484.0,
+          "merchant_name": "CDMHub",
+          "completion_rate": 1.0,
+          "order_count": 20,
+          "min_limit": 10000.0,
+          "max_limit": 742000.0,
+          "available": 500.0,
           "payment_methods": [],
-          "adv_no": "2138377503959756800",
+          "adv_no": "2138578631969935360",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1480.05,
           "merchant_name": "CDesk",
           "completion_rate": 0.99,
-          "order_count": 283,
+          "order_count": 285,
           "min_limit": 5000.0,
           "max_limit": 26086978.55,
           "available": 17625.7414,
@@ -239,7 +239,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798712022.958707,
+      "fetched_at": 1798712323.2830572,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -248,7 +248,7 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 1.0,
-          "order_count": 1490,
+          "order_count": 1491,
           "min_limit": 2.0,
           "max_limit": 10000.0,
           "available": 18353.844,
