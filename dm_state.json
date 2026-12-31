@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798676381.750371,
+      "fetched_at": 1798676677.808442,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -58,8 +58,8 @@
           "completion_rate": 1.0,
           "order_count": 161,
           "min_limit": 10000.0,
-          "max_limit": 110702.14,
-          "available": 74.5469,
+          "max_limit": 200000.0,
+          "available": 136.4997,
           "payment_methods": [],
           "adv_no": "2137943825843884032",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -238,21 +238,21 @@
       }
     },
     "USD": {
-      "fetched_at": 1798676380.6037579,
+      "fetched_at": 1798676679.01538,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "USD",
-          "price": 0.998,
-          "merchant_name": "Dr.house",
+          "price": 0.8,
+          "merchant_name": "JackyChee",
           "completion_rate": 1.0,
-          "order_count": 79,
-          "min_limit": 30.0,
-          "max_limit": 598.303,
-          "available": 599.5026,
+          "order_count": 1489,
+          "min_limit": 2.0,
+          "max_limit": 10000.0,
+          "available": 18353.844,
           "payment_methods": [],
-          "adv_no": "2135828311154913280",
+          "adv_no": "2080967302742315008",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
