@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798679327.4627793,
+      "fetched_at": 1798679607.2389405,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1485.0,
-          "merchant_name": "BRIGHTEVER",
-          "completion_rate": 1.0,
-          "order_count": 166,
-          "min_limit": 50000.0,
-          "max_limit": 126202.13,
-          "available": 84.9846,
+          "price": 1485.05,
+          "merchant_name": "AMINU_HUDU",
+          "completion_rate": 0.95,
+          "order_count": 77,
+          "min_limit": 4500.0,
+          "max_limit": 58461.66,
+          "available": 39.3668,
           "payment_methods": [],
-          "adv_no": "2137943825843884032",
+          "adv_no": "2138440395115540480",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1481.12,
           "merchant_name": "LobaX",
           "completion_rate": 0.99,
-          "order_count": 569,
+          "order_count": 570,
           "min_limit": 4500.0,
           "max_limit": 1000000.0,
           "available": 941.2827,
@@ -238,7 +238,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798679326.3803809,
+      "fetched_at": 1798679605.530957,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -275,7 +275,11 @@
   },
   "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
-  "last_admin_notify_failure": null,
+  "last_admin_notify_failure": {
+    "at": 1798679558.8125982,
+    "target": "5503157793",
+    "reason": "network/request error: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)"
+  },
   "market_cache": {
     "BTC": {
       "fetched_at": 1785305961.2624185,
