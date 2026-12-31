@@ -47,36 +47,36 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798753174.9021974,
+      "fetched_at": 1798753472.7068412,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
           "price": 1479.9,
-          "merchant_name": "OlaDejSignature",
-          "completion_rate": 1.0,
-          "order_count": 76,
+          "merchant_name": "BJUWA",
+          "completion_rate": 0.99,
+          "order_count": 256,
           "min_limit": 4500.0,
-          "max_limit": 64553.23,
-          "available": 43.62,
+          "max_limit": 50000.0,
+          "available": 39.5926,
           "payment_methods": [],
-          "adv_no": "2130747314488188928",
+          "adv_no": "2134754512726900736",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1473.3,
-          "merchant_name": "Taarin",
-          "completion_rate": 1.0,
-          "order_count": 1599,
-          "min_limit": 50000.0,
-          "max_limit": 66298.5,
-          "available": 45.0,
+          "price": 1473.15,
+          "merchant_name": "Lekxy",
+          "completion_rate": 0.95,
+          "order_count": 3909,
+          "min_limit": 45000.0,
+          "max_limit": 6000000.0,
+          "available": 82604.0923,
           "payment_methods": [],
-          "adv_no": "1756045417001025536",
+          "adv_no": "1839885205506179072",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -244,7 +244,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798753175.9765925,
+      "fetched_at": 1798753473.4791472,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
