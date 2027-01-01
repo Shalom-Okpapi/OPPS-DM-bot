@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798790632.2589626,
+      "fetched_at": 1798790923.3931477,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1475.1,
-          "merchant_name": "Unstopable",
-          "completion_rate": 0.99,
-          "order_count": 366,
-          "min_limit": 20000.0,
-          "max_limit": 50000.0,
-          "available": 65.0057,
+          "price": 1475.7,
+          "merchant_name": "MR_LEGEND",
+          "completion_rate": 1.0,
+          "order_count": 37,
+          "min_limit": 4500.0,
+          "max_limit": 191063.89,
+          "available": 129.4734,
           "payment_methods": [],
-          "adv_no": "2121531305599188992",
+          "adv_no": "2138886923873406976",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1468.05,
           "merchant_name": "ChiSwiftPay",
           "completion_rate": 0.99,
-          "order_count": 588,
+          "order_count": 589,
           "min_limit": 50000.0,
-          "max_limit": 401899.68,
-          "available": 273.7643,
+          "max_limit": 322017.79,
+          "available": 219.3507,
           "payment_methods": [],
           "adv_no": "2133846170142404608",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798790633.1444347,
+      "fetched_at": 1798790924.3572836,
       "snapshot": {
         "buy": null,
         "sell": null
@@ -201,7 +201,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798790631.3369398,
+      "fetched_at": 1798790922.296483,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -210,7 +210,7 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 1.0,
-          "order_count": 1493,
+          "order_count": 1494,
           "min_limit": 2.0,
           "max_limit": 10000.0,
           "available": 18353.844,
