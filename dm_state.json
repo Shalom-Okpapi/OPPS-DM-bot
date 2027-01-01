@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798847296.8108406,
+      "fetched_at": 1798847619.7070718,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1481.0,
-          "merchant_name": "FASTPAY@",
-          "completion_rate": 1.0,
-          "order_count": 20,
-          "min_limit": 4500.0,
-          "max_limit": 405960.31,
-          "available": 274.1123,
+          "price": 1481.45,
+          "merchant_name": "Real_G_Cashboi",
+          "completion_rate": 0.99,
+          "order_count": 155,
+          "min_limit": 25000.0,
+          "max_limit": 550000.0,
+          "available": 403.2732,
           "payment_methods": [],
-          "adv_no": "2139086575488786432",
+          "adv_no": "2139137642574536704",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 1.0,
           "order_count": 21,
           "min_limit": 50000.0,
-          "max_limit": 595207.48,
-          "available": 402.9568,
+          "max_limit": 404193.2,
+          "available": 273.6397,
           "payment_methods": [],
           "adv_no": "2117334742667878400",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -239,7 +239,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798847295.6289546,
+      "fetched_at": 1798847620.7158394,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -274,7 +274,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 1,
+  "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1798679558.8125982,
