@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798835321.6750932,
+      "fetched_at": 1798835625.6521726,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
           "price": 1480.0,
-          "merchant_name": "SNAP-PAY",
-          "completion_rate": 0.95,
-          "order_count": 535,
+          "merchant_name": "FAST-BUYER",
+          "completion_rate": 1.0,
+          "order_count": 116,
           "min_limit": 50000.0,
-          "max_limit": 207135.47,
-          "available": 139.9564,
+          "max_limit": 296000.0,
+          "available": 200.0,
           "payment_methods": [],
-          "adv_no": "2138341480013107200",
+          "adv_no": "2136525155460583424",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -156,7 +156,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798831935.8992853,
+      "fetched_at": 1798835547.9874957,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -182,13 +182,13 @@
           "platform": "Binance",
           "trade_type": "SELL",
           "fiat": "CHF",
-          "price": 0.869,
+          "price": 0.857,
           "merchant_name": "exchangeCH",
           "completion_rate": 0.979,
-          "order_count": 91,
+          "order_count": 92,
           "min_limit": 50.0,
           "max_limit": 201.0,
-          "available": 236.0,
+          "available": 136.08,
           "payment_methods": [
             "Twint"
           ],
@@ -241,7 +241,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798835322.8659008,
+      "fetched_at": 1798835627.1075594,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -265,7 +265,7 @@
           "price": 1.2,
           "merchant_name": "ABnasReen\u2014Fx",
           "completion_rate": 1.0,
-          "order_count": 395,
+          "order_count": 396,
           "min_limit": 30.0,
           "max_limit": 50767.545,
           "available": 42306.2878,
