@@ -47,36 +47,36 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798794228.8769047,
+      "fetched_at": 1798794591.8210602,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1474.0,
-          "merchant_name": "Landrine",
-          "completion_rate": 1.0,
-          "order_count": 609,
+          "price": 1473.9,
+          "merchant_name": "BJUWA",
+          "completion_rate": 0.99,
+          "order_count": 272,
           "min_limit": 4500.0,
-          "max_limit": 200000.0,
-          "available": 4324.6079,
+          "max_limit": 50000.0,
+          "available": 75.4866,
           "payment_methods": [],
-          "adv_no": "2138915702479720448",
+          "adv_no": "2134754512726900736",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1471.2,
-          "merchant_name": "5STAR_GENERAL",
+          "price": 1472.86,
+          "merchant_name": "CleanFunds247",
           "completion_rate": 1.0,
-          "order_count": 1376,
+          "order_count": 554,
           "min_limit": 50000.0,
-          "max_limit": 2552080.63,
-          "available": 1734.6932,
+          "max_limit": 73032309.53,
+          "available": 49585.371,
           "payment_methods": [],
-          "adv_no": "1828924729667497984",
+          "adv_no": "2137863713195372544",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798794231.6160636,
+      "fetched_at": 1798794592.597522,
       "snapshot": {
         "buy": null,
         "sell": null
@@ -201,7 +201,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798794230.0830724,
+      "fetched_at": 1798794591.030126,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -210,7 +210,7 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 1.0,
-          "order_count": 1495,
+          "order_count": 1496,
           "min_limit": 2.0,
           "max_limit": 10000.0,
           "available": 18353.844,
