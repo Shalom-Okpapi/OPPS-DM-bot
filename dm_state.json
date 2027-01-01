@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798790376.7699656,
+      "fetched_at": 1798790632.2589626,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1475.7,
-          "merchant_name": "MR_LEGEND",
-          "completion_rate": 1.0,
-          "order_count": 37,
-          "min_limit": 4500.0,
-          "max_limit": 291063.82,
-          "available": 197.2378,
+          "price": 1475.1,
+          "merchant_name": "Unstopable",
+          "completion_rate": 0.99,
+          "order_count": 366,
+          "min_limit": 20000.0,
+          "max_limit": 50000.0,
+          "available": 65.0057,
           "payment_methods": [],
-          "adv_no": "2138886923873406976",
+          "adv_no": "2121531305599188992",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 0.99,
           "order_count": 588,
           "min_limit": 50000.0,
-          "max_limit": 481907.67,
-          "available": 328.2638,
+          "max_limit": 401899.68,
+          "available": 273.7643,
           "payment_methods": [],
           "adv_no": "2133846170142404608",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798790378.8439596,
+      "fetched_at": 1798790633.1444347,
       "snapshot": {
         "buy": null,
         "sell": null
@@ -201,7 +201,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798790377.7011316,
+      "fetched_at": 1798790631.3369398,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
