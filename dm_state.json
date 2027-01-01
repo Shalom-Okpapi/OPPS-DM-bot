@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798839223.3635306,
+      "fetched_at": 1798839523.1208434,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1478.9,
-          "merchant_name": "BJUWA",
-          "completion_rate": 0.99,
-          "order_count": 305,
+          "price": 1478.0,
+          "merchant_name": "MAINAEXG",
+          "completion_rate": 1.0,
+          "order_count": 803,
           "min_limit": 4500.0,
-          "max_limit": 50000.0,
-          "available": 46.6279,
+          "max_limit": 60000.0,
+          "available": 130.5409,
           "payment_methods": [],
-          "adv_no": "2134754512726900736",
+          "adv_no": "2115798888308924416",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1477.08,
           "merchant_name": "CleanFunds247",
           "completion_rate": 1.0,
-          "order_count": 602,
+          "order_count": 603,
           "min_limit": 50000.0,
-          "max_limit": 72903751.6,
-          "available": 49356.671,
+          "max_limit": 72852053.8,
+          "available": 49321.671,
           "payment_methods": [],
           "adv_no": "2137863713195372544",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -240,7 +240,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798839224.437387,
+      "fetched_at": 1798839522.0367572,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
