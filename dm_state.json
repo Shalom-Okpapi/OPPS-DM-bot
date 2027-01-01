@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798815220.9791026,
+      "fetched_at": 1798815516.1148145,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1478.0,
-          "merchant_name": "MILLIONZAR",
-          "completion_rate": 0.97,
-          "order_count": 122,
-          "min_limit": 4500.0,
-          "max_limit": 192066.24,
-          "available": 129.9501,
+          "price": 1479.5,
+          "merchant_name": "PayXpress",
+          "completion_rate": 0.98,
+          "order_count": 79,
+          "min_limit": 30000.0,
+          "max_limit": 63286.5,
+          "available": 42.7756,
           "payment_methods": [],
-          "adv_no": "2139011155816931328",
+          "adv_no": "2138997465805905920",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1475.15,
           "merchant_name": "NADVAD",
           "completion_rate": 0.99,
-          "order_count": 1390,
+          "order_count": 1394,
           "min_limit": 50000.0,
-          "max_limit": 86899229.72,
-          "available": 58908.7413,
+          "max_limit": 86770184.63,
+          "available": 58821.262,
           "payment_methods": [],
           "adv_no": "2031320989751726080",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -236,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798815220.0057082,
+      "fetched_at": 1798815517.145159,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
