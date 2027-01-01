@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798795176.2907913,
+      "fetched_at": 1798795425.6249099,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -68,15 +68,15 @@
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1472.86,
-          "merchant_name": "CleanFunds247",
-          "completion_rate": 1.0,
-          "order_count": 554,
-          "min_limit": 50000.0,
-          "max_limit": 73032309.53,
-          "available": 49585.371,
+          "price": 1472.9,
+          "merchant_name": "jaguarosky",
+          "completion_rate": 0.98,
+          "order_count": 1907,
+          "min_limit": 30000.0,
+          "max_limit": 8568469.52,
+          "available": 5817.4143,
           "payment_methods": [],
-          "adv_no": "2137863713195372544",
+          "adv_no": "1914010719968763904",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -158,10 +158,42 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798795178.403458,
+      "fetched_at": 1798795348.0294366,
       "snapshot": {
-        "buy": null,
-        "sell": null
+        "buy": {
+          "platform": "Binance",
+          "trade_type": "BUY",
+          "fiat": "CHF",
+          "price": 0.99,
+          "merchant_name": "Shange-SUI",
+          "completion_rate": 0.984,
+          "order_count": 59,
+          "min_limit": 50.0,
+          "max_limit": 300.0,
+          "available": 304.0,
+          "payment_methods": [
+            "Twint"
+          ],
+          "adv_no": "12967162887768907776",
+          "link": "https://c2c.binance.com/en/adv?code=12967162887768907776"
+        },
+        "sell": {
+          "platform": "Binance",
+          "trade_type": "SELL",
+          "fiat": "CHF",
+          "price": 0.79,
+          "merchant_name": "Shange-SUI",
+          "completion_rate": 0.984,
+          "order_count": 59,
+          "min_limit": 50.0,
+          "max_limit": 100.0,
+          "available": 120.0,
+          "payment_methods": [
+            "Twint"
+          ],
+          "adv_no": "12902649079477358592",
+          "link": "https://c2c.binance.com/en/adv?code=12902649079477358592"
+        }
       }
     },
     "GBP": {
@@ -204,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798795175.155349,
+      "fetched_at": 1798795426.5323575,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
