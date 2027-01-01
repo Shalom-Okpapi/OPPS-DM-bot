@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798801842.8640034,
+      "fetched_at": 1798802470.4014533,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1476.0,
-          "merchant_name": "NonnyChuks",
-          "completion_rate": 0.95,
-          "order_count": 320,
-          "min_limit": 50000.0,
-          "max_limit": 53946.47,
-          "available": 36.5491,
+          "price": 1476.5,
+          "merchant_name": "HASSAN+01",
+          "completion_rate": 1.0,
+          "order_count": 204,
+          "min_limit": 12300.0,
+          "max_limit": 120000.0,
+          "available": 125.9993,
           "payment_methods": [],
-          "adv_no": "2138929044726730752",
+          "adv_no": "2066080976440672256",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 1.0,
           "order_count": 1385,
           "min_limit": 50000.0,
-          "max_limit": 2044928.01,
-          "available": 1385.5934,
+          "max_limit": 1979928.04,
+          "available": 1341.551,
           "payment_methods": [],
           "adv_no": "1828924729667497984",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -82,21 +82,21 @@
       }
     },
     "EUR": {
-      "fetched_at": 1798798843.4339623,
+      "fetched_at": 1798802474.0981634,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "EUR",
-          "price": 0.948,
-          "merchant_name": "A-change",
+          "price": 0.949,
+          "merchant_name": "GEO_PAPA",
           "completion_rate": 1.0,
-          "order_count": 833,
-          "min_limit": 2.0,
-          "max_limit": 1065.0,
-          "available": 1124.3438,
+          "order_count": 2837,
+          "min_limit": 10.0,
+          "max_limit": 1500.0,
+          "available": 26938.1357,
           "payment_methods": [],
-          "adv_no": "2112999036143116288",
+          "adv_no": "1774441374821371904",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -117,7 +117,7 @@
       }
     },
     "JPY": {
-      "fetched_at": 1798798841.3963826,
+      "fetched_at": 1798802472.2513628,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -126,10 +126,10 @@
           "price": 168.0,
           "merchant_name": "WUN-USDT-STORE",
           "completion_rate": 1.0,
-          "order_count": 245,
+          "order_count": 246,
           "min_limit": 1000.0,
-          "max_limit": 165547.67,
-          "available": 985.4028,
+          "max_limit": 158547.68,
+          "available": 943.7362,
           "payment_methods": [],
           "adv_no": "1568966526221668352",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -141,7 +141,7 @@
           "price": 162.08,
           "merchant_name": "Dbitcoin",
           "completion_rate": 0.976,
-          "order_count": 931,
+          "order_count": 932,
           "min_limit": 3688.0,
           "max_limit": 99000.0,
           "available": 115.53,
@@ -194,7 +194,7 @@
       }
     },
     "GBP": {
-      "fetched_at": 1798798842.6384387,
+      "fetched_at": 1798802473.1844647,
       "snapshot": {
         "buy": {
           "platform": "Binance",
@@ -220,10 +220,10 @@
           "price": 0.786,
           "merchant_name": "BABGTTRADE",
           "completion_rate": 0.992,
-          "order_count": 844,
+          "order_count": 848,
           "min_limit": 10.0,
           "max_limit": 400.0,
-          "available": 14872.78,
+          "available": 14541.75,
           "payment_methods": [
             "Bank Transfer",
             "Faster Payments",
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798801843.81698,
+      "fetched_at": 1798802471.3578851,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -272,7 +272,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 1,
+  "consecutive_poll_failures": 0,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1798679558.8125982,
