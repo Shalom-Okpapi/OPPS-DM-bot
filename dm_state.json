@@ -47,7 +47,7 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798801371.6918883,
+      "fetched_at": 1798801842.8640034,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -56,7 +56,7 @@
           "price": 1476.0,
           "merchant_name": "NonnyChuks",
           "completion_rate": 0.95,
-          "order_count": 319,
+          "order_count": 320,
           "min_limit": 50000.0,
           "max_limit": 53946.47,
           "available": 36.5491,
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798801372.8999202,
+      "fetched_at": 1798801843.81698,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -272,7 +272,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 0,
+  "consecutive_poll_failures": 1,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1798679558.8125982,
