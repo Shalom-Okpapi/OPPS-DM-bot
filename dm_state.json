@@ -47,36 +47,36 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798815826.7839403,
+      "fetched_at": 1798816176.5939357,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1479.5,
-          "merchant_name": "PayXpress",
-          "completion_rate": 0.98,
-          "order_count": 79,
-          "min_limit": 30000.0,
-          "max_limit": 63286.5,
-          "available": 42.7756,
+          "price": 1479.9,
+          "merchant_name": "BJUWA",
+          "completion_rate": 0.99,
+          "order_count": 286,
+          "min_limit": 4500.0,
+          "max_limit": 50000.0,
+          "available": 34.8032,
           "payment_methods": [],
-          "adv_no": "2138997465805905920",
+          "adv_no": "2134754512726900736",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1475.15,
-          "merchant_name": "NADVAD",
+          "price": 1475.19,
+          "merchant_name": "SwiftVaultNG",
           "completion_rate": 0.99,
-          "order_count": 1395,
+          "order_count": 7752,
           "min_limit": 50000.0,
-          "max_limit": 86692169.7,
-          "available": 58768.3759,
+          "max_limit": 137000000.0,
+          "available": 95623.1689,
           "payment_methods": [],
-          "adv_no": "2031320989751726080",
+          "adv_no": "2076478575189737472",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -236,7 +236,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798815827.7745686,
+      "fetched_at": 1798816175.374872,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -245,7 +245,7 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 1.0,
-          "order_count": 1504,
+          "order_count": 1505,
           "min_limit": 2.0,
           "max_limit": 10000.0,
           "available": 18078.844,
