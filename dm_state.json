@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798786177.7599413,
+      "fetched_at": 1798786477.3513787,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1478.0,
-          "merchant_name": "ANNUR_EMLANIS",
+          "price": 1478.77,
+          "merchant_name": "SwiftSettle_NG",
           "completion_rate": 1.0,
-          "order_count": 5213,
-          "min_limit": 4500.0,
-          "max_limit": 140000.0,
-          "available": 2783.7267,
+          "order_count": 3683,
+          "min_limit": 40000.0,
+          "max_limit": 789245.42,
+          "available": 533.7175,
           "payment_methods": [],
-          "adv_no": "2000244340755316736",
+          "adv_no": "2010256011308171264",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1468.7,
           "merchant_name": "White-Angel01",
           "completion_rate": 0.99,
-          "order_count": 7790,
+          "order_count": 7801,
           "min_limit": 50000.0,
-          "max_limit": 2948409.08,
-          "available": 2007.4958,
+          "max_limit": 1503439.3,
+          "available": 1023.6531,
           "payment_methods": [],
           "adv_no": "1979970963343589376",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -155,7 +155,7 @@
       }
     },
     "CHF": {
-      "fetched_at": 1798786178.6498675,
+      "fetched_at": 1798786479.0793726,
       "snapshot": {
         "buy": null,
         "sell": null
@@ -201,7 +201,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798786176.5299146,
+      "fetched_at": 1798786478.2682886,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
