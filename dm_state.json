@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798847023.9812617,
+      "fetched_at": 1798847296.8108406,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1480.99,
-          "merchant_name": "\u0627\u0628\u0641\u0644\u0633",
-          "completion_rate": 0.96,
-          "order_count": 834,
-          "min_limit": 50000.0,
-          "max_limit": 130405.61,
-          "available": 88.053,
+          "price": 1481.0,
+          "merchant_name": "FASTPAY@",
+          "completion_rate": 1.0,
+          "order_count": 20,
+          "min_limit": 4500.0,
+          "max_limit": 405960.31,
+          "available": 274.1123,
           "payment_methods": [],
-          "adv_no": "2136833303325052928",
+          "adv_no": "2139086575488786432",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,7 +71,7 @@
           "price": 1477.1,
           "merchant_name": "DonYuz",
           "completion_rate": 1.0,
-          "order_count": 20,
+          "order_count": 21,
           "min_limit": 50000.0,
           "max_limit": 595207.48,
           "available": 402.9568,
@@ -239,21 +239,21 @@
       }
     },
     "USD": {
-      "fetched_at": 1798847023.1726394,
+      "fetched_at": 1798847295.6289546,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "USD",
-          "price": 0.8,
-          "merchant_name": "DagestanDentist",
-          "completion_rate": 0.99,
-          "order_count": 234,
+          "price": 0.999,
+          "merchant_name": "alvik",
+          "completion_rate": 1.0,
+          "order_count": 6371,
           "min_limit": 50.0,
-          "max_limit": 1800.0,
-          "available": 2250.0,
+          "max_limit": 42342.179,
+          "available": 42384.564,
           "payment_methods": [],
-          "adv_no": "1768869022963105792",
+          "adv_no": "1807122607564685312",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -274,7 +274,7 @@
       }
     }
   },
-  "consecutive_poll_failures": 0,
+  "consecutive_poll_failures": 1,
   "awaiting_admin_action": {},
   "last_admin_notify_failure": {
     "at": 1798679558.8125982,
