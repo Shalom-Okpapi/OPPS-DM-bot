@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798868974.6598659,
+      "fetched_at": 1798869288.455875,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1484.0,
-          "merchant_name": "Mjay004",
+          "price": 1484.98,
+          "merchant_name": "ojomola",
           "completion_rate": 0.99,
-          "order_count": 3744,
-          "min_limit": 10000.0,
-          "max_limit": 199296.0,
-          "available": 134.2965,
+          "order_count": 117,
+          "min_limit": 30000.0,
+          "max_limit": 3201986.64,
+          "available": 2156.249,
           "payment_methods": [],
-          "adv_no": "2132450054890307584",
+          "adv_no": "2025703508930129920",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 1.0,
           "order_count": 631,
           "min_limit": 50000.0,
-          "max_limit": 73816500.01,
-          "available": 49959.3917,
+          "max_limit": 73876500.0,
+          "available": 50000.0,
           "payment_methods": [],
           "adv_no": "2137863713195372544",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -237,7 +237,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798868973.7721906,
+      "fetched_at": 1798869289.5013993,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
