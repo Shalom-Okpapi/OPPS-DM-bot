@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798901396.5093591,
+      "fetched_at": 1798901674.6877189,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1479.9,
-          "merchant_name": "BJUWA",
-          "completion_rate": 0.99,
-          "order_count": 322,
-          "min_limit": 4500.0,
-          "max_limit": 50000.0,
-          "available": 53.3694,
+          "price": 1479.0,
+          "merchant_name": "TCA",
+          "completion_rate": 0.97,
+          "order_count": 74,
+          "min_limit": 50000.0,
+          "max_limit": 113777.99,
+          "available": 76.929,
           "payment_methods": [],
-          "adv_no": "2134754512726900736",
+          "adv_no": "1993000987980554240",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -71,10 +71,10 @@
           "price": 1477.05,
           "merchant_name": "GOLD_EXCHANGE_1",
           "completion_rate": 0.99,
-          "order_count": 1160,
+          "order_count": 1161,
           "min_limit": 4500.0,
           "max_limit": 10000000.0,
-          "available": 44564.5612,
+          "available": 44537.7288,
           "payment_methods": [],
           "adv_no": "2132874921536241664",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -232,7 +232,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798901395.091283,
+      "fetched_at": 1798901673.4936757,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
@@ -241,7 +241,7 @@
           "price": 0.8,
           "merchant_name": "JackyChee",
           "completion_rate": 1.0,
-          "order_count": 1505,
+          "order_count": 1506,
           "min_limit": 2.0,
           "max_limit": 10000.0,
           "available": 17828.1583,
