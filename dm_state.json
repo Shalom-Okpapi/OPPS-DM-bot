@@ -47,36 +47,36 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798902208.868645,
+      "fetched_at": 1798902501.9838367,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1479.0,
-          "merchant_name": "TCA",
-          "completion_rate": 0.97,
-          "order_count": 74,
-          "min_limit": 50000.0,
-          "max_limit": 113777.99,
-          "available": 76.929,
+          "price": 1479.9,
+          "merchant_name": "BJUWA",
+          "completion_rate": 0.99,
+          "order_count": 323,
+          "min_limit": 4500.0,
+          "max_limit": 50000.0,
+          "available": 39.855,
           "payment_methods": [],
-          "adv_no": "1993000987980554240",
+          "adv_no": "2134754512726900736",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
           "platform": "Bybit",
           "trade_type": "SELL",
           "fiat": "NGN",
-          "price": 1477.05,
-          "merchant_name": "GOLD_EXCHANGE_1",
-          "completion_rate": 0.99,
-          "order_count": 1163,
+          "price": 1476.6,
+          "merchant_name": "universalX",
+          "completion_rate": 1.0,
+          "order_count": 92,
           "min_limit": 4500.0,
-          "max_limit": 10000000.0,
-          "available": 44534.4791,
+          "max_limit": 50000.0,
+          "available": 20000.0,
           "payment_methods": [],
-          "adv_no": "2132874921536241664",
+          "adv_no": "2137857354444337152",
           "link": "https://www.bybit.com/fiat/trade/otc"
         }
       }
@@ -232,7 +232,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798902207.133997,
+      "fetched_at": 1798902500.4840648,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
