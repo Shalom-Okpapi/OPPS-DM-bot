@@ -47,21 +47,21 @@
       }
     },
     "NGN": {
-      "fetched_at": 1798912772.1984253,
+      "fetched_at": 1798913025.0029225,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
           "trade_type": "BUY",
           "fiat": "NGN",
-          "price": 1477.7,
-          "merchant_name": "Presidomusli",
-          "completion_rate": 1.0,
-          "order_count": 336,
+          "price": 1477.8,
+          "merchant_name": "BJUWA",
+          "completion_rate": 0.99,
+          "order_count": 339,
           "min_limit": 4500.0,
-          "max_limit": 150000.0,
-          "available": 120.6305,
+          "max_limit": 50000.0,
+          "available": 33.8402,
           "payment_methods": [],
-          "adv_no": "2137246993774620672",
+          "adv_no": "2134754512726900736",
           "link": "https://www.bybit.com/fiat/trade/otc"
         },
         "sell": {
@@ -73,8 +73,8 @@
           "completion_rate": 0.99,
           "order_count": 610,
           "min_limit": 30000.0,
-          "max_limit": 215251.12,
-          "available": 146.0617,
+          "max_limit": 135242.33,
+          "available": 91.7706,
           "payment_methods": [],
           "adv_no": "2133846170142404608",
           "link": "https://www.bybit.com/fiat/trade/otc"
@@ -241,7 +241,7 @@
       }
     },
     "USD": {
-      "fetched_at": 1798912771.0060976,
+      "fetched_at": 1798913026.2238398,
       "snapshot": {
         "buy": {
           "platform": "Bybit",
